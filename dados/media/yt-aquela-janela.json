@@ -1,0 +1,38 @@
+{
+  "id": "yt-aquela-janela",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=b6ds5St2-wc",
+  "titulo": "Aquela Janela",
+  "data": "",
+  "pessoas": [
+    "rui-pedro-lucas"
+  ],
+  "obras": [
+    "aquela-janela"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/b6ds5St2-wc/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=b6ds5St2-wc",
+      "doc": "youtube:w53ff0ff9839eb60e",
+      "citacao": "Aquela Janela"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=b6ds5St2-wc",
+      "doc": "youtube:w53ff0ff9839eb60e",
+      "citacao": "Original de Carlos Costa​, tal como interpretado na homenagem que foi feita ao Rui Lucas na XVIII Grande Noite do Fado Académico do ISEP, do Porto."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=b6ds5St2-wc",
+      "doc": "youtube:w53ff0ff9839eb60e",
+      "citacao": "Voz: Rui Lucas"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Costa» a 2018-04-18. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

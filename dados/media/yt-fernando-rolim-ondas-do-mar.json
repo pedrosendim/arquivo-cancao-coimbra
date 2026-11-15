@@ -1,0 +1,43 @@
+{
+  "id": "yt-fernando-rolim-ondas-do-mar",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=ymY77qCyC1U",
+  "titulo": "Fernando Rolim - Ondas do Mar",
+  "data": "",
+  "pessoas": [
+    "fernando-rolim",
+    "antonio-brojo",
+    "antonio-portugal",
+    "aurelio-dos-reis",
+    "rui-pato",
+    "luis-filipe-roxo"
+  ],
+  "obras": [
+    "ondas-do-mar"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/ymY77qCyC1U/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ymY77qCyC1U",
+      "doc": "youtube:w06e8cc30b186f13b",
+      "citacao": "Fernando Rolim - Ondas do Mar"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ymY77qCyC1U",
+      "doc": "youtube:w06e8cc30b186f13b",
+      "citacao": "António Brojo e António Portugal (guitarras)"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ymY77qCyC1U",
+      "doc": "youtube:w06e8cc30b186f13b",
+      "citacao": "Aurélio Reis, Rui Pato e Luís Filipe Rôxo (violas)"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Manuel Portugal» a 2023-12-03. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

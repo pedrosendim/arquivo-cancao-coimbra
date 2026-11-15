@@ -1,0 +1,46 @@
+{
+  "id": "yt-praxis-nova-aquela-janela",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=A0oclVcJEYc",
+  "titulo": "Praxis Nova - Aquela Janela",
+  "data": "",
+  "pessoas": [
+    "praxis-nova",
+    "paulo-soares",
+    "victor-almeida-e-silva"
+  ],
+  "obras": [
+    "aquela-janela"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/A0oclVcJEYc/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=A0oclVcJEYc",
+      "doc": "youtube:wb0b6ecc830315b86",
+      "citacao": "Praxis Nova - Aquela Janela"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=A0oclVcJEYc",
+      "doc": "youtube:wb0b6ecc830315b86",
+      "citacao": "Guitarra Portuguesa: Paulo Soares"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=A0oclVcJEYc",
+      "doc": "youtube:wb0b6ecc830315b86",
+      "citacao": "Viola: Paulo Soares e Carlos Costa"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=A0oclVcJEYc",
+      "doc": "youtube:wb0b6ecc830315b86",
+      "citacao": "Voz: Victor Almeida e Silva"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Costa» a 2013-09-02. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "yt-homem-so-meu-irmao-luiz-goes",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=e5mSwizftws",
+  "titulo": "Homem Só, Meu Irmão - Luiz Goes",
+  "data": "",
+  "pessoas": [
+    "luiz-goes",
+    "rui-pato"
+  ],
+  "obras": ["homem-so-meu-irmao"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/e5mSwizftws/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=e5mSwizftws",
+      "doc": "youtube:w4b021e4dd9c255c5",
+      "citacao": "Homem Só, Meu Irmão - Luiz Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=e5mSwizftws",
+      "doc": "youtube:w4b021e4dd9c255c5",
+      "citacao": "\"Rui Pato acompanha Luiz Goes em \"Homem Só, Meu Irmão\", no programa \"Tempos de Coimbra\", no ar em 1985, na RTP."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=e5mSwizftws",
+      "doc": "youtube:w4b021e4dd9c255c5",
+      "citacao": "https://guitarracoimbra.blogspot.com/2010/05/rui-pato-acompanha-luiz-goes-em-homem.html?m=1"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Pedro Sendim Miranda» a 2024-12-22. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

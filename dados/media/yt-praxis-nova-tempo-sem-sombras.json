@@ -1,0 +1,40 @@
+{
+  "id": "yt-praxis-nova-tempo-sem-sombras",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=6X1QUNzt9WY",
+  "titulo": "Praxis Nova - Tempo Sem Sombras",
+  "data": "",
+  "pessoas": [
+    "praxis-nova",
+    "jose-alberto-rabaca",
+    "luis-alcoforado"
+  ],
+  "obras": [
+    "tempo-sem-sombras"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/6X1QUNzt9WY/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=6X1QUNzt9WY",
+      "doc": "youtube:w02c4ab44f84515ce",
+      "citacao": "Praxis Nova - Tempo Sem Sombras"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=6X1QUNzt9WY",
+      "doc": "youtube:w02c4ab44f84515ce",
+      "citacao": "Guitarra Portuguesa: José Rabaça"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=6X1QUNzt9WY",
+      "doc": "youtube:w02c4ab44f84515ce",
+      "citacao": "Voz: Luis Alcoforado"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Costa» a 2015-05-08. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

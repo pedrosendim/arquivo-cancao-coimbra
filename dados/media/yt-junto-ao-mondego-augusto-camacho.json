@@ -1,0 +1,40 @@
+{
+  "id": "yt-junto-ao-mondego-augusto-camacho",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=5Y3cxWYrvc0",
+  "titulo": "Junto ao Mondego - Augusto Camacho",
+  "data": "",
+  "pessoas": [
+    "jose-mesquita",
+    "antonio-brojo",
+    "antonio-portugal",
+    "aurelio-dos-reis",
+    "humberto-matias"
+  ],
+  "obras": ["junto-ao-mondego"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/5Y3cxWYrvc0/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=5Y3cxWYrvc0",
+      "doc": "youtube:wc0a56663770313c1",
+      "citacao": "Junto ao Mondego - Augusto Camacho"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=5Y3cxWYrvc0",
+      "doc": "youtube:wc0a56663770313c1",
+      "citacao": "\"Augusto Camacho canta \"Junto ao Mondego\", do programa televisivo de José Mesquita, Canção de Coimbra"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=5Y3cxWYrvc0",
+      "doc": "youtube:wc0a56663770313c1",
+      "citacao": "É acompanhado por António Brojo e António Portugal em guitarra, Aurélio Reis, Humberto Matias e Luís Filipe em viola."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Pedro Sendim Miranda» a 2024-12-22. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

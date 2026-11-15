@@ -1,0 +1,40 @@
+{
+  "id": "yt-balada-a-um-pescador-antonio-nogueira",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=A91fCAk_AmY",
+  "titulo": "Balada a um Pescador - António Nogueira",
+  "data": "",
+  "pessoas": [
+    "antonio-nogueira",
+    "joao-moura",
+    "domingos-mateus",
+    "jose-santos",
+    "jose-mesquita"
+  ],
+  "obras": ["balada-a-um-pescador"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/A91fCAk_AmY/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=A91fCAk_AmY",
+      "doc": "youtube:w0ab0eac4d77cb2bb",
+      "citacao": "Balada a um Pescador - António Nogueira"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=A91fCAk_AmY",
+      "doc": "youtube:w0ab0eac4d77cb2bb",
+      "citacao": "\"António Nogueira canta Balada a um Pescador, acompanhado por João Moura e Domingos Mateus nas guitarras, e José Santos na viola, no programa televisivo de José Mesquita, Canção de Coimbra"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=A91fCAk_AmY",
+      "doc": "youtube:w0ab0eac4d77cb2bb",
+      "citacao": "https://guitarracoimbra.blogspot.com/2010/06/antonio-nogueira-canta-balada-um.html?m=1"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Pedro Sendim Miranda» a 2024-12-22. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

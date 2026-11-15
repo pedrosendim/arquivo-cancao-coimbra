@@ -1,0 +1,39 @@
+{
+  "id": "yt-e-preciso-acreditar-2",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=Ic7OPHJ_Ilo",
+  "titulo": "É Preciso Acreditar",
+  "data": "",
+  "pessoas": [
+    "luiz-goes",
+    "victor-almeida-e-silva"
+  ],
+  "obras": [
+    "e-preciso-acreditar"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/Ic7OPHJ_Ilo/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ic7OPHJ_Ilo",
+      "doc": "youtube:w84beb64c4f218c1b",
+      "citacao": "É Preciso Acreditar"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ic7OPHJ_Ilo",
+      "doc": "youtube:w84beb64c4f218c1b",
+      "citacao": "Luis Goes."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ic7OPHJ_Ilo",
+      "doc": "youtube:w84beb64c4f218c1b",
+      "citacao": "Canta: Victor Almeida e Silva"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Costa» a 2016-09-18. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

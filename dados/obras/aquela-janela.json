@@ -1,0 +1,33 @@
+{
+  "id": "aquela-janela",
+  "titulo": "Aquela Janela",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [],
+  "letra": [
+    "afonso-de-sousa"
+  ],
+  "ano": "",
+  "factos": [],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=A0oclVcJEYc",
+      "doc": "youtube:wb0b6ecc830315b86",
+      "citacao": "Letra: Afonso de Sousa."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=A0oclVcJEYc",
+      "doc": "youtube:wb0b6ecc830315b86",
+      "citacao": "Música: Carlos Costa"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=b6ds5St2-wc",
+      "doc": "youtube:w53ff0ff9839eb60e",
+      "citacao": "Original de Carlos Costa"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

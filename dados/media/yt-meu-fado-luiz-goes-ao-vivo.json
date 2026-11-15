@@ -1,0 +1,32 @@
+{
+  "id": "yt-meu-fado-luiz-goes-ao-vivo",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=N-_oiwv8qKY",
+  "titulo": "Meu Fado - Luiz Goes (Ao Vivo)",
+  "data": "",
+  "pessoas": [
+    "luiz-goes"
+  ],
+  "obras": [
+    "meu-fado-armando-goes"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/N-_oiwv8qKY/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=N-_oiwv8qKY",
+      "doc": "youtube:w1006f52d4172a2e2",
+      "citacao": "Meu Fado - Luiz Goes (Ao Vivo)"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=N-_oiwv8qKY",
+      "doc": "youtube:w1006f52d4172a2e2",
+      "citacao": "Meu Fado ao vivo em 1989 cantado por Luiz Goes, música do seu Tio Armando Goes."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Canção de Coimbra» a 2026-04-20. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

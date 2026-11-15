@@ -159,6 +159,12 @@ main:has(> .conteudo > .cabecalho-lista) { padding-top: 22px; }
 
 /* ============================================================ controlos */
 .barra-filtros { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 22px; }
+/* telemóvel: a procura numa linha inteira e as listas de escolha (ordem, papéis…) lado a lado na linha de baixo */
+@media (max-width: 600px) {
+  .cabecalho-lista + .barra-filtros > .campo[type="search"] { flex: 1 1 100%; }
+  .cabecalho-lista + .barra-filtros > select.campo, .cabecalho-lista + .barra-filtros > .filtro-telemovel { flex: 1 1 0; min-width: 0; width: auto; }
+  .cabecalho-lista + .barra-filtros > .filtro-telemovel > * { width: 100%; }
+}
 .campo {
   height: 38px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--linha); background: var(--superficie);
   color: var(--texto); font: inherit; min-width: 0;
@@ -1209,7 +1215,8 @@ button.ligacao:hover { text-decoration: underline; }
   .mediateca .so-largo { display: none; }
   .mediateca .lead { margin-bottom: 0; }
   .filtros-mediateca { flex-wrap: wrap; }
-  .filtros-mediateca #q { flex: 1 1 0; min-width: 0; }
+  .filtros-mediateca #q { flex: 1 1 100%; min-width: 0; } /* a procura numa linha inteira; «Inéditos do blogue» e «Filtros» por baixo */
+  .filtros-mediateca #so-blogue, .filtros-mediateca .abrir-filtros { flex: 1 1 0; justify-content: center; }
   .filtros-mediateca .abrir-filtros { display: inline-flex; }
   .filtros-mediateca .filtros-extra { display: none; }
   .filtros-mediateca.abertos .filtros-extra { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }

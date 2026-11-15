@@ -1,0 +1,45 @@
+{
+  "id": "yt-despedida",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=wgF9Oz-mY68",
+  "titulo": "Despedida",
+  "data": "",
+  "pessoas": [
+    "francisco-martins",
+    "rui-pato"
+  ],
+  "obras": [
+    "despedida-francisco-martins"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/wgF9Oz-mY68/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=wgF9Oz-mY68",
+      "doc": "youtube:w3e631930d4a9797c",
+      "citacao": "Despedida"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=wgF9Oz-mY68",
+      "doc": "youtube:w3e631930d4a9797c",
+      "citacao": "Despedida, de Francisco Filipe Martins."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=wgF9Oz-mY68",
+      "doc": "youtube:w3e631930d4a9797c",
+      "citacao": "Guitarra de Coimbra: Francisco Filipe Martins"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=wgF9Oz-mY68",
+      "doc": "youtube:w3e631930d4a9797c",
+      "citacao": "Violas de Acompanhamento: Rui Pato e José Martins"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2025-06-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

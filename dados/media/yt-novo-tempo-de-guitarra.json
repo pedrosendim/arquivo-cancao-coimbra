@@ -1,0 +1,45 @@
+{
+  "id": "yt-novo-tempo-de-guitarra",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=J28HNTQtUbM",
+  "titulo": "Novo Tempo de Guitarra",
+  "data": "",
+  "pessoas": [
+    "jorge-tuna",
+    "durval-moreirinhas"
+  ],
+  "obras": [
+    "novo-tempo-de-guitarra"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/J28HNTQtUbM/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=J28HNTQtUbM",
+      "doc": "youtube:w40313359584bd2ec",
+      "citacao": "Novo Tempo de Guitarra"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=J28HNTQtUbM",
+      "doc": "youtube:w40313359584bd2ec",
+      "citacao": "Novo Tempo de Guitarra, de Jorge Tuna"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=J28HNTQtUbM",
+      "doc": "youtube:w40313359584bd2ec",
+      "citacao": "Guitarra de Coimbra: Jorge Tuna"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=J28HNTQtUbM",
+      "doc": "youtube:w40313359584bd2ec",
+      "citacao": "Viola: Durval Moreirinhas"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2025-06-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

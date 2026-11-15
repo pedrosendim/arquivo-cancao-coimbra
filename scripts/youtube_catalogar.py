@@ -228,6 +228,9 @@ class Catalogo:
             if pp & (autoria | {"tecnico"}) or ("titulo" in pp and i in e_autor):
                 return False
             if i in self.grupos and not PALAVRAS_DE_GRUPO.search(c):
+                # um grupo com o nome de uma obra («Verdes Anos», de Carlos Paredes): o título é da peça, não do grupo
+                if c in self.obras_ok:
+                    return "interprete" in pp
                 return bool(pp & {"titulo", "interprete"})
             return True
         do_video = {self.pessoas_ok[c] for c, _, pp in p_ach if c in self.pessoas_ok and conta(c, pp)}

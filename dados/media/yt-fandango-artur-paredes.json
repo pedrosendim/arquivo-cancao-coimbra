@@ -1,0 +1,35 @@
+{
+  "id": "yt-fandango-artur-paredes",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=Mb_5RcxfcDo",
+  "titulo": "Fandango - Artur Paredes",
+  "data": "",
+  "pessoas": [
+    "artur-paredes",
+    "tiago-jose-rodrigues",
+    "simao-mota",
+    "vasco-rodrigues"
+  ],
+  "obras": [
+    "fandango-artur-paredes"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/Mb_5RcxfcDo/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Mb_5RcxfcDo",
+      "doc": "youtube:w4f8a65053b177971",
+      "citacao": "Fandango - Artur Paredes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Mb_5RcxfcDo",
+      "doc": "youtube:w4f8a65053b177971",
+      "citacao": "Fandango de Artur Paredes interpretado por Tiago Rodrigues e Simão Mota na Guitarra de Coimbra e Vasco Rodrigues na Viola de Acompanhamento no Hotel Dom Luís. (31/01/2023)"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Vasco Corgo Rodrigues» a 2025-05-05. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

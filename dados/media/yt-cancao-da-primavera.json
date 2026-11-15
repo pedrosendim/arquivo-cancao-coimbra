@@ -1,0 +1,45 @@
+{
+  "id": "yt-cancao-da-primavera",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=PJ67ydfSqRc",
+  "titulo": "Canção da Primavera",
+  "data": "",
+  "pessoas": [
+    "francisco-martins",
+    "rui-pato"
+  ],
+  "obras": [
+    "cancao-da-primavera-francisco-martins"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/PJ67ydfSqRc/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PJ67ydfSqRc",
+      "doc": "youtube:wd736b78986936834",
+      "citacao": "Canção da Primavera"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PJ67ydfSqRc",
+      "doc": "youtube:wd736b78986936834",
+      "citacao": "Canção da Primavera, de Francisco Filipe Martins."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PJ67ydfSqRc",
+      "doc": "youtube:wd736b78986936834",
+      "citacao": "Guitarra de Coimbra: Francisco Filipe Martins"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PJ67ydfSqRc",
+      "doc": "youtube:wd736b78986936834",
+      "citacao": "Violas de Acompanhamento: Rui Pato e José Martins"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2025-06-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

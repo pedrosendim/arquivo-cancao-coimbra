@@ -1,0 +1,40 @@
+{
+  "id": "yt-praxis-nova-solitario-wmv",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=ONFd-bLYJX4",
+  "titulo": "Praxis Nova - Solitário.wmv",
+  "data": "",
+  "pessoas": [
+    "praxis-nova",
+    "jose-alberto-rabaca",
+    "miguel-drago"
+  ],
+  "obras": [
+    "solitario"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/ONFd-bLYJX4/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ONFd-bLYJX4",
+      "doc": "youtube:w1c626c87f8681870",
+      "citacao": "Praxis Nova - Solitário.wmv"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ONFd-bLYJX4",
+      "doc": "youtube:w1c626c87f8681870",
+      "citacao": "Praxis Nova ao vivo em Kagoshima"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ONFd-bLYJX4",
+      "doc": "youtube:w1c626c87f8681870",
+      "citacao": "Guitarra Portuguesa: José Rabaça e Miguel Drago"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Costa» a 2010-08-01. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

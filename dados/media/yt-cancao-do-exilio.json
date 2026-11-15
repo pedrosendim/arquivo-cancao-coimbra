@@ -1,0 +1,39 @@
+{
+  "id": "yt-cancao-do-exilio",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=gqpQY4ysbWo",
+  "titulo": "Canção do Exílio",
+  "data": "",
+  "pessoas": [
+    "antonio-portugal",
+    "jose-alberto-rabaca"
+  ],
+  "obras": [
+    "cancao-do-exilio"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/gqpQY4ysbWo/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gqpQY4ysbWo",
+      "doc": "youtube:w1b08646fd0a3e9c8",
+      "citacao": "Canção do Exílio"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gqpQY4ysbWo",
+      "doc": "youtube:w1b08646fd0a3e9c8",
+      "citacao": "Canção do Exílio, letra de Manuel Alegre, música de de António Portugal."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gqpQY4ysbWo",
+      "doc": "youtube:w1b08646fd0a3e9c8",
+      "citacao": "Interpretada por Fernando Silva, na voz, José Rabaça e guitarra clássica, Carlos Costa."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Costa» a 2024-11-14. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

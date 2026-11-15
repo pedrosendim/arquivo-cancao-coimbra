@@ -1,0 +1,38 @@
+{
+  "id": "yt-desfolhada-artur-paredes",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=8QpY_cW-HMw",
+  "titulo": "Desfolhada - Artur Paredes",
+  "data": "",
+  "pessoas": [
+    "artur-paredes",
+    "jorge-gomes",
+    "simao-mota"
+  ],
+  "obras": ["desfolhada"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/8QpY_cW-HMw/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=8QpY_cW-HMw",
+      "doc": "youtube:w5a9cc1cc83e2b4ab",
+      "citacao": "Desfolhada - Artur Paredes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=8QpY_cW-HMw",
+      "doc": "youtube:w5a9cc1cc83e2b4ab",
+      "citacao": "Jorge Gomes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=8QpY_cW-HMw",
+      "doc": "youtube:w5a9cc1cc83e2b4ab",
+      "citacao": "Guitarra de Coimbra: Simão Mota"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2018-06-26. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

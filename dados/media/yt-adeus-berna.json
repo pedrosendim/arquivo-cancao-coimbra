@@ -1,0 +1,45 @@
+{
+  "id": "yt-adeus-berna",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=_u21_D417-U",
+  "titulo": "Adeus Berna",
+  "data": "",
+  "pessoas": [
+    "jorge-tuna",
+    "durval-moreirinhas"
+  ],
+  "obras": [
+    "adeus-berna"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/_u21_D417-U/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_u21_D417-U",
+      "doc": "youtube:w7c15e378efa893c2",
+      "citacao": "Adeus Berna"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_u21_D417-U",
+      "doc": "youtube:w7c15e378efa893c2",
+      "citacao": "Adeus Berna, de Jorge Tuna"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_u21_D417-U",
+      "doc": "youtube:w7c15e378efa893c2",
+      "citacao": "Guitarra de Coimbra: Jorge Tuna"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_u21_D417-U",
+      "doc": "youtube:w7c15e378efa893c2",
+      "citacao": "Viola: Durval Moreirinhas"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2025-06-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

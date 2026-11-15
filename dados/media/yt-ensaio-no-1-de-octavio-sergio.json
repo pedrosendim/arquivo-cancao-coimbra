@@ -1,0 +1,33 @@
+{
+  "id": "yt-ensaio-no-1-de-octavio-sergio",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=QHeKYovGk50",
+  "titulo": "Ensaio nº 1, de Octávio Sérgio",
+  "data": "",
+  "pessoas": [
+    "octavio-sergio",
+    "joao-pedro-monteiro"
+  ],
+  "obras": [
+    "ensaio-n-1-octavio-sergio"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/QHeKYovGk50/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=QHeKYovGk50",
+      "doc": "youtube:w8320ab0368dc0dcb",
+      "citacao": "Ensaio nº 1, de Octávio Sérgio"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=QHeKYovGk50",
+      "doc": "youtube:w8320ab0368dc0dcb",
+      "citacao": "Tema instrumental do grande compositor e guitarrista Octávio Sérgio, aqui interpretado à distância, no confinamento da casa de cada um, por João Pedro Monteiro, na guitarra portuguesa e por Carlos Costa na guitarra clássica."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Costa» a 2020-05-08. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "yt-canto-do-rio-ensaio",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=LSIEn0Rtx90",
+  "titulo": "Canto do Rio (Ensaio)",
+  "data": "",
+  "pessoas": [
+    "carlos-paredes",
+    "simao-mota"
+  ],
+  "obras": [
+    "canto-do-rio-carlos-paredes"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/LSIEn0Rtx90/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=LSIEn0Rtx90",
+      "doc": "youtube:wfad437182bea5b55",
+      "citacao": "Canto do Rio (Ensaio)"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=LSIEn0Rtx90",
+      "doc": "youtube:wfad437182bea5b55",
+      "citacao": "Canto do Rio, de Carlos Paredes."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=LSIEn0Rtx90",
+      "doc": "youtube:wfad437182bea5b55",
+      "citacao": "Guitarra de Coimbra: Simão Mota"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2024-10-10. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

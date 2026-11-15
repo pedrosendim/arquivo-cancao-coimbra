@@ -1,0 +1,43 @@
+{
+  "id": "yt-outonal",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=hn2BzVFNWp0",
+  "titulo": "Outonal",
+  "data": "",
+  "pessoas": [
+    "jorge-tuna",
+    "durval-moreirinhas"
+  ],
+  "obras": ["outonal"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/hn2BzVFNWp0/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hn2BzVFNWp0",
+      "doc": "youtube:wfa76dc6b61b35ebb",
+      "citacao": "Outonal"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hn2BzVFNWp0",
+      "doc": "youtube:wfa76dc6b61b35ebb",
+      "citacao": "Outonal, de Jorge Tuna"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hn2BzVFNWp0",
+      "doc": "youtube:wfa76dc6b61b35ebb",
+      "citacao": "Guitarra de Coimbra: Jorge Tuna"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hn2BzVFNWp0",
+      "doc": "youtube:wfa76dc6b61b35ebb",
+      "citacao": "Viola: Durval Moreirinhas"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2025-06-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

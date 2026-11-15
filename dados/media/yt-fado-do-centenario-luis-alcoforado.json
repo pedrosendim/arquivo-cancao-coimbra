@@ -1,0 +1,39 @@
+{
+  "id": "yt-fado-do-centenario-luis-alcoforado",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=D-7WvM-064A",
+  "titulo": "Fado do Centenário - Luís Alcoforado",
+  "data": "",
+  "pessoas": [
+    "luis-alcoforado",
+    "jose-mesquita",
+    "paulo-soares",
+    "jose-alberto-rabaca"
+  ],
+  "obras": ["fado-do-centenario"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/D-7WvM-064A/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=D-7WvM-064A",
+      "doc": "youtube:w43b65f32c4cb9f67",
+      "citacao": "Fado do Centenário - Luís Alcoforado"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=D-7WvM-064A",
+      "doc": "youtube:w43b65f32c4cb9f67",
+      "citacao": "\"Fado do Centenário, cantado por Luís Alcoforado, no programa televisivo de José Mesquita, Canção de Coimbra"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=D-7WvM-064A",
+      "doc": "youtube:w43b65f32c4cb9f67",
+      "citacao": "Anos 80, de 1989, acompanhado por Paulo Soares e José Rabaça em guitarra, Luís Carlos e Carlos Costa em viola."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Pedro Sendim Miranda» a 2024-12-22. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

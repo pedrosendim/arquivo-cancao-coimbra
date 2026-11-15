@@ -1,0 +1,51 @@
+{
+  "id": "yt-saudades-de-coimbra-jorge-cravo-e-trio-de-coimbra",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=oz7G2Av7NOU",
+  "titulo": "Saudades de Coimbra - Jorge Cravo e Trio de Coimbra",
+  "data": "",
+  "pessoas": [
+    "jorge-cravo",
+    "tiago-jose-rodrigues",
+    "simao-mota",
+    "vasco-rodrigues"
+  ],
+  "obras": ["saudades-de-coimbra-bettencourt"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/oz7G2Av7NOU/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oz7G2Av7NOU",
+      "doc": "youtube:w45b3b9b8bc96e4e0",
+      "citacao": "Saudades de Coimbra - Jorge Cravo e Trio de Coimbra"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oz7G2Av7NOU",
+      "doc": "youtube:w45b3b9b8bc96e4e0",
+      "citacao": "Momento musical da palestra de Jorge Cravo sobre a história da Canção de Coimbra."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oz7G2Av7NOU",
+      "doc": "youtube:w45b3b9b8bc96e4e0",
+      "citacao": "Voz: Jorge Cravo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oz7G2Av7NOU",
+      "doc": "youtube:w45b3b9b8bc96e4e0",
+      "citacao": "Guitarra de Coimbra: Tiago José Rodrigues e Simão Mota"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oz7G2Av7NOU",
+      "doc": "youtube:w45b3b9b8bc96e4e0",
+      "citacao": "Viola: Vasco Rodrigues"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2023-10-23. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

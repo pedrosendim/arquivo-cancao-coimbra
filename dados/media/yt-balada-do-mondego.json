@@ -1,0 +1,37 @@
+{
+  "id": "yt-balada-do-mondego",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=IN_hszIiMdM",
+  "titulo": "Balada do Mondego",
+  "data": "",
+  "pessoas": [
+    "francisco-martins",
+    "rui-pato"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/IN_hszIiMdM/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=IN_hszIiMdM",
+      "doc": "youtube:w2a4bdf26f8983796",
+      "citacao": "Balada do Mondego"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=IN_hszIiMdM",
+      "doc": "youtube:w2a4bdf26f8983796",
+      "citacao": "Guitarra de Coimbra: Francisco Filipe Martins"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=IN_hszIiMdM",
+      "doc": "youtube:w2a4bdf26f8983796",
+      "citacao": "Violas de Acompanhamento: Rui Pato e José Martins"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2025-06-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "yt-praxis-nova-fado-da-inquietacao-mpg",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=8SoZW98pFZw",
+  "titulo": "Praxis Nova - Fado da Inquietação.mpg",
+  "data": "",
+  "pessoas": [
+    "praxis-nova",
+    "nuno-silva",
+    "jose-alberto-rabaca"
+  ],
+  "obras": [
+    "inquietacao"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/8SoZW98pFZw/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=8SoZW98pFZw",
+      "doc": "youtube:w1757325d102a130a",
+      "citacao": "Praxis Nova - Fado da Inquietação.mpg"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=8SoZW98pFZw",
+      "doc": "youtube:w1757325d102a130a",
+      "citacao": "Voz: Nuno Silva"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=8SoZW98pFZw",
+      "doc": "youtube:w1757325d102a130a",
+      "citacao": "Guitarra Portuguesa: José Rabaça"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Costa» a 2010-11-04. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

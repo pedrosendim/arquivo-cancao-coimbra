@@ -1,0 +1,39 @@
+{
+  "id": "yt-cancao-de-alcipe",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=R-IeT8PTeCA",
+  "titulo": "Canção de Alcipe",
+  "data": "",
+  "pessoas": [
+    "francisco-martins",
+    "rui-pato"
+  ],
+  "obras": [
+    "cancao-de-alcipe"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/R-IeT8PTeCA/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=R-IeT8PTeCA",
+      "doc": "youtube:wb1a3863f81e21966",
+      "citacao": "Canção de Alcipe"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=R-IeT8PTeCA",
+      "doc": "youtube:wb1a3863f81e21966",
+      "citacao": "Guitarra de Coimbra: Francisco Filipe Martins"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=R-IeT8PTeCA",
+      "doc": "youtube:wb1a3863f81e21966",
+      "citacao": "Violas de Acompanhamento: Rui Pato e José Martins"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2025-06-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

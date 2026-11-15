@@ -1,0 +1,44 @@
+{
+  "id": "yt-viagem-incerta",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=FBZcotxCEaE",
+  "titulo": "Viagem Incerta",
+  "data": "",
+  "pessoas": [
+    "francisco-martins",
+    "rui-pato",
+    "paulo-soares"
+  ],
+  "obras": ["viagem-incerta"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/FBZcotxCEaE/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=FBZcotxCEaE",
+      "doc": "youtube:wc46636642884d2fa",
+      "citacao": "Viagem Incerta"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=FBZcotxCEaE",
+      "doc": "youtube:wc46636642884d2fa",
+      "citacao": "Viagem Incerta, de Francisco Filipe Martins"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=FBZcotxCEaE",
+      "doc": "youtube:wc46636642884d2fa",
+      "citacao": "Violas de Acompanhamento: Rui Pato e José Martins"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=FBZcotxCEaE",
+      "doc": "youtube:wc46636642884d2fa",
+      "citacao": "1º Festival de Guitarra de Coimbra (Coimbra, 2003, organização Paulo Soares)"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Simão Mota» a 2025-06-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

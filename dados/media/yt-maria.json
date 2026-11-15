@@ -1,0 +1,30 @@
+{
+  "id": "yt-maria",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=TP5Ne2FxQcE",
+  "titulo": "Maria",
+  "data": "",
+  "pessoas": [
+    "estudantina-universitaria-de-coimbra"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/TP5Ne2FxQcE/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=TP5Ne2FxQcE",
+      "doc": "youtube:wf61244659d578e96",
+      "citacao": "Maria"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=TP5Ne2FxQcE",
+      "doc": "youtube:wf61244659d578e96",
+      "citacao": "Excerto da participação da Estudantina Universitária de Coimbra no XIII Lethes"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Costa» a 2013-03-26. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

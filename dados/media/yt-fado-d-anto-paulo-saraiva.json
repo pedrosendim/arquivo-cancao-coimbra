@@ -1,0 +1,36 @@
+{
+  "id": "yt-fado-d-anto-paulo-saraiva",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=j4A5wJeOF9A",
+  "titulo": "Fado d'Anto Paulo Saraiva",
+  "data": "",
+  "pessoas": [
+    "paulo-saraiva",
+    "antonio-brojo",
+    "aurelio-dos-reis",
+    "luis-filipe-roxo",
+    "humberto-matias"
+  ],
+  "obras": [
+    "fado-d-anto"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/j4A5wJeOF9A/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=j4A5wJeOF9A",
+      "doc": "youtube:wdf6ba8f92a98f78a",
+      "citacao": "Fado d'Anto Paulo Saraiva"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=j4A5wJeOF9A",
+      "doc": "youtube:wdf6ba8f92a98f78a",
+      "citacao": "Com António Portugal, António Brojo, Aurelio Reis, Luís Filipe Roxo, Humberto Matias, Teixeira Santos, Manuel Alegre, António Crespo e Janita Salomé."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Manuel Portugal» a 2020-05-08. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

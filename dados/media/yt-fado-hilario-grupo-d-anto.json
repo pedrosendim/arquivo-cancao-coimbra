@@ -1,0 +1,32 @@
+{
+  "id": "yt-fado-hilario-grupo-d-anto",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=1wxiJsWCqTw",
+  "titulo": "Fado Hilário - Grupo d'Anto",
+  "data": "",
+  "pessoas": [
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
+  ],
+  "obras": ["fado-hilario-moderno"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/1wxiJsWCqTw/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=1wxiJsWCqTw",
+      "doc": "youtube:w553b4af5bd12c661",
+      "citacao": "Fado Hilário - Grupo d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=1wxiJsWCqTw",
+      "doc": "youtube:w553b4af5bd12c661",
+      "citacao": "Grupo d'Anto interpreta Fado Hilário com Luís Afonso na Voz, acompanhado por Mário Domingos e João Barreirinhas nas Guitarras de Coimbra e por Vasco Rodrigues na Guitarra Clássica."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Vasco Corgo Rodrigues» a 2025-05-12. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

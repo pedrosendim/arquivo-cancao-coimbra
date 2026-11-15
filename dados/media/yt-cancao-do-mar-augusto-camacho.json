@@ -1,0 +1,40 @@
+{
+  "id": "yt-cancao-do-mar-augusto-camacho",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=kDvpTvS3lb4",
+  "titulo": "Canção do Mar - Augusto Camacho",
+  "data": "",
+  "pessoas": [
+    "jose-mesquita",
+    "antonio-brojo",
+    "antonio-portugal",
+    "aurelio-dos-reis",
+    "humberto-matias"
+  ],
+  "obras": ["cancao-do-mar"],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/kDvpTvS3lb4/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kDvpTvS3lb4",
+      "doc": "youtube:w1b1e413e4f61ab0a",
+      "citacao": "Canção do Mar - Augusto Camacho"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kDvpTvS3lb4",
+      "doc": "youtube:w1b1e413e4f61ab0a",
+      "citacao": "\"Augusto Camacho canta \"Canção do Mar\", no programa de José Mesquita, Canção de Coimbra"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kDvpTvS3lb4",
+      "doc": "youtube:w1b1e413e4f61ab0a",
+      "citacao": "Acompanham-no António Brojo e António Portugal nas guitarras, Aurélio Reis, Luís Filipe e Humberto Matias nas violas."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Pedro Sendim Miranda» a 2024-12-22. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

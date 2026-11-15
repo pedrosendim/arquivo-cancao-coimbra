@@ -563,10 +563,17 @@ export async function acordes(el) {
   const leitorEl = $('#leitor'), ecra = $('#leitor-ecra');
   leitorEl.classList.add('em-acordes'); leitorEl.classList.remove('expandido');
   let ultimo = -2;
-  const sair = () => { leitorEl.classList.remove('em-acordes'); ecra.style.cssText = ''; vigiaTamanho.disconnect(); removeEventListener('acordes-progresso', aoProgresso); removeEventListener('acordes-prontos', aoProntos); removeEventListener('acordes-erro', aoErroAnalise); document.removeEventListener('pointerdown', foraDosAjustes); removeEventListener('beforeunload', avisarSaida); };
+  // a altura do cabeçalho fixo (telemóvel) e da barra do leitor, lidas quando mudam (não a cada quadro)
+  const limites = { topo: 0, leitor: 0 };
+  const lerLimites = () => { const st = getComputedStyle(document.documentElement); limites.topo = parseFloat(st.getPropertyValue('--cabecalho-h')) || 0; limites.leitor = parseFloat(st.getPropertyValue('--leitor-h')) || 0; };
+  lerLimites(); addEventListener('resize', lerLimites); const vigiaLimites = setInterval(lerLimites, 1000);
+  const sair = () => { clearInterval(vigiaLimites); removeEventListener('resize', lerLimites); leitorEl.classList.remove('em-acordes'); ecra.style.cssText = ''; vigiaTamanho.disconnect(); removeEventListener('acordes-progresso', aoProgresso); removeEventListener('acordes-prontos', aoProntos); removeEventListener('acordes-erro', aoErroAnalise); document.removeEventListener('pointerdown', foraDosAjustes); removeEventListener('beforeunload', avisarSaida); };
   function quadro() {
     if (!el.isConnected || leitorAtual().relogio !== rel) { sair(); return; }
-    const r = $('#ac-video', el).getBoundingClientRect(); ecra.style.cssText = `position:fixed;left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px;z-index:31;border-radius:14px`;
+    // o vídeo fica por cima de tudo (posição fixa): ao descer a página, corta-se o que passaria por cima do cabeçalho fixo
+    // (telemóvel) ou da barra do leitor, em baixo
+    const r = $('#ac-video', el).getBoundingClientRect(), cima = Math.max(0, limites.topo - r.top), baixo = Math.max(0, r.bottom - (innerHeight - limites.leitor));
+    ecra.style.cssText = `position:fixed;left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px;z-index:31;border-radius:14px${cima || baixo ? `;clip-path:inset(${Math.min(r.height, cima)}px 0 ${Math.min(r.height, baixo)}px 0 round 14px)` : ''}`;
     let t = tempoSuave();
     if (ab.repetir && ab.a != null && ab.b > ab.a && t >= ab.b && !gesto) { rel.irPara(ab.a); t = ab.a; }
     const i = emQue(t);
