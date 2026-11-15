@@ -1,0 +1,52 @@
+{
+  "id": "aurelino-costa",
+  "tipo": "pessoa",
+  "nome": "Aurelino Costa",
+  "nomes_alternativos": [],
+  "papeis": [
+    "poeta",
+    "letrista"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "letra de «Canto a Coimbra» (música de Vítor Almeida e Silva)",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=YA9YiKXNsVw",
+          "doc": "youtube:w761f54ea6a69ee32",
+          "citacao": "Letra: Aurelino Costa"
+        },
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2011/12/rui-lucas.html",
+          "doc": "gc-iv:3578838377118657625",
+          "citacao": "Rui Lucas em \"Canto a Coimbra\" de Aurelino Costa e Victor Almeida e Silva, acompanhado pelo grupo Raízes de Coimbra."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "publicacao",
+      "valor": "livros de poemas (ex.: com desenhos de Anxo Pastor, Edições do Buraco, 2005)",
+      "data": "2005",
+      "fontes": [
+        {
+          "fonte": "gc-ii",
+          "url": "https://guitarrasdecoimbra.blogspot.com/2008/12/mais-um-livro-de-poemas-de-aurelino.html",
+          "doc": "gc-ii:2475557384514276149",
+          "citacao": "Mais um livro de poemas de Aurelino Costa, com desenhos de Anxo Pastror. Edições do Buraco, ano de 2005."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

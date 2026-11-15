@@ -1,0 +1,59 @@
+{
+  "id": "alvaro-bandeira",
+  "tipo": "pessoa",
+  "nome": "Álvaro Bandeira",
+  "nomes_alternativos": [],
+  "papeis": [
+    "violista"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "viola no Grupo de Fados com Jorge Godinho e José Niza (guitarras) e Levy Baptista (viola), em Angola",
+      "fontes": [
+        {
+          "fonte": "gc-ii",
+          "url": "https://guitarrasdecoimbra.blogspot.com/2008/03/blog-post.html",
+          "doc": "gc-ii:4911526081352462474",
+          "citacao": "O grupo de Fados era constituído por Jorge Godinho e José Niza (guitarra), Levy Baptista e Álvaro Bandeira (viola); Barros Madeira, José Afonso dos Santos, José A. Ferreira de Campos, António José de Sousa Pereira e Lacerda e Megre eram os cantores."
+        }
+      ],
+      "conflito": false,
+      "nota": "Biografia de Jorge Godinho; o post cita o Notícia!, Semanário Ilustrado de Luanda."
+    },
+    {
+      "campo": "atuacao",
+      "valor": "viola no programa «Canção de Coimbra - Anos 80», de José Mesquita (1989)",
+      "data": "1989",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/05/fernando-rolim-que-vai-ser-homenageado.html",
+          "doc": "gc-iii:2466497382734319595",
+          "citacao": "Aqui apresenta-se no programa televisivo de José Mesquita, Canção de Coimbra - Anos 80, de 1989, acompanhado por Francisco Vasconcelos (g), Alcindo Costa (g), João Alpoim (v) e Álvaro Bandeira (v)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "acompanhou",
+      "alvo": "fernando-rolim",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/05/fernando-rolim-que-vai-ser-homenageado.html",
+          "doc": "gc-iii:2466497382734319595",
+          "citacao": "Aqui apresenta-se no programa televisivo de José Mesquita, Canção de Coimbra - Anos 80, de 1989, acompanhado por Francisco Vasconcelos (g), Alcindo Costa (g), João Alpoim (v) e Álvaro Bandeira (v)."
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

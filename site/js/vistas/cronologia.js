@@ -77,7 +77,7 @@ const TIPOS = { nascimento: 'Nascimentos', morte: 'Mortes', pessoa: 'Vida e carr
 export function cronologia(el, params) {
   const todos = eventos();
   if (!todos.length) {
-    el.innerHTML = html`<div class="conteudo"><header class="cabecalho"><p class="sobretitulo">Estudar</p><h1>Cronologia</h1></header>${vazioCurado('factos datados')}</div>`.s;
+    el.innerHTML = html`<div class="conteudo"><header class="cabecalho cabecalho-lista"><h1>Cronologia</h1></header>${vazioCurado('factos datados')}</div>`.s;
     return;
   }
   let pessoas = (params.pessoa || '').split(',').filter(Boolean);
@@ -93,7 +93,7 @@ export function cronologia(el, params) {
     .map((id) => ({ valor: id, nome: nomeDe(id), n: nEventos[id] || 0 }));
 
   el.innerHTML = html`<div class="conteudo">
-    <header class="cabecalho"><p class="sobretitulo">Estudar</p><h1>Cronologia</h1>
+    <header class="cabecalho cabecalho-lista"><h1>Cronologia</h1>
       <p class="lead">Todos os factos com data, de todas as fichas, numa só linha do tempo.</p></header>
     <div class="barra-filtros">
       ${filtroMultiplo({ id: 'pessoa', todos: 'Todas as pessoas', unidade: ['pessoa', 'pessoas'], opcoes: opcoesPessoas, escolhidos: pessoas })}

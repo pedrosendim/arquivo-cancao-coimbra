@@ -1,0 +1,43 @@
+{
+  "id": "luis-silva",
+  "tipo": "pessoa",
+  "nome": "Luís Silva",
+  "nomes_alternativos": [],
+  "papeis": [],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "toca «Passatempo» de Artur Paredes com o Grupo In Illo Tempore, Serenata da Festa das Latas (2014)",
+      "data": "2014",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/serenata-da-festa-das-latas-2014.html",
+          "doc": "gc-v:8526279570400192904",
+          "citacao": "Serenata da Festa das Latas, 2014. Grupo In Illo Tempore. Luís Silva toca \"Passatempo\" de Artur Paredes, acompanhado à guitarra por Manuel Coroa e à viola por Steve Fernandes."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "membro_de",
+      "alvo": "grupo-in-illo-tempore",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/serenata-da-festa-das-latas-2014.html",
+          "doc": "gc-v:8526279570400192904",
+          "citacao": "Serenata da Festa das Latas, 2014. Grupo In Illo Tempore. Luís Silva toca \"Passatempo\" de Artur Paredes, acompanhado à guitarra por Manuel Coroa e à viola por Steve Fernandes."
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

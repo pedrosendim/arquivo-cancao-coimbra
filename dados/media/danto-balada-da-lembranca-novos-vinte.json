@@ -6,15 +6,46 @@
   "titulo": "Balada da Lembrança | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "jose-alberto-rabaca",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "balada-da-lembranca"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/Dt-1rboy9gk/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=Dt-1rboy9gk"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Dt-1rboy9gk",
+      "doc": "youtube:waffdb7d64d1950ed",
+      "citacao": "Balada da Lembrança | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Dt-1rboy9gk",
+      "doc": "youtube:waffdb7d64d1950ed",
+      "citacao": "Guitarra de Coimbra: Mário Domingos, João Barreirinhas e José Rabaça"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Dt-1rboy9gk",
+      "doc": "youtube:waffdb7d64d1950ed",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Dt-1rboy9gk",
+      "doc": "youtube:waffdb7d64d1950ed",
+      "citacao": "Voz: Luís Afonso"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada da Lembrança | Novos Vinte». O título não nomeia os intérpretes.",

@@ -1,0 +1,50 @@
+{
+  "id": "cantico-de-um-pescador",
+  "titulo": "Cântico de um Pescador",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "antonio-toscano"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: António Toscano",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=g81mOJnopK4",
+          "doc": "youtube:wf3f5e0965e9b9733",
+          "citacao": "Música: António Toscano"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Letra: Leonel Neves",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=g81mOJnopK4",
+          "doc": "youtube:wf3f5e0965e9b9733",
+          "citacao": "Letra: Leonel Neves"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g81mOJnopK4",
+      "doc": "youtube:wf3f5e0965e9b9733",
+      "citacao": "Cântico de um Pescador - Grupo de Fado MAIO | Serenata Monumental 2022"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

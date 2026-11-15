@@ -1,0 +1,32 @@
+{
+  "id": "yt-balada-do-rei-vadio",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=p4k77IWGTxA",
+  "titulo": "Balada do Rei Vadio",
+  "data": "",
+  "pessoas": [
+    "luiz-goes"
+  ],
+  "obras": [
+    "balada-do-rei-vadio"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/p4k77IWGTxA/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=p4k77IWGTxA",
+      "doc": "youtube:wc1c47e390225415d",
+      "citacao": "Balada do Rei Vadio"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=p4k77IWGTxA",
+      "doc": "youtube:wc1c47e390225415d",
+      "citacao": "Leonel Neves/Luis Goes"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «capasnegrascoimbra» a 2011-05-15. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

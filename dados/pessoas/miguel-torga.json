@@ -1,0 +1,67 @@
+{
+  "id": "miguel-torga",
+  "tipo": "pessoa",
+  "nome": "Miguel Torga",
+  "nomes_alternativos": [
+    "Adolfo Rocha"
+  ],
+  "papeis": [
+    "poeta",
+    "letrista"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "letra de «Exaltação» (música de João Branco), cantada por Mário Rovira com o grupo Raízes de Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2009/11/lancamento-do-cd-280-anos-depois.html",
+          "doc": "gc-iii:7884147210498019151",
+          "citacao": "É a nº 7, Exaltação, com letra de Miguel Torga."
+        },
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=P9jdUhApBvw",
+          "doc": "youtube:w4eef987d584c180e",
+          "citacao": "Fado com letra de Miguel Torga e música de João Branco."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "«Exaltação» de Miguel Torga e João Branco",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/11/mario-rovira-canta-exaltacao-de-miguel.html",
+          "doc": "gc-iii:4468290907797427266",
+          "citacao": "Mário Rovira canta \"Exaltação\" de Miguel Torga e João Branco."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "nome civil: Adolfo Rocha",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/04/in-memoriam.html",
+          "doc": "gc-v:2719936740123050105",
+          "citacao": "MIGUEL TORGA (Adolfo Rocha)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

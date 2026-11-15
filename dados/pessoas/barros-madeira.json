@@ -1,0 +1,241 @@
+{
+  "id": "barros-madeira",
+  "tipo": "pessoa",
+  "nome": "Barros Madeira",
+  "nomes_alternativos": [
+    "João Barros Madeira"
+  ],
+  "papeis": [
+    "cantor",
+    "compositor"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+      "doc": "gc-v:5623589605618553580",
+      "citacao": "Chega-nos a notícia do falecimento do Dr. JOÃO BARROS MADEIRA (Loulé, 03.08.1934-21.01.2021), filho de David Mendes Madeira e de Joana d'Aragão Barros, associado que foi do Orfeon Académico e da TAUC, dirigente associativo em Coimbra e reputado cantor-serenateiro na década de 1950 e nos inícios dos anos sessenta."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+      "doc": "gc-v:5623589605618553580",
+      "citacao": "Frequentou a FM da UC entre 1953-1962, com passagem prévia pelo Liceu João de Deus (Faro)."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+      "doc": "gc-v:5623589605618553580",
+      "citacao": "Barros Madeira foi, no vulto e na voz, uma espécie de Luciano Pavarotti da Academia de Coimbra, tenor dotado de pontentíssimo registo que em 1962 fez um sucesso estrondoso na digressão do Orfeon Académico aos USA com o tema Fado de Santa Clara"
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+      "doc": "gc-v:5623589605618553580",
+      "citacao": "Concluído curso, exerceu medicina no Algarve, teve militância política e dedicou-se à criação, treino e venda de pombos correios."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "João Barros Madeira",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "Dr. JOÃO BARROS MADEIRA"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Loulé, 3 de agosto de 1934",
+      "data": "1934-08-03",
+      "local": "Loulé",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "JOÃO BARROS MADEIRA (Loulé, 03.08.1934-21.01.2021)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "21 de janeiro de 2021",
+      "data": "2021-01-21",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "JOÃO BARROS MADEIRA (Loulé, 03.08.1934-21.01.2021)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "Faculdade de Medicina da UC (1953-1962); Liceu João de Deus (Faro)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "Frequentou a FM da UC entre 1953-1962, com passagem prévia pelo Liceu João de Deus (Faro)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "profissao",
+      "valor": "médico no Algarve",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "Concluído curso, exerceu medicina no Algarve"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "associado do Orfeon Académico e da TAUC; cantor-serenateiro na década de 1950 e inícios de 60",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "associado que foi do Orfeon Académico e da TAUC, dirigente associativo em Coimbra e reputado cantor-serenateiro na década de 1950 e nos inícios dos anos sessenta"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "cantor no Grupo de Fados e Canções de Coimbra do Orfeon Académico, em Angola (1967)",
+      "data": "1967",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/02/orfeon-acadmico-de-coimbra-em-angola.html",
+          "doc": "gc-i:113934232821786720",
+          "citacao": "Orfeon Académico de Coimbra, em Angola, no ano de 1967. Podem ver-se os componentes do Grupo de Fados e Canções de Coimbra, António Andias e Hermínio Menino (gg), Jorge Rino (v), Barros Madeira e José Manuel Santos, cantores."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "sucesso com o «Fado de Santa Clara» na digressão do Orfeon Académico aos EUA (1962)",
+      "data": "1962",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "em 1962 fez um sucesso estrondoso na digressão do Orfeon Académico aos USA com o tema Fado de Santa Clara"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "discos com os grupos de Jorge Tuna e António Portugal",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "Deixou discos gravados com os grupos de Jorge Tuna e António Portugal."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "EP «Balada», Rapsódia EPF 5.092 (1960), acompanhado por Jorge Tuna / Jorge Godinho e Durval Moreirinhas / José Tito Mackay",
+      "data": "1960",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "EP Balada, Barros Madeira, Porto, Rapsódia EPF 5.092, 1960. Canta João Barros Madeira (tenor) acompanhado por Jorge Tuna / Jorge Godinho (ggC) e Durval Moreirinhas / José Tito Mackay (vv)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "EP «Balada da saudade», Rapsódia EPF 5.187 (1962), acompanhado por António Brojo / António Portugal e Jorge Moutinho",
+      "data": "1962",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "EP Balada da saudade, Dr. Barros Madeira, Porto, Rapsódia EPF 5.187, 1962. Solos de João Barros Madeira (tenor), acompanhado por António Brojo / António Portugal (ggC) e Jorge Moutinho (v nylon)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "autor de pelo menos duas composições coimbrãs famosas; «Balada da Saudade», música original de João Barros Madeira",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "Foi autor de pelo menos duas composições coimbrãs famosas"
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2021/01/falecimento-de-barros-madeira-1934-2021.html",
+          "doc": "gc-v:5623589605618553580",
+          "citacao": "Música original de João Barros Madeira, apresentando neste LP a primeira lição conhecida."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "cantor no convívio do Curso Médico 54/61, Castelo Branco, 10 de junho de 1999",
+      "data": "1999-06-10",
+      "local": "Castelo Branco",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/04/blog-post.html",
+          "doc": "gc-iii:1434921479156920076",
+          "citacao": "Convívio do Curso Médico - 54/61, em Castelo Branco, no dia 10 de Junho de 1999, com Octávio Sérgio (g), Manuel Mora (g), Manuel Dourado (v), Barros Madeira (c), Raúl Diniz (c) e Mário Pombo (c)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

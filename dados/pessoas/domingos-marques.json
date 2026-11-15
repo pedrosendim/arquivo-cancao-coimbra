@@ -1,0 +1,111 @@
+{
+  "id": "domingos-marques",
+  "tipo": "pessoa",
+  "nome": "Domingos Marques",
+  "nomes_alternativos": [
+    "Domingos Filomeno Marques"
+  ],
+  "papeis": [
+    "cantor"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+      "doc": "gc-v:4723822880153695074",
+      "citacao": "DOMINGOS FILOMENO MARQUES (1925-2013) nasceu no Alvito, Alentejo, e faleceu em Lisboa."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+      "doc": "gc-v:4723822880153695074",
+      "citacao": "Convidado a integrar a banda sonora do filme Capas Negras (gravado em 1946 por Armando Miranda, estreado em 1947 com retumbante sucesso de bilheteira) foi ensaiado pelo estudante da Faculdade de Medicina da Universidade de Coimbra Ângelo Vieira Araújo para vocalizar a Balada da Despedida do 5.º Ano Médico de 1944-1945"
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+      "doc": "gc-v:4723822880153695074",
+      "citacao": "A vocalização acusa de imediato ausência de escola conimbricense"
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "Domingos Filomeno Marques",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+          "doc": "gc-v:4723822880153695074",
+          "citacao": "DOMINGOS FILOMENO MARQUES (1925-2013)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Alvito, Alentejo, 1925",
+      "data": "1925",
+      "local": "Alvito",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+          "doc": "gc-v:4723822880153695074",
+          "citacao": "DOMINGOS FILOMENO MARQUES (1925-2013) nasceu no Alvito, Alentejo"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Lisboa, 2013",
+      "data": "2013",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+          "doc": "gc-v:4723822880153695074",
+          "citacao": "DOMINGOS FILOMENO MARQUES (1925-2013) nasceu no Alvito, Alentejo, e faleceu em Lisboa."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "tenor; estreou-se em 1942 na Emissora Nacional",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+          "doc": "gc-v:4723822880153695074",
+          "citacao": "Tenor, estreou-se em 1942 na Emissora Nacional"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "«Balada da Despedida do 5.º Ano Médico de 1944-1945 (Coimbra no Adeus)», de Ângelo Vieira Araújo, na banda sonora do filme «Capas Negras»",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/domingos-marques-canta-balada-da.html",
+          "doc": "gc-iii:1531291526558389479",
+          "citacao": "Domingos Marques canta \"Balada da Despedida do 5º ano Médico de 1944-45 (Coimbra no Adeus)\", de Ângelo Araújo, do filme Capas Negras, filme realizado por Armando de Miranda em 1947."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

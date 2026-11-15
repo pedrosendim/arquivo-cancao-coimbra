@@ -1,0 +1,30 @@
+{
+  "id": "yt-romance-no-1",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=LqKC_0wYoU0",
+  "titulo": "Romance nº 1",
+  "data": "",
+  "pessoas": [
+    "carlos-paredes"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/LqKC_0wYoU0/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=LqKC_0wYoU0",
+      "doc": "youtube:w928f7570e189e3f0",
+      "citacao": "Romance nº 1"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=LqKC_0wYoU0",
+      "doc": "youtube:w928f7570e189e3f0",
+      "citacao": "Carlos Paredes"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Paredes - Topic» a 2016-10-05. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

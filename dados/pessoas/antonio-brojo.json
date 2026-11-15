@@ -520,6 +520,11 @@
       ]
     }
   ],
-  "ligacoes": [],
+  "ligacoes": [
+    {
+      "rotulo": "Spotify",
+      "url": "https://open.spotify.com/artist/3ZQ7IlCJwKLG14e9g38r4i"
+    }
+  ],
   "estado_revisao": "rascunho"
 }

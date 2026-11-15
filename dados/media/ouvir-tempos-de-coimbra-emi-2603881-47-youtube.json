@@ -7,14 +7,35 @@
   "data": "",
   "pessoas": [
     "jose-mesquita",
-    "antonio-bernardino"
+    "antonio-bernardino",
+    "antonio-portugal"
   ],
-  "obras": [],
+  "obras": [
+    "trova-nova"
+  ],
   "gravacao": "tempos-de-coimbra-emi-2603881",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=veNrqstwkXY"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=veNrqstwkXY",
+      "doc": "youtube:wd7b6f059366c4054",
+      "citacao": "Trova nova"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=veNrqstwkXY",
+      "doc": "youtube:wd7b6f059366c4054",
+      "citacao": "José Mesquita"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=veNrqstwkXY",
+      "doc": "youtube:wd7b6f059366c4054",
+      "citacao": "Composer: António Portugal"
     }
   ],
   "nota": "Identificado pelo título na plataforma: vídeo «Trova nova» («Provided to YouTube by Parlophone Portugal»), do álbum «Tempo(s) De Coimbra» (℗ 2013 Warner Music Portugal). A plataforma credita só José Mesquita.",

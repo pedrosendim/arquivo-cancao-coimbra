@@ -6,7 +6,8 @@
   "titulo": "Balada Do Mondego — Artur Paredes",
   "data": "",
   "pessoas": [
-    "artur-paredes"
+    "artur-paredes",
+    "carlos-paredes"
   ],
   "obras": [
     "sonhos-dourados"
@@ -19,6 +20,18 @@
       "url": "https://www.discogs.com/release/34166371",
       "doc": "discogs:wb4aff6df37773b75",
       "citacao": "Vídeo: Artur Paredes - \"Balada do Mondego\" do disco \"Carlos Paredes / Artur Paredes\" (LP 1972) — https://www.youtube.com/watch?v=UApsNAWXBdE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=UApsNAWXBdE",
+      "doc": "youtube:wf246bc52d65e06b6",
+      "citacao": "Artur Paredes - \"Balada do Mondego\" do disco \"Carlos Paredes / Artur Paredes\" (LP 1972)"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=UApsNAWXBdE",
+      "doc": "youtube:wf246bc52d65e06b6",
+      "citacao": "Composto e tocado (guitarra de Coimbra) por Artur Paredes"
     }
   ],
   "estado_revisao": "rascunho"

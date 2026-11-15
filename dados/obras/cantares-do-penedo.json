@@ -1,0 +1,38 @@
+{
+  "id": "cantares-do-penedo",
+  "titulo": "Cantares do Penedo",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "fernando-machado-soares"
+  ],
+  "letra": [
+    "fernando-machado-soares"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra e Música: Fernando Machado Soares",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=9QIPikBBN3A",
+          "doc": "youtube:w6108444bca097bcc",
+          "citacao": "Letra e Música: Fernando Machado Soares"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=9QIPikBBN3A",
+      "doc": "youtube:w6108444bca097bcc",
+      "citacao": "Cantares do Penedo | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

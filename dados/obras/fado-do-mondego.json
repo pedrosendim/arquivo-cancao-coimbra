@@ -1,0 +1,29 @@
+{
+  "id": "fado-do-mondego",
+  "titulo": "Fado do Mondego",
+  "titulos_alternativos": [],
+  "genero": "fado",
+  "musica": [
+    "joao-bagao"
+  ],
+  "letra": [
+    "edmundo-de-bettencourt"
+  ],
+  "ano": "",
+  "factos": [],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=KpnU6t_WbeI",
+      "doc": "youtube:w564e90473cc11c25",
+      "citacao": "Música: João Bagão\nLetra: Edmundo Bettencourt"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=aDEYeNp0pTE",
+      "doc": "youtube:w17cc236070cde905",
+      "citacao": "Letra: Dr. Edmundo Bettencourt\nMúsica: João Bagão"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

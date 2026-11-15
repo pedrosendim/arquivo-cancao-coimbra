@@ -6,15 +6,47 @@
   "titulo": "Balada da Despedida 2023/2024 | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "pedro-sendim-miranda",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "balada-da-despedida-2023-2024-danto"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/-TKeskbXh2c/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=-TKeskbXh2c"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=-TKeskbXh2c",
+      "doc": "youtube:wac72e5a6b67e7546",
+      "citacao": "Balada da Despedida 2023/2024 | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=-TKeskbXh2c",
+      "doc": "youtube:wac72e5a6b67e7546",
+      "citacao": "Voz: Tiago Rocha, Luís Afonso e Pedro Sendim Miranda"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=-TKeskbXh2c",
+      "doc": "youtube:wac72e5a6b67e7546",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas e Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=-TKeskbXh2c",
+      "doc": "youtube:wac72e5a6b67e7546",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada da Despedida 2023/2024 | Novos Vinte». O título não nomeia os intérpretes.",

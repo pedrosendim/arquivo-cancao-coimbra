@@ -6,15 +6,38 @@
   "titulo": "Variações em Sol Maior | Grupo de Fado d'Anto",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "variacoes-em-sol-maior-artur-paredes"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/HkCSjQ-5R3o/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=HkCSjQ-5R3o"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=HkCSjQ-5R3o",
+      "doc": "youtube:w49b3d7fbbf26986d",
+      "citacao": "Variações em Sol Maior | Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=HkCSjQ-5R3o",
+      "doc": "youtube:w49b3d7fbbf26986d",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=HkCSjQ-5R3o",
+      "doc": "youtube:w49b3d7fbbf26986d",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Variações em Sol Maior | Grupo de Fado d'Anto».",

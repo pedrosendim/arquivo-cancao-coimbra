@@ -1,0 +1,50 @@
+{
+  "id": "beijo-sagrado",
+  "titulo": "Beijo Sagrado",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "grupo-de-fado-danto"
+  ],
+  "letra": [
+    "grupo-de-fado-danto"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra e Música: Grupo de Fado d'Anto",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=n36t40tBx94",
+          "doc": "youtube:w9aa81939d8d29d87",
+          "citacao": "Letra e Música: Grupo de Fado d'Anto"
+        },
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=BwqPLlrLtc0",
+          "doc": "youtube:w4c3d9fbcb5bdb433",
+          "citacao": "Letra e Música: Grupo de Fado d'Anto"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=n36t40tBx94",
+      "doc": "youtube:w9aa81939d8d29d87",
+      "citacao": "Beijo Sagrado | A Nossa Tarde"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=BwqPLlrLtc0",
+      "doc": "youtube:w4c3d9fbcb5bdb433",
+      "citacao": "Beijo Sagrado | Novos Vinte"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

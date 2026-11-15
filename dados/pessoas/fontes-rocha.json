@@ -1,0 +1,146 @@
+{
+  "id": "fontes-rocha",
+  "tipo": "pessoa",
+  "nome": "Fontes Rocha",
+  "nomes_alternativos": [],
+  "papeis": [
+    "guitarrista"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/06/fernando-machado-soares-canta-teu-nome.html",
+      "doc": "gc-iii:5098394656872324319",
+      "citacao": "Fernando Machado Soares canta \"Teu Nome\", no programa televisivo Canção de Coimbra - Anos 80, de José Mesquita, de 1989. É acompanhado por Fontes Rocha na guitarra e Durval Moreirinhas na viola."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/12/jose-mesquita-canta-lagrima-no-programa.html",
+      "doc": "gc-iii:1857657565181188024",
+      "citacao": "José Mesquita canta \"Lágrima\", no programa de Mário Martins, da primeira metade da década de 90. É acompanhado em guitarra por Fontes Rocha e Ricardo Rocha; em viola, por Durval Moreirinhas."
+    },
+    {
+      "fonte": "gc-iv",
+      "url": "https://guitarrasdecoimbra2.blogspot.com/2011/05/fernando-machado-soares-canta-coimbra.html",
+      "doc": "gc-iv:7628052360565235986",
+      "citacao": "Acompanham-no Durval Moreirinhas e Fontes Rocha, este pai do José Rodrigues Rocha do Grupo de Águeda e avô do famosíssimo Ricardo Rocha."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "atividade",
+      "valor": "«um dos maiores vultos da Guitarra de Lisboa»",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2012/12/fontes-rocha-um-dos-maiores-vultos-da.html",
+          "doc": "gc-iv:8829949594412894045",
+          "citacao": "Fontes Rocha, um dos maiores vultos da Guitarra de Lisboa"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "acompanhou Fernando Machado Soares, em guitarra, no programa «Canção de Coimbra - Anos 80» (1989)",
+      "data": "1989",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/06/fernando-machado-soares-canta-teu-nome.html",
+          "doc": "gc-iii:5098394656872324319",
+          "citacao": "É acompanhado por Fontes Rocha na guitarra e Durval Moreirinhas na viola."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "acompanhou José Mesquita, em guitarra, com Ricardo Rocha, no programa de Mário Martins (primeira metade da década de 90)",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/12/jose-mesquita-canta-lagrima-no-programa.html",
+          "doc": "gc-iii:1857657565181188024",
+          "citacao": "É acompanhado em guitarra por Fontes Rocha e Ricardo Rocha; em viola, por Durval Moreirinhas."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "acompanhou Amália Rodrigues, em guitarra, na «Canção das Lágrimas» (música de Armando do Carmo Goes)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/amalia-rodrigues.html",
+          "doc": "gc-v:8521307605306373832",
+          "citacao": "CANÇÃO DAS LÁGRIMAS (Lágrimas que a gente chora), música de Armando do Carmo Goes, por Amália Rodrigues, num programa televisivo dirigido por Joaquim Letria. ... Acompanham-na Fontes Rocha e Carlos Gonçalves(?) em guitarra"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "colaborações de Fontes Rocha/Ricardo Rocha com Fernando Machado Soares",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/04/cano-de-coimbra-reflexes-iv.html",
+          "doc": "gc-i:114412121430905918",
+          "citacao": "Basta relembrar as colaborações de Fontes Rocha/Ricardo Rocha com Fernando Machado Soares"
+        }
+      ],
+      "conflito": false,
+      "nota": "Texto de José Mesquita, «Canção de Coimbra / Reflexões (IV)»."
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "acompanhou",
+      "alvo": "fernando-machado-soares",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/06/fernando-machado-soares-canta-teu-nome.html",
+          "doc": "gc-iii:5098394656872324319",
+          "citacao": "Fernando Machado Soares canta \"Teu Nome\", no programa televisivo Canção de Coimbra - Anos 80, de José Mesquita, de 1989. É acompanhado por Fontes Rocha na guitarra"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "jose-mesquita",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/12/jose-mesquita-canta-lagrima-no-programa.html",
+          "doc": "gc-iii:1857657565181188024",
+          "citacao": "José Mesquita canta \"Lágrima\", no programa de Mário Martins, da primeira metade da década de 90. É acompanhado em guitarra por Fontes Rocha e Ricardo Rocha"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "amalia-rodrigues",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/amalia-rodrigues.html",
+          "doc": "gc-v:8521307605306373832",
+          "citacao": "por Amália Rodrigues, num programa televisivo dirigido por Joaquim Letria. ... Acompanham-na Fontes Rocha"
+        }
+      ],
+      "nota": "«Canção das Lágrimas», música de Armando do Carmo Goes."
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "rosas-brancas-afonso-de-sousa",
+  "titulo": "Rosas Brancas",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "afonso-de-sousa"
+  ],
+  "letra": [
+    "afonso-de-sousa"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "O vídeo «Rosas Brancas | Grupo de Fado d'Anto» tem na descrição o título «DESALENTO», letra e música de Afonso de Sousa",
+      "data": "",
+      "local": "",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=IK6tVSUw0NY",
+          "doc": "youtube:w64a898d30e1bd6f6",
+          "citacao": "«DESALENTO»\nLetra e Música: Afonso de Sousa"
+        }
+      ],
+      "conflito": false,
+      "nota": "O título do vídeo diz «Rosas Brancas» e a descrição diz «DESALENTO»; a fonte não explica a diferença."
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=bKql_b9zdew",
+      "doc": "youtube:w05fcde2362967509",
+      "citacao": "Rosas Brancas - Excerto da Serenata Monumental de 2021\n\nMúsica: Afonso de Sousa\nLetra: Afonso de Sousa"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

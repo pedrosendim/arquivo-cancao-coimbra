@@ -6,15 +6,45 @@
   "titulo": "O Meu Desejo | Estrelas ao Sábado",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda"
   ],
-  "obras": [],
+  "obras": [
+    "o-meu-desejo-luiz-goes"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/D1wUhN9fTZY/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=D1wUhN9fTZY"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=D1wUhN9fTZY",
+      "doc": "youtube:w691cb75214b749a9",
+      "citacao": "O Meu Desejo | Estrelas ao Sábado"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=D1wUhN9fTZY",
+      "doc": "youtube:w691cb75214b749a9",
+      "citacao": "Guitarra: João Barreirinhas, Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=D1wUhN9fTZY",
+      "doc": "youtube:w691cb75214b749a9",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=D1wUhN9fTZY",
+      "doc": "youtube:w691cb75214b749a9",
+      "citacao": "Voz: Pedro Sendim"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «O Meu Desejo | Estrelas ao Sábado». O título não nomeia os intérpretes.",

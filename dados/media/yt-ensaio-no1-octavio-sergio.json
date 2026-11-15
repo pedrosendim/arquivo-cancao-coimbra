@@ -1,0 +1,32 @@
+{
+  "id": "yt-ensaio-no1-octavio-sergio",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=Et0dnbFhn6U",
+  "titulo": "Ensaio nº1 - Octávio Sérgio",
+  "data": "",
+  "pessoas": [
+    "octavio-sergio",
+    "guilherme-ala",
+    "simao-mota"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/Et0dnbFhn6U/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Et0dnbFhn6U",
+      "doc": "youtube:w0d9fed40505a8606",
+      "citacao": "Ensaio nº1 - Octávio Sérgio"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Et0dnbFhn6U",
+      "doc": "youtube:w0d9fed40505a8606",
+      "citacao": "Ensaio nº1, de Octávio Sérgio, interpretado por Guilherme Ala, acompanhado por Simão Mota à viola."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «MAIO Associação Cultural de Fado de Coimbra» a 2023-01-24. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

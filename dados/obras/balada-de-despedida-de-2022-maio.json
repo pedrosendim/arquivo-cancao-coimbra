@@ -1,0 +1,61 @@
+{
+  "id": "balada-de-despedida-de-2022-maio",
+  "titulo": "Balada de Despedida de 2022",
+  "titulos_alternativos": [],
+  "genero": "balada",
+  "musica": [
+    "anselmo-batista",
+    "francisco-cidade",
+    "francisco-zagalo",
+    "luis-carvalho"
+  ],
+  "letra": [],
+  "ano": "",
+  "letras": [
+    {
+      "id": "youtube-serenata-monumental-2022",
+      "rotulo": "Publicada na descrição do vídeo da Serenata Monumental de 2022 (canal da MAIO)",
+      "citacao": "Chego a Coimbra,\nOlhei, ouvi\nAo escutar a velha Cabra,\nSoube que era aqui\n\nPelos teus caminhos\nMuitos sonhos me acompanharam,\nAlguns levo comigo,\nAmizades que ficaram\n\nCoimbra...\nLembra a canção\nQue um dia te cantei,\nCom as minhas fitas\nEm MAIO voltarei\n\nLembra a canção\nQue um dia te cantei,\nÉs a saudade\nQue nunca esquecerei\n\nSente-se a saudade\nDestes a anos a terminar,\nForam sonhos que vivi\nDos quais não quero acordar\n\nAgora deixo-te aqui\nNuma lágrima de despedida,\nPara a nova geração\nTe amar como te amei um dia\n\nCoimbra...\nLembra a canção\nQue um dia te cantei,\nCom as minhas fitas\nEm MAIO voltarei\n\nLembra a canção\nQue um dia te cantei,\nÉs a saudade\nQue nunca esquecerei!",
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oXce7PehxgA",
+      "doc": "youtube:wa1b45059a56d2451"
+    }
+  ],
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Composição: Anselmo Batista, Diogo Ferraro, Francisco Cidade, Francisco Zagalo, Luís Carvalho e Pedro Andrade",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=oXce7PehxgA",
+          "doc": "youtube:wa1b45059a56d2451",
+          "citacao": "Composição: Anselmo Batista, Diogo Ferraro, Francisco Cidade, Francisco Zagalo, Luís Carvalho e Pedro Andrade"
+        },
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=nvyqFHxOJIs",
+          "doc": "youtube:wadd0a9e8788fff24",
+          "citacao": "Composição: Anselmo Batista, Diogo Ferraro, Francisco Cidade, Francisco Zagalo, Luís Carvalho e Pedro Andrade"
+        }
+      ],
+      "conflito": false,
+      "nota": "A descrição diz «Composição», sem separar música e letra; registaram-se em «música» os nomes que têm ficha (Diogo Ferraro e Pedro Andrade não têm)."
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oXce7PehxgA",
+      "doc": "youtube:wa1b45059a56d2451",
+      "citacao": "Balada de Despedida de 2022 - Grupo de Fado MAIO | Serenata Monumental 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nvyqFHxOJIs",
+      "doc": "youtube:wadd0a9e8788fff24",
+      "citacao": "Balada de Despedida de 2022 - Grupo de Fado MAIO | Grande Gala do XVIII Mês do Fado"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

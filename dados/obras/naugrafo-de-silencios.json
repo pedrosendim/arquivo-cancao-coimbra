@@ -1,0 +1,53 @@
+{
+  "id": "naugrafo-de-silencios",
+  "titulo": "Náugrafo de Silêncios",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "luis-carlos-santos"
+  ],
+  "letra": [],
+  "ano": "",
+  "letras": [
+    {
+      "id": "descricao-video-francisco-costa",
+      "rotulo": "Na descrição do vídeo de Francisco Costa com o Ensemble da Orquestra Clássica do Centro (YouTube)",
+      "citacao": "De madrugada, ao céu roubo uma estrela \nE guardo-a junto ao peito, que é só teu;   \nE no peito da lua há mil janelas\nE numa delas moras tu, morro eu…\n\nNaufrago-me em silencios de segredos,\nCansei a roupa na pele de ser gente,\nJá o sangue é maldito e o vinho azedo\nAnte a vida e a morte sou indiferente",
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=DpIurpJ8ZXA",
+      "doc": "youtube:w53cf8f8fbabb5872"
+    }
+  ],
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra: José Luis Gordo",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=DpIurpJ8ZXA",
+          "doc": "youtube:w53cf8f8fbabb5872",
+          "citacao": "Letra: José Luis Gordo | Musica: Luis C. Santos"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=DpIurpJ8ZXA",
+      "doc": "youtube:w53cf8f8fbabb5872",
+      "citacao": "NÁUGRAFO DE SILÊNCIOS"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=DpIurpJ8ZXA",
+      "doc": "youtube:w53cf8f8fbabb5872",
+      "citacao": "Letra: José Luis Gordo | Musica: Luis C. Santos"
+    }
+  ],
+  "estado_revisao": "rascunho",
+  "nota": "Título como está na descrição do vídeo («NÁUGRAFO DE SILÊNCIOS»)."
+}

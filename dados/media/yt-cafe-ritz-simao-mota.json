@@ -1,0 +1,31 @@
+{
+  "id": "yt-cafe-ritz-simao-mota",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=kngdET5vQbc",
+  "titulo": "Café Ritz - Simão Mota",
+  "data": "",
+  "pessoas": [
+    "simao-mota",
+    "vasco-rodrigues"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/kngdET5vQbc/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kngdET5vQbc",
+      "doc": "youtube:w8c01148474715f42",
+      "citacao": "Café Ritz - Simão Mota"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kngdET5vQbc",
+      "doc": "youtube:w8c01148474715f42",
+      "citacao": "Café Ritz, de Simão Mota, interpretado pelo próprio, acompanhado à viola por Vasco Rodrigues."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «MAIO Associação Cultural de Fado de Coimbra» a 2023-01-24. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

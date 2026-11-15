@@ -154,12 +154,13 @@
       "estado": "aprovada",
       "decidido_em": "2026-10-28",
       "uso": [
-        "media"
+        "media",
+        "factos"
       ],
       "recolha": {
         "metodo": "manual"
       },
-      "notas": "Pedido pelo utilizador para audição. Só media: títulos e descrições de vídeos NÃO sustentam factos."
+      "notas": "Pedido pelo utilizador para audição. Os títulos e as descrições dos vídeos NÃO sustentam factos das fichas das pessoas. Decisão do fundador (13-11-2026): nos canais e playlists que ele indicou (canais de pessoas que publicam Canção de Coimbra), a descrição de cada vídeo serve para ligar o vídeo às pessoas e obras que nomeia (quem canta, quem toca, autores), com a frase da descrição como citação. Decisões do fundador de 13 e 14-11-2026 («podes e deves ir buscar quem tocou e de quem é a música / letra»; «todas as músicas que fores encontrando podes ir catalogando e colocando no obras e letras»): por isso o uso «factos», mas só nas obras — a autoria (música, letra) e a letra que a própria descrição publica, com a frase como citação e as divergências à vista. Recolha por scripts/youtube_canal.py (página pública de cada vídeo; nunca as páginas dos canais nem a pesquisa)."
     },
     {
       "id": "spotify",

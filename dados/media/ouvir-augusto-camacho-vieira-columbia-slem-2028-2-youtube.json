@@ -6,15 +6,50 @@
   "titulo": "Fado do Mondego — Augusto Camacho Vieira",
   "data": "",
   "pessoas": [
-    "augusto-camacho-vieira"
+    "augusto-camacho-vieira",
+    "joao-bagao",
+    "fernando-m-xavier",
+    "antonio-leao-ferreira-alves"
   ],
-  "obras": [],
+  "obras": [
+    "fado-do-mondego"
+  ],
   "gravacao": "augusto-camacho-vieira-columbia-slem-2028",
   "miniatura": "https://i.ytimg.com/vi/aDEYeNp0pTE/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=aDEYeNp0pTE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=aDEYeNp0pTE",
+      "doc": "youtube:w17cc236070cde905",
+      "citacao": "Augusto Camacho Vieira - Fado do Mondego"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=aDEYeNp0pTE",
+      "doc": "youtube:w17cc236070cde905",
+      "citacao": "Música: João Bagão"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=aDEYeNp0pTE",
+      "doc": "youtube:w17cc236070cde905",
+      "citacao": "Guitarras: João Bagão e Dr."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=aDEYeNp0pTE",
+      "doc": "youtube:w17cc236070cde905",
+      "citacao": "Fernando Xavier"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=aDEYeNp0pTE",
+      "doc": "youtube:w17cc236070cde905",
+      "citacao": "António Leão Ferreira Alves"
     }
   ],
   "nota": "identificado pelo título na plataforma: vídeo «Augusto Camacho Vieira - Fado do Mondego» (canal Augusto Camacho Vieira). O vídeo não indica o disco.",

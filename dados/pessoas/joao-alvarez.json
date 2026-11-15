@@ -1,0 +1,58 @@
+{
+  "id": "joao-alvarez",
+  "tipo": "pessoa",
+  "nome": "João Alvarez",
+  "nomes_alternativos": [],
+  "papeis": [
+    "guitarrista"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "«Maio de 78», de Jorge Gomes, com Durval Moreirinhas, na Aula Magna de Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2011/07/blog-post.html",
+          "doc": "gc-iv:2697547743896735820",
+          "citacao": "\"Maio de 78\" de Jorge Gomes, por João Alvarez e Durval Moreirinhas, na Aula Magna de Lisboa."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "acompanhou à guitarra Luiz Goes e Carlos Carranca (Culturgest)",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/09/coimbra-o-canto-guitarra-e-poesia-dia-2.html",
+          "doc": "gc-iii:7165542331101445475",
+          "citacao": "com LUIZ GOES e CARLOS CARRANCA, acompanhados à guitarra por JOÃO ALVAREZ e à viola por DURVAL MOREIRINHAS"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "acompanhou",
+      "alvo": "luiz-goes",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/09/coimbra-o-canto-guitarra-e-poesia-dia-2.html",
+          "doc": "gc-iii:7165542331101445475",
+          "citacao": "com LUIZ GOES e CARLOS CARRANCA, acompanhados à guitarra por JOÃO ALVAREZ"
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

@@ -6,15 +6,43 @@
   "titulo": "Tempos de Neto | Grupo de Fado d'Anto | Serenata da Latada 2023",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "tempos-de-neto"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/d90oWK2e5nE/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=d90oWK2e5nE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=d90oWK2e5nE",
+      "doc": "youtube:w3115b8df4d5acea2",
+      "citacao": "Tempos de Neto | Grupo de Fado d'Anto | Serenata da Latada 2023"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=d90oWK2e5nE",
+      "doc": "youtube:w3115b8df4d5acea2",
+      "citacao": "Música: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=d90oWK2e5nE",
+      "doc": "youtube:w3115b8df4d5acea2",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=d90oWK2e5nE",
+      "doc": "youtube:w3115b8df4d5acea2",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Tempos de Neto | Grupo de Fado d'Anto | Serenata da Latada 2023».",

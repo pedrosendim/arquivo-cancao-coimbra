@@ -15,15 +15,18 @@ const LADO = [[27.6, 421], [28.6, 438], [32.1, 446], [37.8, 454.5], [46.1, 463],
 const PECAS = [{ n: 'cabeca', x0: -62, y0: -6, x1: 62, y1: 196 }, { n: 'braco', x0: -36, y0: 190, x1: 36, y1: 432 }, { n: 'corpo1', x0: -198, y0: 405, x1: 198, y1: 620 }, { n: 'corpo2', x0: -198, y0: 616, x1: 198, y1: 836 }];
 export const VARIANTES = ['simples', 'madreperola', 'flores'];
 
-// ---- som: modelo modal de cordas de aço, duas cordas por ordem. Afinação nominal de Coimbra, do agudo para o grave:
-// lá (3), sol (3), ré (3), lá (2), sol (2), dó (2) (post «Raúl Simões», Guitarra de Coimbra V, 2013), com Lá 3 = 440 Hz;
-// nas três graves o bordão fica uma oitava abaixo. Índice 0 = 6.ª ordem (a mais grave).
-const NOTAS = [[{ f: 130.81 }, { f: 65.41, b: 1 }], [{ f: 196 }, { f: 98, b: 1 }], [{ f: 220 }, { f: 110, b: 1 }], [{ f: 293.66 }, { f: 293.66 }], [{ f: 392 }, { f: 392 }], [{ f: 440 }, { f: 440 }]];
-// cada guitarra soa à sua maneira: onde se ataca a corda, brilho, sustentação, desafinação dos pares e ressonâncias da caixa
+// ---- som: as cordas soltas gravadas pelo fundador numa guitarra de Coimbra (site/som/guitarra/1.mp3 … 6.mp3, da 1.ª à
+// 6.ª ordem, feitas por scripts/guitarra/sons.py). Uma nota pisada é a corda solta tocada mais depressa: 2^(traste/12).
+// Enquanto as gravações não chegam, ouve-se uma síntese (modelo modal de cordas de aço) com as mesmas notas, medidas nas
+// gravações, do agudo para o grave: lá, sol, ré (pares em uníssono); lá, sol, dó (bordão e fina à oitava); Lá = 440 Hz.
+// Índice 0 = 6.ª ordem (a mais grave).
+const NOTAS = [[{ f: 261.63 }, { f: 130.81, b: 1 }], [{ f: 392 }, { f: 196, b: 1 }], [{ f: 440 }, { f: 220, b: 1 }], [{ f: 293.66 }, { f: 293.66 }], [{ f: 392 }, { f: 392 }], [{ f: 440 }, { f: 440 }]];
+// cada guitarra soa à sua maneira. Com as gravações, a simples soa como foi gravada e as outras mudam só a cor (`real`:
+// frequência e ganho de três ressonâncias e do brilho); na síntese, também o ataque, a sustentação e os pares
 const TIMBRES = {
-  simples: { beta: 0.14, expoL: 1, expoB: 1.2, T: 1.2, fc: 2400, desafino: 1.0009, caixa: [128, 6, 270, 4.5, 540, 2.5, 2500, 3] },
-  madreperola: { beta: 0.1, expoL: 0.95, expoB: 1.15, T: 0.9, fc: 3000, desafino: 1.0014, caixa: [140, 3.5, 295, 3, 620, 2, 3100, 4.5] },
-  flores: { beta: 0.16, expoL: 1.15, expoB: 1.35, T: 1, fc: 1900, desafino: 1.0006, caixa: [135, 5, 280, 4, 560, 1.5, 2600, 1] },
+  simples: { beta: 0.14, expoL: 1, expoB: 1.2, T: 1.2, fc: 2400, desafino: 1.0009, caixa: [128, 6, 270, 4.5, 540, 2.5, 2500, 3], real: [128, 0, 270, 0, 540, 0, 2500, 0] },
+  madreperola: { beta: 0.1, expoL: 0.95, expoB: 1.15, T: 0.9, fc: 3000, desafino: 1.0014, caixa: [140, 3.5, 295, 3, 620, 2, 3100, 4.5], real: [140, -1.5, 295, 0, 620, 1.5, 3100, 3] },
+  flores: { beta: 0.16, expoL: 1.15, expoB: 1.35, T: 1, fc: 1900, desafino: 1.0006, caixa: [135, 5, 280, 4, 560, 1.5, 2600, 1], real: [135, 2.5, 280, 1.5, 560, 0, 2600, -3] },
 };
 
 /** Liga a guitarra a uma página já desenhada. `raiz` contém: canvas.g-palco, .g-nomes (com os nomes, por ordem dos trastes),
@@ -65,7 +68,7 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
   fila.push('inteira-simples.webp', 'cabeca-simples.webp', 'braco.webp', 'sombra.png', 'corpo1-simples.webp', 'corpo2-simples.webp', 'dentro.webp');
   seguinte();
 
-  let W = 0, H = 0, DPR = 1, CX = 0.57, movel = false, alvo = scrollY, atual = scrollY, vel = 0, ancoras = [], kDescida = 1, centroDentro = 0, esquerda = 0;
+  let W = 0, H = 0, DPR = 1, CX = 0.57, movel = false, alvo = scrollY, atual = scrollY, vel = 0, ancoras = [], kDescida = 1, centroDentro = 0, esquerda = 0, fimTexto = 0;
   function medir() {
     const r = cv.getBoundingClientRect(); DPR = Math.min(devicePixelRatio || 1, 2);
     W = r.width; H = r.height; esquerda = r.left; cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
@@ -79,6 +82,7 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
     }
     ancoras = lista;
     const rd = dentro.getBoundingClientRect(); centroDentro = rd.left + rd.width / 2;
+    const tx = $('.g-texto'); fimTexto = tx ? tx.getBoundingClientRect().bottom + scrollY : 0; // as memórias só depois do texto de abertura
     sujo = true;
   }
   function camara(s) {
@@ -92,7 +96,8 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
   }
 
   // ---- cordas: uma corda a vibrar vê-se como um fuso desfocado
-  const dedos = [0, 0, 0, 0, 0, 0]; let sobre = null, toques = 0;
+  // dedos[o]: traste pisado na ordem o (0 = solta); mudas[o]: ordem que não se toca (o «×» por cima da pestana)
+  const dedos = [0, 0, 0, 0, 0, 0], mudas = [false, false, false, false, false, false]; let sobre = null, toques = 0;
   const dedilhar = (o, forca = 1) => { for (const c of CORDAS) { if (c.o === o) c.a = Math.max(c.a, 3.4 * forca * (c.bordao ? 1 : 0.82)); else if (Math.abs(c.o - o) === 1) c.a = Math.max(c.a, 0.16 * forca); } toques = performance.now(); tocar(o, forca); sujo = true; };
   function fio(c, ox, cy, k, tempo, sombra) {
     const X = (x) => ox + x * k, Y = (y) => cy + y * k, hx = janela(c.i, GANCHO_Y), xn = xNut(c.i), xp = xPonte(c.i), xb = xBotao(c.i), fr = dedos[c.o], yF = fr ? traste(fr) - 0.32 * (traste(fr) - traste(fr - 1)) : NUT, uF = (yF - NUT) / ESC;
@@ -113,12 +118,14 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
     ctx.strokeStyle = 'rgba(30,18,10,.32)';
     for (const c of CORDAS) { ctx.lineWidth = Math.max(0.8, c.g * k * 1.5); fio(c, ox, cy, k, tempo, true); }
     for (const c of CORDAS) {
-      const px = Math.max(0.75, c.g * k);
+      const px = Math.max(0.75, c.g * k), ga0 = ctx.globalAlpha;
+      if (mudas[c.o]) ctx.globalAlpha = ga0 * 0.45; // a ordem que não se toca fica apagada
       ctx.strokeStyle = 'rgba(24,18,12,.75)'; ctx.lineWidth = px + 0.7; fio(c, ox, cy, k, tempo, false);
       ctx.strokeStyle = c.bordao ? '#bb9163' : '#dfe3e4'; ctx.lineWidth = px; fio(c, ox, cy, k, tempo, false);
       if (c.a > 0.15) { const ga = ctx.globalAlpha; ctx.globalAlpha = ga * clamp(c.a / 2.4) * 0.8; ctx.strokeStyle = COR.ouro; ctx.lineWidth = px + 0.5; fio(c, ox, cy, k, tempo, false); ctx.globalAlpha = ga; }
       if (c.bordao && px > 1.8) { ctx.setLineDash([0.45 * k * 0.4, 0.45 * k * 0.5]); ctx.strokeStyle = 'rgba(60,38,18,.55)'; ctx.lineWidth = px; ctx.lineCap = 'butt'; fio(c, ox, cy, k, tempo, false); ctx.setLineDash([]); ctx.lineCap = 'round'; }
       else if (!c.bordao && px > 1.1) { ctx.strokeStyle = 'rgba(255,255,255,.75)'; ctx.lineWidth = px * 0.4; fio(c, ox, cy, k, tempo, false); }
+      ctx.globalAlpha = ga0;
     }
     // a ponta torcida de cada corda à volta do gancho
     if (k > 2) { ctx.strokeStyle = 'rgba(238,238,234,.92)'; ctx.lineWidth = Math.max(0.6, 0.28 * k); for (const c of CORDAS) { const hx = janela(c.i, GANCHO_Y), xn = xNut(c.i); for (const lado of [1, -1]) { ctx.beginPath(); for (let n = 0; n <= 12; n++) { const v = n / 12, yy = GANCHO_Y + v * 9, xx = mix(hx, mix(hx, xn, 9 / (NUT - GANCHO_Y)), v) + lado * 0.9 * Math.cos(v * Math.PI * 3) * (1 - v * 0.7); if (n) ctx.lineTo(ox + xx * k, cy + yy * k); else ctx.moveTo(ox + xx * k, cy + yy * k); } ctx.stroke(); } } }
@@ -126,8 +133,15 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
     const dedo = (o, f, alfa) => { const yF = traste(f) - 0.32 * (traste(f) - traste(f - 1)), u = (yF - NUT) / ESC, x = ox + (mix(xNut(2 * o), xPonte(2 * o), u) + mix(xNut(2 * o + 1), xPonte(2 * o + 1), u)) / 2 * k, y = cy + yF * k, r = Math.max(5.5, 3.1 * k);
       ctx.globalAlpha = alfa; ctx.fillStyle = 'rgba(10,6,3,.45)'; ctx.beginPath(); ctx.arc(x + 0.5 * k, y + 0.8 * k, r, 0, 6.2832); ctx.fill();
       ctx.fillStyle = '#f1e7cf'; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill(); ctx.strokeStyle = COR.ouro; ctx.lineWidth = Math.max(1.2, 0.5 * k); ctx.stroke(); ctx.globalAlpha = 1; };
-    dedos.forEach((f, o) => { if (f) dedo(o, f, 1); });
+    // o «×» por cima da pestana: esta ordem não se toca
+    const cruz = (o, alfa) => { const x = ox + (xNut(2 * o) + xNut(2 * o + 1)) / 2 * k, y = cy + (NUT - 7) * k, r = Math.max(4, 1.9 * k);
+      ctx.globalAlpha = alfa; ctx.lineCap = 'round'; ctx.lineWidth = Math.max(2.4, 0.75 * k); ctx.strokeStyle = 'rgba(10,6,3,.55)';
+      for (const [dx, dy] of [[0.4, 0.6], [0, 0]]) { ctx.beginPath(); ctx.moveTo(x - r + dx * k, y - r + dy * k); ctx.lineTo(x + r + dx * k, y + r + dy * k); ctx.moveTo(x + r + dx * k, y - r + dy * k); ctx.lineTo(x - r + dx * k, y + r + dy * k); ctx.stroke(); ctx.strokeStyle = '#f1e7cf'; ctx.lineWidth = Math.max(1.6, 0.5 * k); }
+      ctx.globalAlpha = 1; };
+    dedos.forEach((f, o) => { if (f && !mudas[o]) dedo(o, f, 1); });
+    mudas.forEach((m, o) => { if (m) cruz(o, 1); });
     if (sobre && sobre.f && dedos[sobre.o] !== sobre.f) dedo(sobre.o, sobre.f, 0.4);
+    if (sobre && !sobre.f && !mudas[sobre.o]) cruz(sobre.o, 0.4);
   }
 
   // ---- a etiqueta existe também no fundo da caixa: vê-se ao longe pela boca, atrás das cordas
@@ -249,8 +263,11 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
   }
 
   // ---- som (só depois de o ligar ou de pôr um dedo: os browsers não deixam tocar sem um gesto)
-  let audio = null, saida = null, somLigado = false, eq = []; const memoria = {};
-  const aplicarTimbre = () => { const c = TIMBRES[variante].caixa; eq.forEach((f, i) => { f.frequency.value = c[i * 2]; f.gain.value = c[i * 2 + 1]; }); };
+  let audio = null, saida = null, somLigado = false, eq = [], sala = null; const memoria = {}, gravadas = [];
+  const aplicarTimbre = () => {
+    const c = TIMBRES[variante][gravadas.length ? 'real' : 'caixa']; eq.forEach((f, i) => { f.frequency.value = c[i * 2]; f.gain.value = c[i * 2 + 1]; });
+    if (sala) sala.gain.value = gravadas.length ? 0.035 : 0.08; // as gravações já trazem a sala
+  };
   function corda(sr, f0, dur, bordao, Tm) {
     const n = Math.round(sr * dur), o = new Float32Array(n), B = bordao ? 5e-6 : 2.6e-5 * (f0 / 440), beta = Tm.beta, expo = bordao ? Tm.expoB : Tm.expoL, T0 = (bordao ? 7 : 4.4 * Math.pow(440 / f0, 0.3)) * Tm.T, fc = bordao ? Tm.fc * 0.55 : Tm.fc;
     for (let k = 1; k <= 64; k++) {
@@ -269,6 +286,7 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
     return o;
   }
   function amostra(o) {
+    if (gravadas[o]) return gravadas[o];
     const chave = `${variante}|${o}`, Tm = TIMBRES[variante];
     if (memoria[chave]) return memoria[chave];
     const sr = audio.sampleRate, dur = 4.2, n = Math.round(sr * dur), buf = audio.createBuffer(2, n, sr), L = buf.getChannelData(0), Rc = buf.getChannelData(1);
@@ -285,8 +303,14 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
     saida = audio.createGain(); saida.gain.value = 0.6; saida.connect(a); a.connect(b); b.connect(c); c.connect(e); e.connect(audio.destination);
     const sr = audio.sampleRate, ir = audio.createBuffer(2, Math.round(sr * 1.1), sr);
     for (let ch = 0; ch < 2; ch++) { const d = ir.getChannelData(ch); for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / (sr * 0.25)); }
-    const sala = audio.createConvolver(); sala.buffer = ir; const ml = audio.createGain(); ml.gain.value = 0.08; e.connect(sala); sala.connect(ml); ml.connect(audio.destination);
-    [5, 4, 3, 2, 1, 0].forEach((o, i) => setTimeout(() => { if (audio) amostra(o); }, 30 + i * 60));
+    const conv = audio.createConvolver(); conv.buffer = ir; sala = audio.createGain(); e.connect(conv); conv.connect(sala); sala.connect(audio.destination);
+    aplicarTimbre();
+    // as cordas gravadas: n.mp3 é a n.ª ordem, que aqui é o índice 6 − n
+    const ctxAudio = audio;
+    Promise.all([1, 2, 3, 4, 5, 6].map((n) => fetch(`som/guitarra/${n}.mp3`).then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+      .then((b) => ctxAudio.decodeAudioData(b))))
+      .then((bufs) => { if (audio !== ctxAudio) return; bufs.forEach((b, i) => { gravadas[5 - i] = b; }); aplicarTimbre(); })
+      .catch(() => {}); // sem as gravações, fica a síntese
   }
   function tocar(o, forca) {
     if (!somLigado || !audio) return;
@@ -303,27 +327,29 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
     aplicarTimbre(); sujo = true;
   };
 
-  // ---- acordes: tocar nos trastes põe ou tira um dedo nessa ordem; «Tocar o acorde» (ou o tampo) rasga as seis ordens
+  // ---- acordes: tocar nos trastes põe ou tira um dedo nessa ordem; por cima da pestana, põe ou tira o «×» (a ordem não se
+  // toca, como nos diagramas de acordes). «Tocar o acorde» (ou o tampo) rasga as ordens que se tocam
   function emMilimetros(cx0, cy0) { const c = camara(atual); return { c, x: (cx0 - esquerda - CX * W) / c.k, y: c.y + (cy0 - cv.getBoundingClientRect().top - H / 2) / c.k }; }
   function alvoTraste(cx0, cy0) {
     const { c, x, y } = emMilimetros(cx0, cy0); if (c.d > 0.02) return null;
-    if (y < NUT - 4 || y > traste(17)) return null;
+    if (y < NUT - 14 || y > traste(17)) return null; // f = 0: por cima da pestana (o «×»)
     if (Math.abs(x) > largEscala(Math.max(NUT, y)) + 1.5) return null;
-    let f = 0; if (y > NUT) { f = 1; while (f < 17 && traste(f) < y) f++; }
+    let f = 0; if (y > NUT + 0.6) { f = 1; while (f < 17 && traste(f) < y) f++; }
     const u = (Math.max(NUT, y) - NUT) / ESC; let o = 0, melhor = 1e9;
     for (let q = 0; q < 6; q++) { const xc = (mix(xNut(2 * q), xPonte(2 * q), u) + mix(xNut(2 * q + 1), xPonte(2 * q + 1), u)) / 2, dd = Math.abs(xc - x); if (dd < melhor) { melhor = dd; o = q; } }
     return { o, f };
   }
   function alvoTampo(cx0, cy0) { const { c, x, y } = emMilimetros(cx0, cy0); return c.d <= 0.02 && y > BOCA.y + BOCA.r && y < PONTE + 6 && Math.abs(x) < 34; }
-  const rasgar = () => { ligarSom(true); for (let o = 0; o < 6; o++) setTimeout(() => dedilhar(o, 0.85), o * 30); };
-  const acorde = $('.g-acorde'), atualizarAcorde = () => { acorde.hidden = !dedos.some(Boolean); };
+  const rasgar = () => { ligarSom(true); let n = 0; for (let o = 0; o < 6; o++) if (!mudas[o]) setTimeout(() => dedilhar(o, 0.85), n++ * 30); };
+  const acorde = $('.g-acorde'), atualizarAcorde = () => { acorde.hidden = !dedos.some(Boolean) && !mudas.some(Boolean); };
   $('#g-tocar').onclick = rasgar;
-  $('#g-limpar').onclick = () => { dedos.fill(0); atualizarAcorde(); sujo = true; };
+  $('#g-limpar').onclick = () => { dedos.fill(0); mudas.fill(false); atualizarAcorde(); sujo = true; };
   const fora = (e) => e.target.closest('a, button, input, form, .g-mem, .lateral, .leitor, #painel') || !raiz.isConnected;
   addEventListener('click', (e) => {
     if (fora(e)) return;
     const p = alvoTraste(e.clientX, e.clientY);
-    if (p) { ligarSom(true); dedos[p.o] = dedos[p.o] === p.f ? 0 : p.f; dedilhar(p.o, 0.8); atualizarAcorde(); sujo = true; return; }
+    if (p && !p.f) { mudas[p.o] = !mudas[p.o]; if (!mudas[p.o]) { ligarSom(true); dedilhar(p.o, 0.7); } atualizarAcorde(); sujo = true; return; }
+    if (p) { ligarSom(true); mudas[p.o] = false; dedos[p.o] = dedos[p.o] === p.f ? 0 : p.f; dedilhar(p.o, 0.8); atualizarAcorde(); sujo = true; return; }
     if (alvoTampo(e.clientX, e.clientY)) rasgar();
   }, { signal: fim.signal });
 
@@ -337,7 +363,7 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
     document.documentElement.classList.toggle('g-apontar', !!(pt || alvoTampo(e.clientX, e.clientY)));
     if (yMM < BOCA.y - BOCA.r || yMM > PONTE) { xAntes = null; return; }
     const u = (yMM - NUT) / ESC, ox = CX * W;
-    if (xAntes !== null) for (let o = 0; o < 6; o++) { const sx = ox + (mix(xNut(o * 2), xPonte(o * 2), u) + 1) * c.k; if ((xAntes - sx) * (x - sx) < 0 && performance.now() - tocada > 70) { dedilhar(o, 0.5 + Math.min(0.6, Math.abs(x - xAntes) * 0.03)); tocada = performance.now(); } }
+    if (xAntes !== null) for (let o = 0; o < 6; o++) { if (mudas[o]) continue; const sx = ox + (mix(xNut(o * 2), xPonte(o * 2), u) + 1) * c.k; if ((xAntes - sx) * (x - sx) < 0 && performance.now() - tocada > 70) { dedilhar(o, 0.5 + Math.min(0.6, Math.abs(x - xAntes) * 0.03)); tocada = performance.now(); } }
     xAntes = x;
   }, sinal);
 
@@ -361,7 +387,7 @@ export function montarGuitarra(raiz, { memorias: novaMemoria } = {}) {
       for (const c of CORDAS) { if (c.a > 0.01) { c.a *= Math.exp(-dt / (c.bordao ? 1500 : 1200)); vibrar = true; } else c.a = 0; }
       const c = camara(atual);
       if (sujo || vibrar || prev !== atual || c.d > 0.8 || ms - toques < 200) { desenhar(c, ms); sujo = false; }
-      memorias(ms, c.d < 0.45 && c.y > 160 && atual > H * 0.35, atual - prev);
+      memorias(ms, c.d < 0.45 && c.y > 160 && atual > Math.max(H * 0.35, fimTexto - H * 0.12), atual - prev);
     }
     requestAnimationFrame(quadro);
   }

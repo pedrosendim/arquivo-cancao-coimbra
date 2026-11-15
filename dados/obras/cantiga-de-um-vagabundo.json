@@ -1,0 +1,38 @@
+{
+  "id": "cantiga-de-um-vagabundo",
+  "titulo": "Cantiga de um Vagabundo",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "luiz-goes"
+  ],
+  "letra": [
+    "luiz-goes"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra e Música: Luiz Goes",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=hJ2kKM0q80E",
+          "doc": "youtube:w07d25dbe659d2a9b",
+          "citacao": "Letra e Música: Luiz Goes"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hJ2kKM0q80E",
+      "doc": "youtube:w07d25dbe659d2a9b",
+      "citacao": "Cantiga de um Vagabundo | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

@@ -6,15 +6,45 @@
   "titulo": "Fado Para Um Eterno Amor | Serenata Monumental 2024",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "fado-para-um-eterno-amor"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/uzea06s0Dd4/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=uzea06s0Dd4"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=uzea06s0Dd4",
+      "doc": "youtube:we140777bf9b58496",
+      "citacao": "Fado Para Um Eterno Amor | Serenata Monumental 2024"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=uzea06s0Dd4",
+      "doc": "youtube:we140777bf9b58496",
+      "citacao": "Voz: Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=uzea06s0Dd4",
+      "doc": "youtube:we140777bf9b58496",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas, Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=uzea06s0Dd4",
+      "doc": "youtube:we140777bf9b58496",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Fado Para Um Eterno Amor | Serenata Monumental 2024». O título não nomeia os intérpretes.",

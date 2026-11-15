@@ -6,15 +6,44 @@
   "titulo": "Fado das Andorinhas | Grupo de Fado d'Anto | Serenata da Latada 2023",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda"
   ],
-  "obras": [],
+  "obras": [
+    "fado-das-andorinhas"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/OvQ84XAT6a0/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=OvQ84XAT6a0"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=OvQ84XAT6a0",
+      "doc": "youtube:w56207fd5efa5d890",
+      "citacao": "Fado das Andorinhas | Grupo de Fado d'Anto | Serenata da Latada 2023"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=OvQ84XAT6a0",
+      "doc": "youtube:w56207fd5efa5d890",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=OvQ84XAT6a0",
+      "doc": "youtube:w56207fd5efa5d890",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=OvQ84XAT6a0",
+      "doc": "youtube:w56207fd5efa5d890",
+      "citacao": "Voz: Sendim Miranda"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Fado das Andorinhas | Grupo de Fado d'Anto | Serenata da Latada 2023».",

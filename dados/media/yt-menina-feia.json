@@ -1,0 +1,31 @@
+{
+  "id": "yt-menina-feia",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=NXg51rDzHRg",
+  "titulo": "Menina Feia",
+  "data": "",
+  "pessoas": [
+    "alvaro-aroso",
+    "eduardo-aroso"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/NXg51rDzHRg/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=NXg51rDzHRg",
+      "doc": "youtube:wd383a091523bfe06",
+      "citacao": "Menina Feia"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=NXg51rDzHRg",
+      "doc": "youtube:wd383a091523bfe06",
+      "citacao": "Canta Joaquim Matos, acompanhado por Álvaro Aroso, Carlos Teixeira e Eduardo Aroso, no programa de Sansão Coelho \"Cantos e Contos de Coimbra\"."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Octávio Azevedo» a 2015-04-08. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

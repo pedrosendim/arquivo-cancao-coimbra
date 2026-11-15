@@ -8,7 +8,9 @@
   "pessoas": [
     "luiz-goes"
   ],
-  "obras": [],
+  "obras": [
+    "balada-do-rei-vadio"
+  ],
   "gravacao": "luiz-goes-columbia-8e-062-40179",
   "fontes": [
     {
@@ -16,6 +18,24 @@
       "url": "https://www.discogs.com/release/5421739",
       "doc": "discogs:w416af803d3cb6287",
       "citacao": "Vídeo: Balada do rei vadio — https://www.youtube.com/watch?v=FAqh1yT1N6M"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=FAqh1yT1N6M",
+      "doc": "youtube:wd7123cdc99230340",
+      "citacao": "Balada do rei vadio"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=FAqh1yT1N6M",
+      "doc": "youtube:wd7123cdc99230340",
+      "citacao": "Luiz Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=FAqh1yT1N6M",
+      "doc": "youtube:wd7123cdc99230340",
+      "citacao": "Composer: Luiz Goes"
     }
   ],
   "estado_revisao": "rascunho"

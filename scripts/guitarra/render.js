@@ -262,6 +262,17 @@ function deslocar(poly, d) {
   }
   return o;
 }
+// meio contorno (x ≥ 0, de cima para baixo) encolhido d mm e cortado no eixo: nas pontas finas, como o bico da lágrima,
+// os dois lados encolhidos cruzar-se-iam e o filete sairia da lágrima de dentro; assim fecham num bico, sem se cruzar
+function encolher(lado, d) {
+  const o = deslocar(lado, d), corte = (a, b) => [0, a[1] + (b[1] - a[1]) * (a[0] / (a[0] - b[0]))];
+  let i = 0; while (i < o.length - 1 && o[i][0] <= 0) i++;
+  let j = o.length - 1; while (j > i && o[j][0] <= 0) j--;
+  const meio = o.slice(i, j + 1);
+  if (i > 0) meio.unshift(corte(o[i - 1], o[i]));
+  if (j < o.length - 1) meio.push(corte(o[j], o[j + 1]));
+  return meio;
+}
 
 // rosáceas: três guitarras diferentes
 let VARIANTE = 'flores';
@@ -349,10 +360,10 @@ function cabeca() {
   // lágrima: a face da voluta, inclinada para trás, embutida em pau-santo com filete claro
   const zL = (x, y) => 9 + 0.12 * y + 2.2 * Math.sqrt(clamp(1 - (x / lagW(y)) ** 2));
   camada({ caixa: [-24, -3, 24, 66], forma: (k) => k.fill(caminho(LAGRIMA)), alfa: true, cor: mogno, alt: zL, bisel: 0.9, brilho: 0.7, rugos: 0.15, metal: 0 });
-  const face = espelho(deslocar(ladoLagrima, 2.6));
+  const face = espelho(encolher(ladoLagrima, 2.6));
   camada({ caixa: [-24, -3, 24, 66], forma: (k) => k.fill(caminho(face)), cor: (x, y, C) => { if (VARIANTE === 'simples') { ebano(x * 1.3, y * 0.6, C); C[0] *= 0.55; C[1] *= 0.55; C[2] *= 0.55; } else escuro(x * 1.3 + 7, y * 0.5, C); }, alt: (x, y, e, h) => h - 0.25, brilho: 0.75, rugos: 0.1 });
-  if (VARIANTE === 'madreperola') { const gota = espelho(deslocar(ladoLagrima, 8.5)); camada({ caixa: [-24, -3, 24, 66], forma: (k) => k.fill(caminho(gota)), cor: (x, y, C) => { nacar(x * 0.9 + 5, y * 0.9, C, 0.12); C[0] = C[0] * 0.8 + 0.12; C[1] = C[1] * 0.8 + 0.12; C[2] = C[2] * 0.8 + 0.13; }, alt: (x, y, e, h) => h + 0.05, brilho: 1, rugos: 0.05 }); }
-  const fil = espelho(deslocar(ladoLagrima, 4.4));
+  if (VARIANTE === 'madreperola') { const gota = espelho(encolher(ladoLagrima, 8.5)); camada({ caixa: [-24, -3, 24, 66], forma: (k) => k.fill(caminho(gota)), cor: (x, y, C) => { nacar(x * 0.9 + 5, y * 0.9, C, 0.12); C[0] = C[0] * 0.8 + 0.12; C[1] = C[1] * 0.8 + 0.12; C[2] = C[2] * 0.8 + 0.13; }, alt: (x, y, e, h) => h + 0.05, brilho: 1, rugos: 0.05 }); }
+  const fil = espelho(encolher(ladoLagrima, 4.4));
   camada({ caixa: [-24, -3, 24, 66], forma: (k) => { k.lineWidth = 0.5; k.stroke(caminho(fil)); }, cor: VARIANTE === 'flores' ? c2.laranja : c.ossoA, brilho: 0.6 });
   // chapa de latão gravada, com doze janelas
   const pChapa = new Path2D(); pChapa.moveTo(-43, 121.8); pChapa.quadraticCurveTo(0, 115.8, 43, 121.8);

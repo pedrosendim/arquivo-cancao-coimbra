@@ -1,0 +1,133 @@
+{
+  "id": "ricardo-rocha",
+  "tipo": "pessoa",
+  "nome": "Ricardo Rocha",
+  "nomes_alternativos": [],
+  "papeis": [
+    "guitarrista"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/11/jose-mesquita-canta-saudades-de-coimbra.html",
+      "doc": "gc-iii:69009268291379394",
+      "citacao": "José Mesquita canta \"Saudades de Coimbra\", no programa de Mário Martins, na primeira metade da década de 90, acompanhado por Fontes Rocha e Ricardo Rocha em guitarra e Durval Moreirinhas em viola."
+    },
+    {
+      "fonte": "gc-iv",
+      "url": "https://guitarrasdecoimbra2.blogspot.com/2011/05/fernando-machado-soares-canta-coimbra.html",
+      "doc": "gc-iv:7628052360565235986",
+      "citacao": "Fontes Rocha, este pai do José Rodrigues Rocha do Grupo de Águeda e avô do famosíssimo Ricardo Rocha."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/06/ricardo-rocha-acaba-de-ver-reconhecido.html",
+      "doc": "gc-i:111785232411697321",
+      "citacao": "Ricardo Rocha acaba de ver reconhecido o seu valor, ao lhe ser atribuído o Prémio Revelação do ano de 2004, na área da música."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "acompanhou José Mesquita, em guitarra, com Fontes Rocha, no programa de Mário Martins (primeira metade da década de 90)",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/11/jose-mesquita-canta-saudades-de-coimbra.html",
+          "doc": "gc-iii:69009268291379394",
+          "citacao": "acompanhado por Fontes Rocha e Ricardo Rocha em guitarra e Durval Moreirinhas em viola"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "programa «O Fado de Coimbra – Parte I» (RTP, 1994): acompanhou à guitarra, com José Fontes Rocha, os convidados Fernando Machado Soares e José Manuel Oliveira",
+      "data": "1994",
+      "fontes": [
+        {
+          "fonte": "rtp-arquivos",
+          "url": "https://arquivos.rtp.pt/conteudos/o-fado-de-coimbra-parte-i/",
+          "doc": "rtp-arquivos:wc87378acc5ecc37a",
+          "citacao": "com os convidados Fernando Machado Soares, fadista e compositor, e José Manuel Oliveira, fadista, com entrevista e atuações dos convidados acompanhados à guitarra por José Fontes Rocha e Ricardo Rocha"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "premio",
+      "valor": "Prémio Revelação do ano de 2004, na área da música",
+      "data": "2004",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/06/ricardo-rocha-acaba-de-ver-reconhecido.html",
+          "doc": "gc-i:111785232411697321",
+          "citacao": "ao lhe ser atribuído o Prémio Revelação do ano de 2004, na área da música"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "colaborações de Fontes Rocha/Ricardo Rocha com Fernando Machado Soares",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/04/cano-de-coimbra-reflexes-iv.html",
+          "doc": "gc-i:114412121430905918",
+          "citacao": "Basta relembrar as colaborações de Fontes Rocha/Ricardo Rocha com Fernando Machado Soares"
+        }
+      ],
+      "conflito": false,
+      "nota": "Texto de José Mesquita, «Canção de Coimbra / Reflexões (IV)»."
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "neto_de",
+      "alvo": "fontes-rocha",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2011/05/fernando-machado-soares-canta-coimbra.html",
+          "doc": "gc-iv:7628052360565235986",
+          "citacao": "Fontes Rocha, este pai do José Rodrigues Rocha do Grupo de Águeda e avô do famosíssimo Ricardo Rocha"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "jose-mesquita",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/11/jose-mesquita-canta-saudades-de-coimbra.html",
+          "doc": "gc-iii:69009268291379394",
+          "citacao": "José Mesquita canta \"Saudades de Coimbra\", no programa de Mário Martins, na primeira metade da década de 90, acompanhado por Fontes Rocha e Ricardo Rocha em guitarra"
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [
+    {
+      "url": "http://photos1.blogger.com/img/258/3919/1024/Ricardo-Voluptuaria-3A.jpg",
+      "legenda": "Ricardo Rocha e a sua Guitarra. Foto extraída do duplo CD «Voluptuária».",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/05/ricardo-rocha-e-sua-guitarra.html",
+          "doc": "gc-i:111739197009318214",
+          "citacao": "Ricardo Rocha e a sua Guitarra. Foto extraída do duplo CD, \"Voluptuária\""
+        }
+      ]
+    }
+  ],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

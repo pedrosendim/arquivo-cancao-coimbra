@@ -1,0 +1,23 @@
+{
+  "id": "ouvir-antonio-bernardino-ofir-am-4101-3-spotify",
+  "tipo": "audio",
+  "plataforma": "spotify",
+  "url": "https://open.spotify.com/track/5kBT8dgGuB8BlBTTDYVVfM",
+  "titulo": "Mar Largo — António Bernardino",
+  "data": "",
+  "pessoas": [
+    "antonio-bernardino"
+  ],
+  "obras": [
+    "mar-largo"
+  ],
+  "gravacao": "antonio-bernardino-ofir-am-4101",
+  "fontes": [
+    {
+      "fonte": "spotify",
+      "url": "https://open.spotify.com/track/5kBT8dgGuB8BlBTTDYVVfM"
+    }
+  ],
+  "nota": "Identificado pelo título na plataforma: faixa «Mar Largo» de António Bernardino, do álbum «Coimbra» (1995); não é o mesmo disco, e a plataforma não diz se é a mesma gravação.",
+  "estado_revisao": "rascunho"
+}

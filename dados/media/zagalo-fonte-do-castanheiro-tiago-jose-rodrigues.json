@@ -6,7 +6,8 @@
   "titulo": "Fonte do Castanheiro - Tiago José Rodrigues",
   "data": "",
   "pessoas": [
-    "tiago-jose-rodrigues"
+    "tiago-jose-rodrigues",
+    "simao-mota"
   ],
   "obras": [],
   "gravacao": "",
@@ -15,6 +16,18 @@
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=9wBX1WcGIlE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=9wBX1WcGIlE",
+      "doc": "youtube:wfa1e6e384bb56121",
+      "citacao": "Fonte do Castanheiro - Tiago José Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=9wBX1WcGIlE",
+      "doc": "youtube:wfa1e6e384bb56121",
+      "citacao": "Peça da autoria de Tiago José Rodrigues, interpretada pelo próprio, acompanhado por Simão Mota na viola."
     }
   ],
   "nota": "Publicado no canal «Francisco Zagalo», com o título «Fonte do Castanheiro - Tiago José Rodrigues». Ligado às pessoas que o título nomeia; o título não indica se são intérpretes ou autores.",

@@ -6,7 +6,10 @@
   "titulo": "Canção - Carlos Paredes | Grupo de Fado d'Anto",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "carlos-paredes",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
   "obras": [],
   "gravacao": "",
@@ -15,6 +18,30 @@
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=KdhZA-NWckI"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=KdhZA-NWckI",
+      "doc": "youtube:wcff458093f596ebe",
+      "citacao": "Canção - Carlos Paredes | Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=KdhZA-NWckI",
+      "doc": "youtube:wcff458093f596ebe",
+      "citacao": "No mês em que o \"homem dos mil dedos\" completaria 96 anos, apresentamos a nossa interpretação da sua Canção, prestando uma breve homenagem ao Mestre, Carlos Paredes."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=KdhZA-NWckI",
+      "doc": "youtube:wcff458093f596ebe",
+      "citacao": "Guitarra: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=KdhZA-NWckI",
+      "doc": "youtube:wcff458093f596ebe",
+      "citacao": "Viola de Fado: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Canção - Carlos Paredes | Grupo de Fado d'Anto».",

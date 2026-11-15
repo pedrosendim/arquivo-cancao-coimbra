@@ -1,0 +1,29 @@
+{
+  "id": "guitarras-do-meu-pais",
+  "titulo": "Guitarras do Meu País",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "antonio-portugal"
+  ],
+  "letra": [
+    "manuel-alegre-de-melo-duarte"
+  ],
+  "ano": "",
+  "factos": [],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=tl9keO5Y0SE",
+      "doc": "youtube:w695f25ffed98eeb2",
+      "citacao": "Letra: Manuel Alegre\nMúsica: António Portugal"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=uBuSbtCT3Ac",
+      "doc": "youtube:w8d00ca4e09417416",
+      "citacao": "Letra: Manuel Alegre\nMúsica: António Portugal"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

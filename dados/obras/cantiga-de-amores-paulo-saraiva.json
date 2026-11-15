@@ -1,0 +1,38 @@
+{
+  "id": "cantiga-de-amores-paulo-saraiva",
+  "titulo": "Cantiga de Amores",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "paulo-saraiva"
+  ],
+  "letra": [
+    "paulo-saraiva"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra e Música: Paulo Saraiva",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=vTKkNWvG-e8",
+          "doc": "youtube:w5a7a9a8c737f5386",
+          "citacao": "Letra e Música: Paulo Saraiva"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=vTKkNWvG-e8",
+      "doc": "youtube:w5a7a9a8c737f5386",
+      "citacao": "Cantiga de Amores - Paulo Saraiva | Novos Vinte"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

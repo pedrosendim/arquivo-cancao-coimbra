@@ -6,15 +6,45 @@
   "titulo": "Guitarras do Meu País  | Grupo de Fado d'Anto | Serenata Monumental 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "guitarras-do-meu-pais"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/tl9keO5Y0SE/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=tl9keO5Y0SE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=tl9keO5Y0SE",
+      "doc": "youtube:w695f25ffed98eeb2",
+      "citacao": "Guitarras do Meu País  | Grupo de Fado d'Anto | Serenata Monumental 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=tl9keO5Y0SE",
+      "doc": "youtube:w695f25ffed98eeb2",
+      "citacao": "Voz: Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=tl9keO5Y0SE",
+      "doc": "youtube:w695f25ffed98eeb2",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=tl9keO5Y0SE",
+      "doc": "youtube:w695f25ffed98eeb2",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Guitarras do Meu País  | Grupo de Fado d'Anto | Serenata Monumental 2022».",

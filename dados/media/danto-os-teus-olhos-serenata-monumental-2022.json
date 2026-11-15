@@ -6,15 +6,45 @@
   "titulo": "Os teus Olhos | Grupo de Fado d'Anto | Serenata Monumental 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda"
   ],
-  "obras": [],
+  "obras": [
+    "os-teus-olhos-eduardo-de-melo"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/nweA-jl3ec0/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=nweA-jl3ec0"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nweA-jl3ec0",
+      "doc": "youtube:w8ecfc41fe8c541b8",
+      "citacao": "Os teus Olhos | Grupo de Fado d'Anto | Serenata Monumental 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nweA-jl3ec0",
+      "doc": "youtube:w8ecfc41fe8c541b8",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nweA-jl3ec0",
+      "doc": "youtube:w8ecfc41fe8c541b8",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nweA-jl3ec0",
+      "doc": "youtube:w8ecfc41fe8c541b8",
+      "citacao": "Voz: Pedro Sendim"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Os teus Olhos | Grupo de Fado d'Anto | Serenata Monumental 2022».",

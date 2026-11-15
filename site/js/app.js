@@ -11,6 +11,7 @@ import { grupos } from './vistas/grupos.js';
 import { cronologia } from './vistas/cronologia.js';
 import { discografia, gravacao, listaObras, obra, listaInstrumentos, instrumento } from './vistas/musica.js';
 import { mediateca } from './vistas/mediateca.js';
+import { acordes, analisarTodos } from './vistas/acordes.js';
 import { procurar } from './vistas/procurar.js';
 import { arquivo, documento } from './vistas/arquivo.js';
 import { fontes } from './vistas/fontes.js';
@@ -41,7 +42,7 @@ const ROTAS = [
   [/^$/, inicio], [/^pessoas$/, listaPessoas], [/^pessoa\/([^/]+)$/, pessoa], [/^grupos$/, grupos], [/^linhagens$/, linhagens],
   [/^cronologia$/, cronologia], [/^discografia$/, discografia], [/^gravacao\/([^/]+)$/, gravacao],
   [/^obras$/, listaObras], [/^obra\/([^/]+)$/, obra], [/^instrumentos$/, listaInstrumentos],
-  [/^instrumento\/([^/]+)$/, instrumento], [/^mediateca$/, mediateca], [/^arquivo$/, arquivo],
+  [/^instrumento\/([^/]+)$/, instrumento], [/^mediateca$/, mediateca], [/^acordes$/, acordes], [/^acordes\/analisar$/, comAcesso(analisarTodos)], [/^arquivo$/, arquivo],
   [/^doc\/([^/]+)$/, documento], [/^fontes$/, fontes],
   [/^blogue$/, blogue], [/^blogue\/(novo)$/, editarArtigo], [/^blogue\/([^/]+)\/editar$/, editarArtigo], [/^blogue\/([^/]+)$/, artigo],
   [/^contribuidores$/, contribuidores], [/^contribuir$/, contribuir], [/^propostas$/, comAcesso(propostas)],

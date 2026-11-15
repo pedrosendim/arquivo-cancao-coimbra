@@ -1,0 +1,221 @@
+{
+  "id": "mario-pombo",
+  "tipo": "pessoa",
+  "nome": "Mário Pombo",
+  "nomes_alternativos": [
+    "Mário Fernando Pombo Costa"
+  ],
+  "papeis": [
+    "cantor"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+      "doc": "gc-v:1975881522367109944",
+      "citacao": "Faz hoje, dia 12 de Fevereiro de 2013, 77 anos, que nasceu em Tortosendo, concelho da Covilhã, distrito de Castelo Branco, o Dr. Mário Pombo, médico, cantor de Coimbra, que vem a falecer em Castelo Branco, a 15 de Junho de 2011."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+      "doc": "gc-v:1975881522367109944",
+      "citacao": "Concluídos os estudos secundários, na Guarda, segue para Coimbra, tendo-se matriculado no curso de Medicina, no ano lectivo de 1953-54."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+      "doc": "gc-v:1975881522367109944",
+      "citacao": "Em Coimbra, pertenceu ao Orfeon Académico, como 1º tenor, participou em inúmeras actuações e serenatas"
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+      "doc": "gc-v:1975881522367109944",
+      "citacao": "Em 1972, em concurso público concorre à especialidade de Obstetrícia no Hospital Amato Lusitano, de Castelo Branco."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+      "doc": "gc-v:1975881522367109944",
+      "citacao": "o Dr. Mário Pombo participou em parte dos «Seminários sobre o Fado de Coimbra» (1978-1983), e cantou nas Serenatas das edições de 1978 e 1979, pelo menos."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "Mário Fernando Pombo Costa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "MÁRIO FERNANDO POMBO COSTA (1936 – 2011). Cantor"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Tortosendo, Covilhã; 12 de fevereiro de 1936",
+      "data": "1936",
+      "local": "Tortosendo",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/roseiro-boavida-e-mario-pombo.html",
+          "doc": "gc-v:6598063094150756406",
+          "citacao": "neste dia 12 de Fevereiro de 2014 faz 78 anos que MÁRIO POMBO nasceu em Tortozendo, Covilhã."
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "MÁRIO POMBO (1936 – 2011)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Castelo Branco, 15 de junho de 2011",
+      "data": "2011-06-15",
+      "local": "Castelo Branco",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "que vem a falecer em Castelo Branco, a 15 de Junho de 2011."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "curso de Medicina em Coimbra (matrícula em 1953-54); tese de licenciatura em 1962",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "matriculado no curso de Medicina, no ano lectivo de 1953-54."
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "Apresenta em 1962, a sua tese de licenciatura, sob o título “Tumores do Mediastino”."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "profissao",
+      "valor": "médico obstetra; responsável pelo Serviço de Obstetrícia do Hospital Amato Lusitano, Castelo Branco",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "como médico especialista decorre a sua vida profissional, vindo a ser nesse hospital, o responsável pelo Serviço de Obstetrícia."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "1.º tenor do Orfeon Académico",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "Em Coimbra, pertenceu ao Orfeon Académico, como 1º tenor"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "Seminários sobre o Fado de Coimbra (1978-1983) e Serenatas de 1978 e 1979",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "o Dr. Mário Pombo participou em parte dos «Seminários sobre o Fado de Coimbra» (1978-1983), e cantou nas Serenatas das edições de 1978 e 1979, pelo menos."
+        }
+      ],
+      "conflito": false,
+      "nota": "Comentário de Armando Luís de Carvalho Homem transcrito no post."
+    },
+    {
+      "campo": "gravacao",
+      "valor": "«Nunca gravou. Editou apenas um disco e um DVD, em edição de autor»",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "Nunca gravou. Editou apenas um disco e um DVD, em edição de autor, para distribuir pelos amigos."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "preso pela PIDE depois de assinar, em 1961, um manifesto contra a ditadura",
+      "data": "1961",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "tendo em 1961, assinado um manifesto contra a ditadura"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "cantor no convívio do Curso Médico 54/61, Castelo Branco, 10 de junho de 1999",
+      "data": "1999-06-10",
+      "local": "Castelo Branco",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/04/blog-post.html",
+          "doc": "gc-iii:1434921479156920076",
+          "citacao": "Convívio do Curso Médico - 54/61, em Castelo Branco, no dia 10 de Junho de 1999, com Octávio Sérgio (g), Manuel Mora (g), Manuel Dourado (v), Barros Madeira (c), Raúl Diniz (c) e Mário Pombo (c)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCcacOkmvDgQk-4X1ERZ5FDglz8sJ196YZX3t5-SlM7vSnga8L-vwfizfT9seR9cjfUzbrpjxmCsx5xFcGQKbgyrUaS-2Yu-noOZuO8w9oOLKEbBraOsL1cpNYYQVWmKnlgyMpCuL5XbLo/s1600/MPombo.jpg",
+      "legenda": "Mário Pombo (1936 – 2011), cantor (imagem da nota biográfica no blogue).",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "MÁRIO POMBO (1936 – 2011). Cantor"
+        }
+      ]
+    }
+  ],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

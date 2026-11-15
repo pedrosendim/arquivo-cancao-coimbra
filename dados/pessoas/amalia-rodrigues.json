@@ -1,0 +1,102 @@
+{
+  "id": "amalia-rodrigues",
+  "tipo": "pessoa",
+  "nome": "Amália Rodrigues",
+  "nomes_alternativos": [],
+  "papeis": [
+    "cantor"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "com o ator Alberto Ribeiro no filme «Capas Negras», de Armando Miranda; cena da serenata coimbrã à janela",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2025/07/no-centenario-do-nascimento-de-amalia.html",
+          "doc": "gc-v:1652721603255053618",
+          "citacao": "Numa das imagens selecionadas, a jovem Amália Rodrigues caminha com o ator Alberto Ribeiro no Jardim da Sereia, em Coimbra. O cliché foi feito propositadamente para o filme Capas Negras, do realizador Armando Miranda."
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2025/07/no-centenario-do-nascimento-de-amalia.html",
+          "doc": "gc-v:1652721603255053618",
+          "citacao": "Uma outra foto relacionada como o filme referido registou Amália Rodrigues numa janela, numa cena famosa em que o «estudante de Direito» Alberto Ribeiro foi brindar a sua musa com uma serenata tradicional coimbrã de cortejamento, tendo esta replicado com uma cantoria."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "canta a «Canção das Lágrimas», música de Armando do Carmo Goes, num programa televisivo dirigido por Joaquim Letria",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/amalia-rodrigues.html",
+          "doc": "gc-v:8521307605306373832",
+          "citacao": "CANÇÃO DAS LÁGRIMAS (Lágrimas que a gente chora), música de Armando do Carmo Goes, por Amália Rodrigues, num programa televisivo dirigido por Joaquim Letria."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "com Fernando Machado Soares na televisão (1988)",
+      "data": "1988",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2009/10/blog-post_22.html",
+          "doc": "gc-iii:1999692233062852152",
+          "citacao": "Fernando Machado Soares e Amália Rodrigues juntos, na televisão, em 1988."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "canta acompanhada por Durval Moreirinhas (9 de março de 1995)",
+      "data": "1995-03-09",
+      "fontes": [
+        {
+          "fonte": "gc-ii",
+          "url": "https://guitarrasdecoimbra.blogspot.com/2008/05/amlia-rodrigues-canta-acompanhada-por.html",
+          "doc": "gc-ii:284493075706354484",
+          "citacao": "Amália Rodrigues canta acompanhada por Durval Moreirinhas. Isto foi no dia 9 de Março de 1995."
+        }
+      ],
+      "conflito": false,
+      "nota": "Diário de Coimbra, citado no post."
+    },
+    {
+      "campo": "homenagem",
+      "valor": "serenata de homenagem a Amália Rodrigues, na noite de 30 de junho de 1994, em Lisboa",
+      "data": "1994-06-30",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2011/01/jose-henrique-dias-canta-na-serenata.html",
+          "doc": "gc-iv:7718079014818081465",
+          "citacao": "José Henrique Dias canta na Serenata a Amália Rodrigues, na noite de 30 de junho de 1994, em Lisboa"
+        },
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/12/tito-costa-santos-canta-na-serenata-de.html",
+          "doc": "gc-iii:6785281095446461204",
+          "citacao": "\"Tito\" Costa Santos canta na serenata de homenagem a Amália Rodrigues, na noite de 30 de Junho de 1994"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

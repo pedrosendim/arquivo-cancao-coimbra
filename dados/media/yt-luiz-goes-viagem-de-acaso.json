@@ -1,0 +1,40 @@
+{
+  "id": "yt-luiz-goes-viagem-de-acaso",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=SIFbHli9lzQ",
+  "titulo": "Luiz Goes - Viagem de Acaso",
+  "data": "",
+  "pessoas": [
+    "luiz-goes",
+    "jose-mesquita",
+    "joao-bagao",
+    "durval-moreirinhas",
+    "joao-gomes"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/SIFbHli9lzQ/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=SIFbHli9lzQ",
+      "doc": "youtube:wdd1cd54e86c33028",
+      "citacao": "Luiz Goes - Viagem de Acaso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=SIFbHli9lzQ",
+      "doc": "youtube:wdd1cd54e86c33028",
+      "citacao": "Luiz Goes canta \"Viagem de Acaso\", no programa de José Mesquita, Canção de Coimbra"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=SIFbHli9lzQ",
+      "doc": "youtube:wdd1cd54e86c33028",
+      "citacao": "Anos 80, acompanhado por João Bagão em guitarra, Durval Moreirinhas e João Gomes em viola."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Goncalo Macedo» a 2012-03-13. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

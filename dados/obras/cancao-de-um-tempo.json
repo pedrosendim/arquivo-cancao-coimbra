@@ -1,0 +1,27 @@
+{
+  "id": "cancao-de-um-tempo",
+  "titulo": "Canção de um Tempo",
+  "titulos_alternativos": [
+    "Canção de um tempo"
+  ],
+  "genero": "cancao",
+  "musica": [],
+  "letra": [],
+  "ano": "",
+  "factos": [],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=muDrdObfuMo",
+      "doc": "youtube:wb548e4f33a0e1b3d",
+      "citacao": "Canção de um Tempo, na voz de Francisco Cidade, acompanhado por Anselmo Batista e Francisco Zagalo na guitarra de Coimbra e Luís Carvalho na viola."
+    },
+    {
+      "fonte": "jornal-a-cabra",
+      "url": "https://acabra.pt/2023/05/festuna-canta-serenata-ao-sereia/",
+      "doc": "jornal-a-cabra:w8307246a28450c5b",
+      "citacao": "MAIO, grupo de fado convidado, apresenta pela primeira vez original “Canção de um Tempo”."
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

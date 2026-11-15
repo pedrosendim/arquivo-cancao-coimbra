@@ -6,15 +6,38 @@
   "titulo": "Balada do Tempo Incerto - Diogo Mendes | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "balada-do-tempo-incerto"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/O2BtNA1HnV4/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=O2BtNA1HnV4"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=O2BtNA1HnV4",
+      "doc": "youtube:wdd8ec1f1a81d44db",
+      "citacao": "Balada do Tempo Incerto - Diogo Mendes | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=O2BtNA1HnV4",
+      "doc": "youtube:wdd8ec1f1a81d44db",
+      "citacao": "Guitarra de Coimbra: Diogo Mendes, Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=O2BtNA1HnV4",
+      "doc": "youtube:wdd8ec1f1a81d44db",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada do Tempo Incerto - Diogo Mendes | Novos Vinte». O título não nomeia os intérpretes.",

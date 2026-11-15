@@ -6,15 +6,45 @@
   "titulo": "Cantiga de um Vagabundo | Grupo de Fado d'Anto | Serenata da Latada 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "cantiga-de-um-vagabundo"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/hJ2kKM0q80E/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=hJ2kKM0q80E"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hJ2kKM0q80E",
+      "doc": "youtube:w07d25dbe659d2a9b",
+      "citacao": "Cantiga de um Vagabundo | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hJ2kKM0q80E",
+      "doc": "youtube:w07d25dbe659d2a9b",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hJ2kKM0q80E",
+      "doc": "youtube:w07d25dbe659d2a9b",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hJ2kKM0q80E",
+      "doc": "youtube:w07d25dbe659d2a9b",
+      "citacao": "Voz: Luís Afonso"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Cantiga de um Vagabundo | Grupo de Fado d'Anto | Serenata da Latada 2022».",

@@ -6,15 +6,45 @@
   "titulo": "Balada da Moleirinha | Grupo de Fado d'Anto | Serenata Monumental 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "balada-da-moleirinha"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/v1odwCw2C9M/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=v1odwCw2C9M"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=v1odwCw2C9M",
+      "doc": "youtube:w7a832b64f701f991",
+      "citacao": "Balada da Moleirinha | Grupo de Fado d'Anto | Serenata Monumental 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=v1odwCw2C9M",
+      "doc": "youtube:w7a832b64f701f991",
+      "citacao": "Voz: Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=v1odwCw2C9M",
+      "doc": "youtube:w7a832b64f701f991",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=v1odwCw2C9M",
+      "doc": "youtube:w7a832b64f701f991",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada da Moleirinha | Grupo de Fado d'Anto | Serenata Monumental 2022».",

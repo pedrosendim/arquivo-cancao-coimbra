@@ -1,0 +1,30 @@
+{
+  "id": "yt-minha-mae",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=nJG7MX7Ea8k",
+  "titulo": "Minha Mãe",
+  "data": "",
+  "pessoas": [
+    "adriano-correia-de-oliveira"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/nJG7MX7Ea8k/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nJG7MX7Ea8k",
+      "doc": "youtube:w7ad1e7aa79c94228",
+      "citacao": "Minha Mãe"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nJG7MX7Ea8k",
+      "doc": "youtube:w7ad1e7aa79c94228",
+      "citacao": "Adriano Correia De Oliveira"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Adriano Correia de Oliveira - Topic» a 2015-03-13. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

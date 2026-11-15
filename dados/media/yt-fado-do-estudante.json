@@ -1,0 +1,36 @@
+{
+  "id": "yt-fado-do-estudante",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=dTyIQwJqakg",
+  "titulo": "Fado do Estudante",
+  "data": "",
+  "pessoas": [
+    "fernando-machado-soares"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/dTyIQwJqakg/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=dTyIQwJqakg",
+      "doc": "youtube:wfdcaaaefaf25d400",
+      "citacao": "Fado do Estudante"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=dTyIQwJqakg",
+      "doc": "youtube:wfdcaaaefaf25d400",
+      "citacao": "Composer: Machado Soares"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=dTyIQwJqakg",
+      "doc": "youtube:wfdcaaaefaf25d400",
+      "citacao": "Lyricist: Machado Soares"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Fernando Machado Soares - Topic» a 2020-03-04. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

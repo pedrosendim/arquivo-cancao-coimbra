@@ -1,0 +1,176 @@
+{
+  "id": "louza-henriques",
+  "tipo": "pessoa",
+  "nome": "Louzã Henriques",
+  "nomes_alternativos": [
+    "Manuel Louzã Henriques"
+  ],
+  "papeis": [
+    "guitarrista",
+    "colecionador"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+      "doc": "gc-v:6030523240372015746",
+      "citacao": "Manuel Louzã Henriques nasceu em Castanheira de Pera no ano de 1933. Formou-se na Faculdade de Medicina/UC em 1961. Integrou a TAUC e formações musicais estudantis na qualidade executante de guitarra de Coimbra. Foi professor de Medicina na UC e exerceu psiquiatria em Coimbra."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+      "doc": "gc-v:6030523240372015746",
+      "citacao": "foi palestrante nos primeiros «seminários de fado de Coimbra» (1978 e ss.). É de sua lavra o texto de apresentação do LP do Coimbra Quintet (1957)."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+      "doc": "gc-v:6030523240372015746",
+      "citacao": "Iniciou na década de 1960 o colecionismo de instrumentos musicais populares e de alfaias agrícolas"
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/07/louza-henriques-no-programa-coimbra.html",
+      "doc": "gc-iii:8846111143601427120",
+      "citacao": "Louzã Henriques no programa Coimbra Musical, de Rui Ramos, 1978."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nascimento",
+      "valor": "Castanheira de Pera, 1933",
+      "data": "1933",
+      "local": "Castanheira de Pera",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+          "doc": "gc-v:6030523240372015746",
+          "citacao": "Manuel Louzã Henriques nasceu em Castanheira de Pera no ano de 1933."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "Faculdade de Medicina da UC (1961)",
+      "data": "1961",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+          "doc": "gc-v:6030523240372015746",
+          "citacao": "Formou-se na Faculdade de Medicina/UC em 1961."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "integrou a TAUC e formações musicais estudantis como executante de guitarra de Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+          "doc": "gc-v:6030523240372015746",
+          "citacao": "Integrou a TAUC e formações musicais estudantis na qualidade executante de guitarra de Coimbra."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "profissao",
+      "valor": "professor de Medicina na UC; psiquiatra em Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+          "doc": "gc-v:6030523240372015746",
+          "citacao": "Foi professor de Medicina na UC e exerceu psiquiatria em Coimbra."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "palestrante nos primeiros «seminários de fado de Coimbra» (1978 e ss.)",
+      "data": "1978",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+          "doc": "gc-v:6030523240372015746",
+          "citacao": "foi palestrante nos primeiros «seminários de fado de Coimbra» (1978 e ss.)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "publicacao",
+      "valor": "texto de apresentação do LP do Coimbra Quintet (1957)",
+      "data": "1957",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+          "doc": "gc-v:6030523240372015746",
+          "citacao": "É de sua lavra o texto de apresentação do LP do Coimbra Quintet (1957)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "colecção de instrumentos musicais populares (iniciada nos anos 60), cedida ao Museu Municipal de Coimbra; artefactos rurais no Museu Etnográfico Dr. Louzã Henriques (Lousã)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/03/uma-tese-sobre-coleccao-de-instrumentos.html",
+          "doc": "gc-v:6030523240372015746",
+          "citacao": "Os artefactos rurais da colecção foram cedidos à Câmara Municipal da Lousã e incorporados no Museu Etnográfico Dr. Louzã Henriques. Os instrumentos musicais, recolhidos em Portugal e no estrangeiro, foram cedidos ao Museu Municipal de Coimbra (MMC)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "programa «Coimbra Musical», de Rui Ramos (1978)",
+      "data": "1978",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/louza-henriques-no-programa-coimbra.html",
+          "doc": "gc-iii:8846111143601427120",
+          "citacao": "Louzã Henriques no programa Coimbra Musical, de Rui Ramos, 1978."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "homenagem",
+      "valor": "livro «Manuel Louzã Henriques - Algures Com Meu(s) Irmão(s)», de M. Manuela Cruzeiro e Teresa Carreiro",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/06/louza-henriques.html",
+          "doc": "gc-v:8143993448900592302",
+          "citacao": "Lançamento do livro Manuel Louzã Henriques - Algures Com Meu(s) Irmão(s), da autoria de M. Manuela Cruzeiro e Teresa Carreiro."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

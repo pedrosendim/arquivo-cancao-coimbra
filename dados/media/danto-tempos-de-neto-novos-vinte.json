@@ -6,15 +6,44 @@
   "titulo": "Tempos de Neto | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "tempos-de-neto"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/ofYkQ6XtZhE/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=ofYkQ6XtZhE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ofYkQ6XtZhE",
+      "doc": "youtube:we9042fdcb715a1eb",
+      "citacao": "Tempos de Neto | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ofYkQ6XtZhE",
+      "doc": "youtube:we9042fdcb715a1eb",
+      "citacao": "Música: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ofYkQ6XtZhE",
+      "doc": "youtube:we9042fdcb715a1eb",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas e Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ofYkQ6XtZhE",
+      "doc": "youtube:we9042fdcb715a1eb",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Tempos de Neto | Novos Vinte». O título não nomeia os intérpretes.",

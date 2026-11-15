@@ -1,0 +1,36 @@
+{
+  "id": "canto-do-amanhecer",
+  "titulo": "Canto do Amanhecer",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "carlos-paredes"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: Carlos Paredes",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=xRfhZ4sU7Jg",
+          "doc": "youtube:w2b3d6abe1261f024",
+          "citacao": "Música: Carlos Paredes"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xRfhZ4sU7Jg",
+      "doc": "youtube:w2b3d6abe1261f024",
+      "citacao": "Canto do Amanhecer | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

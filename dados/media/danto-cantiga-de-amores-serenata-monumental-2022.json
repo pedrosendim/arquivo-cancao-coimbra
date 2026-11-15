@@ -6,15 +6,52 @@
   "titulo": "Cantiga de Amores | Grupo de Fado d'Anto | Serenata Monumental 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "paulo-saraiva",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda"
   ],
-  "obras": [],
+  "obras": [
+    "cantiga-de-amores-paulo-saraiva"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/pb-FMYuMQt0/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=pb-FMYuMQt0"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pb-FMYuMQt0",
+      "doc": "youtube:wd934ac8162b65797",
+      "citacao": "Cantiga de Amores | Grupo de Fado d'Anto | Serenata Monumental 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pb-FMYuMQt0",
+      "doc": "youtube:wd934ac8162b65797",
+      "citacao": "Letra/Música: Paulo Saraiva"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pb-FMYuMQt0",
+      "doc": "youtube:wd934ac8162b65797",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pb-FMYuMQt0",
+      "doc": "youtube:wd934ac8162b65797",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pb-FMYuMQt0",
+      "doc": "youtube:wd934ac8162b65797",
+      "citacao": "Voz: Pedro Sendim"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Cantiga de Amores | Grupo de Fado d'Anto | Serenata Monumental 2022».",

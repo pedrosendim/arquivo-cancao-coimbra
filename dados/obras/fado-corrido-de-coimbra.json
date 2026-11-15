@@ -1,0 +1,34 @@
+{
+  "id": "fado-corrido-de-coimbra",
+  "titulo": "Fado Corrido de Coimbra",
+  "titulos_alternativos": [],
+  "genero": "fado",
+  "musica": [],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra e Música: Origem Popular",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=iPPCyaaTC7M",
+          "doc": "youtube:wcfef47638ecfd2b7",
+          "citacao": "Letra e Música: Origem Popular"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=iPPCyaaTC7M",
+      "doc": "youtube:wcfef47638ecfd2b7",
+      "citacao": "Fado Corrido de Coimbra | Grupo de Fado d'Anto"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

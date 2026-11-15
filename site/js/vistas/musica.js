@@ -65,12 +65,12 @@ function capaGravacao(g, preguicosa = true) { // na lista, a capa só se descarr
 export function discografia(el, params) {
   const todas = E.base.gravacoes;
   if (!todas.length) {
-    el.innerHTML = html`<div class="conteudo"><header class="cabecalho"><p class="sobretitulo">Música</p><h1>Discografia</h1></header>${vazioCurado('gravações')}</div>`.s;
+    el.innerHTML = html`<div class="conteudo"><header class="cabecalho cabecalho-lista"><h1>Discografia</h1></header>${vazioCurado('gravações')}</div>`.s;
     return;
   }
   let q = params.q || '', formatos = lerLista(params.formato);
   el.innerHTML = html`<div class="conteudo">
-    <header class="cabecalho"><p class="sobretitulo">Música</p><h1>Discografia</h1>
+    <header class="cabecalho cabecalho-lista"><h1>Discografia</h1>
       <p class="lead">Discos de 78 rpm, EP, LP, CD, gravações de rádio e televisão e registos inéditos.</p>
       ${editando() ? html`<p class="acoes-lista">${botaoNova('gravacoes')}</p>` : ''}</header>
     <div class="barra-filtros"><input class="campo" type="search" id="q" placeholder="Título, faixa, intérprete, editora…" aria-label="Procurar na discografia" value="${q}">
@@ -145,13 +145,13 @@ export function gravacao(el, id) {
 export function listaObras(el, params) {
   const todas = E.base.obras;
   if (!todas.length) {
-    el.innerHTML = html`<div class="conteudo"><header class="cabecalho"><p class="sobretitulo">Música</p><h1>Obras e letras</h1></header>${vazioCurado('obras')}</div>`.s;
+    el.innerHTML = html`<div class="conteudo"><header class="cabecalho cabecalho-lista"><h1>Obras e letras</h1></header>${vazioCurado('obras')}</div>`.s;
     return;
   }
   let q = params.q || '', generos = lerLista(params.genero), comLetra = params.letra === '1';
   const nComLetra = todas.filter((o) => versoesDe(o).length).length;
   el.innerHTML = html`<div class="conteudo">
-    <header class="cabecalho"><p class="sobretitulo">Música</p><h1>Obras e letras</h1>
+    <header class="cabecalho cabecalho-lista"><h1>Obras e letras</h1>
       ${editando() ? html`<p class="acoes-lista">${botaoNova('obras')}</p>` : ''}
       <p class="lead">Fados, baladas, serenatas e guitarradas. Em cada obra: autores, letra (quando a fonte a publica) e
         todas as interpretações catalogadas, para comparar lado a lado.</p></header>
@@ -212,7 +212,7 @@ export function listaInstrumentos(el, params) {
   const todos = E.base.instrumentos;
   const luthiers = E.base.pessoas.filter((p) => p.papeis?.includes('luthier'));
   if (!todos.length && !luthiers.length) {
-    el.innerHTML = html`<div class="conteudo"><header class="cabecalho"><p class="sobretitulo">Música</p><h1>Instrumentos e luthiers</h1>
+    el.innerHTML = html`<div class="conteudo"><header class="cabecalho cabecalho-lista"><h1>Instrumentos e luthiers</h1>
       <p class="lead">Guitarras de Coimbra, violas e os construtores que as fizeram.</p>
       ${editando() ? html`<p class="acoes-lista">${botaoNova('instrumentos')}</p>` : ''}</header>${vazioCurado('instrumentos')}
       <p style="margin-top:18px"><a class="botao" href="#/mediateca?separador=imagens&q=guitarra">Ver imagens de guitarras no arquivo</a></p></div>`.s;
@@ -225,7 +225,7 @@ export function listaInstrumentos(el, params) {
   const doTipo = (i) => escolhidos.has(valorDe(i)) || (escolhidos.has('outros') && outros.some((t) => t.valor === valorDe(i)));
   let q = params.q || '', escolhidos = new Set(lerLista(params.tipo)), ordem = params.ordem || 'ano';
   el.innerHTML = html`<div class="conteudo">
-    <header class="cabecalho"><p class="sobretitulo">Música</p><h1>Instrumentos e luthiers</h1>
+    <header class="cabecalho cabecalho-lista"><h1>Instrumentos e luthiers</h1>
       <p class="lead">Guitarras de Coimbra, violas e os construtores que as fizeram — com fotografias publicadas nas fontes.</p>
       ${editando() ? html`<p class="acoes-lista">${botaoNova('instrumentos')}</p>` : ''}
       ${todos.length && luthiers.length ? html`<p class="acoes-lista"><button type="button" class="botao peq" id="ir-luthiers">Luthiers (${luthiers.length}) ↓</button></p>` : ''}</header>

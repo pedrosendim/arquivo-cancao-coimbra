@@ -6,15 +6,38 @@
   "titulo": "Balada de Coimbra | Grupo de Fado d'Anto | Serenata da Latada 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "balada-de-coimbra"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/zYDpo9enFDA/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=zYDpo9enFDA"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=zYDpo9enFDA",
+      "doc": "youtube:wc681a5b795c59554",
+      "citacao": "Balada de Coimbra | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=zYDpo9enFDA",
+      "doc": "youtube:wc681a5b795c59554",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=zYDpo9enFDA",
+      "doc": "youtube:wc681a5b795c59554",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada de Coimbra | Grupo de Fado d'Anto | Serenata da Latada 2022».",

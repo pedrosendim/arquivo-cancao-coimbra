@@ -6,15 +6,43 @@
   "titulo": "Recomeço - José Rabaça | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "jose-alberto-rabaca",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "recomeco-jose-rabaca"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/RuQkDQw9uMg/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=RuQkDQw9uMg"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=RuQkDQw9uMg",
+      "doc": "youtube:w938d420e049b9efc",
+      "citacao": "Recomeço - José Rabaça | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=RuQkDQw9uMg",
+      "doc": "youtube:w938d420e049b9efc",
+      "citacao": "Música: José Rabaça"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=RuQkDQw9uMg",
+      "doc": "youtube:w938d420e049b9efc",
+      "citacao": "Guitarra de Coimbra: José Rabaça"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=RuQkDQw9uMg",
+      "doc": "youtube:w938d420e049b9efc",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Recomeço - José Rabaça | Novos Vinte». O título não nomeia os intérpretes.",

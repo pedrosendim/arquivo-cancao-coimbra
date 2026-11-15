@@ -9,7 +9,8 @@
 // um script novo de fora (outro leitor, outra biblioteca) acrescenta-se aqui e lá.
 
 export const CSP_BASE = "object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'";
-const SCRIPTS = "'self' https://cdnjs.cloudflare.com https://www.youtube.com https://player.vimeo.com https://w.soundcloud.com";
+// 'wasm-unsafe-eval': o motor dos acordes (site/js/motor-acordes.js) corre um modelo em WebAssembly (onnxruntime-web, do cdnjs)
+const SCRIPTS = "'self' https://cdnjs.cloudflare.com https://www.youtube.com https://player.vimeo.com https://w.soundcloud.com 'wasm-unsafe-eval' https://connect.facebook.net";
 const ONERROR_EM_LINHA = ["this.closest('figure').remove()", 'this.remove()']; // componentes.js e vistas/linhagens.js
 
 async function hash(texto) {

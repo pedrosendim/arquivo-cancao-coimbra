@@ -1,0 +1,36 @@
+{
+  "id": "danca-palaciana",
+  "titulo": "Dança Palaciana",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "carlos-paredes"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: Carlos Paredes",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=dOwJMMC8kzw",
+          "doc": "youtube:weeb1704d878e8881",
+          "citacao": "Música: Carlos Paredes"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=dOwJMMC8kzw",
+      "doc": "youtube:weeb1704d878e8881",
+      "citacao": "Dança Palaciana | Grupo de Fado d'Anto | Serenata da Latada 2023"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

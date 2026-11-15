@@ -1,0 +1,50 @@
+{
+  "id": "balada-da-despedida-de-2012-joao-mendes-da-silva",
+  "titulo": "Balada da Despedida de 2012",
+  "titulos_alternativos": [],
+  "genero": "balada",
+  "musica": [],
+  "letra": [
+    "pedro-batista"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra: Pedro Batista",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=IP1vMyK2DnA",
+          "doc": "youtube:wa27307ace0931f68",
+          "citacao": "Letra: Pedro Batista"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Música: João Mendes da Silva",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=IP1vMyK2DnA",
+          "doc": "youtube:wa27307ace0931f68",
+          "citacao": "Música: João Mendes da Silva"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=IP1vMyK2DnA",
+      "doc": "youtube:wa27307ace0931f68",
+      "citacao": "Balada da Despedida de 2012 | Novos Vinte"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

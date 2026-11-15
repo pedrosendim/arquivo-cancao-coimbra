@@ -7,7 +7,9 @@
   "data": "",
   "pessoas": [
     "antonio-portugal",
-    "jorge-godinho"
+    "jorge-godinho",
+    "manuel-pepe",
+    "levi-baptista"
   ],
   "obras": [],
   "gravacao": "fados-e-guitarradas-de-coimbra-alvorada-mep-60111",
@@ -17,6 +19,18 @@
       "url": "https://www.discogs.com/release/4909576",
       "doc": "discogs:wb6be0831c2bcb48d",
       "citacao": "Vídeo: António Portugal e Jorge Godinho - Variações em Lá maior — https://www.youtube.com/watch?v=cCGna0zyQhw"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cCGna0zyQhw",
+      "doc": "youtube:w823d16e4964ea6b5",
+      "citacao": "António Portugal e Jorge Godinho - Variações em Lá maior"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cCGna0zyQhw",
+      "doc": "youtube:w823d16e4964ea6b5",
+      "citacao": "Violas: Manuel Pepe e Levi Baptista"
     }
   ],
   "estado_revisao": "rascunho"

@@ -1,0 +1,38 @@
+{
+  "id": "balada-da-distancia",
+  "titulo": "Balada da Distância",
+  "titulos_alternativos": [],
+  "genero": "balada",
+  "musica": [
+    "luiz-goes"
+  ],
+  "letra": [
+    "luiz-goes"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra e Música: Luiz Goes",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=p2XrbaEirJM",
+          "doc": "youtube:wd52ccba7fa71598c",
+          "citacao": "Letra e Música: Luiz Goes"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=p2XrbaEirJM",
+      "doc": "youtube:wd52ccba7fa71598c",
+      "citacao": "Balada da Distância | Grupo de Fado d'Anto"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

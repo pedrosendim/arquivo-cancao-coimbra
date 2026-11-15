@@ -25,7 +25,61 @@ POR_PAGINA = 30
 # ficheiros que o modo de edição pode ler e gravar (nunca o arquivo/ nem os scripts); o mesmo em online/comum.js
 RE_EDITAVEL = re.compile(r"dados/(pessoas|instrumentos|gravacoes|obras|media|blogue)/[a-z0-9]+(-[a-z0-9]+)*\.json"
                          r"|dados/contribuidores\.json|dados/excluidos\.json|fontes/fontes\.json")
-SEM_INDICE = {"sessao", "dados", "historico", "versao", "alteracoes"}  # rotas da edição: funcionam mesmo sem o índice do arquivo
+SEM_INDICE = {"sessao", "dados", "historico", "versao", "alteracoes", "acordes"}  # rotas da edição: funcionam mesmo sem o índice do arquivo
+# Acordes dos vídeos (experiência, site/ferramentas/acordes.html): na cópia local ficam em arquivo/acordes.json; online,
+# no armazém da Cloudflare (online/api/acordes.js). As mesmas regras nos dois: ver validar_acordes e guardar_acordes.
+ACORDES = RAIZ / "arquivo" / "acordes.json"
+RE_CHAVE_ACORDES = re.compile(r"(?:youtube|vimeo|soundcloud|ficheiro|museu-do-fado):[A-Za-z0-9_.~:/?=&%+#-]{1,300}")  # plataforma:identificador
+RE_ACORDE = re.compile(r"N|(?:[0-9]|1[01])\|(?:m7|maj7|dim|aug|sus4|m|7)?(?:/(?:[0-9]|1[01]))?")  # r|tipo ou r|tipo/baixo
+
+
+def validar_acordes(pedido):
+    """(chave, linha, cobertura) de um pedido, ou ValueError. linha = [[segundos, 'r|t' ou 'N'], …], por ordem."""
+    chave, linha = str(pedido.get("chave", "")), pedido.get("linha")
+    if not RE_CHAVE_ACORDES.fullmatch(chave):
+        raise ValueError("vídeo desconhecido")
+    if not isinstance(linha, list) or not 0 < len(linha) <= 3000:
+        raise ValueError("lista de acordes vazia ou grande demais")
+    limpa = []
+    for x in linha:
+        if not (isinstance(x, list) and len(x) == 2 and isinstance(x[0], (int, float)) and 0 <= x[0] <= 36000
+                and isinstance(x[1], str) and RE_ACORDE.fullmatch(x[1])):
+            raise ValueError("acorde mal escrito")
+        limpa.append([round(float(x[0]), 2), x[1]])
+    limpa.sort(key=lambda x: x[0])
+    b = pedido.get("batida")  # o andamento: { bpm, fase } (segundos do primeiro batimento)
+    batida = ({"bpm": round(float(b["bpm"]), 1), "fase": round(float(b["fase"]), 2)} if isinstance(b, dict)
+              and isinstance(b.get("bpm"), (int, float)) and 30 <= b["bpm"] <= 260 and isinstance(b.get("fase"), (int, float)) and 0 <= b["fase"] <= 30 else None)
+    # o contorno do volume (para desenhar a linha de som): ondaPs valores por segundo, de 0 a 99; nunca o som
+    o = pedido.get("onda")
+    onda = o if isinstance(o, list) and 0 < len(o) <= 20000 and all(isinstance(v, int) and 0 <= v <= 99 for v in o) else None
+    ps = pedido.get("ondaPs")  # quantos valores por segundo (4 nas primeiras análises; até 20)
+    ps = ps if isinstance(ps, int) and 1 <= ps <= 20 else 4
+    nota = str(pedido.get("nota") or "").strip()[:300]  # numa correção: o que se corrigiu (opcional)
+    extra = {**({"onda": onda, "ondaPs": ps} if onda else {}), **({"motor": "btc"} if pedido.get("motor") == "btc" else {}),
+             **({"nota": nota} if nota else {})}
+    return chave, limpa, min(36000.0, float(pedido.get("cobertura") or limpa[-1][0])), batida, extra
+
+
+def guardar_acordes(todos, chave, linha, cobertura, por=None, revisto=False, batida=None, extra=None):
+    """Uma análise automática fica se ainda não houver acordes deste vídeo, ou se só houver outra automática que cobre
+    menos do vídeo ou que é do motor antigo (sem «motor»: btc); uma correção (por = quem) fica sempre, e a versão
+    anterior vai para o histórico (as 10 últimas). extra: «onda» (contorno do volume) e «motor»."""
+    agora = time.strftime("%Y-%m-%dT%H:%M:%S")
+    atual, extra = todos.get(chave), dict(extra or {})
+    if por is None:
+        extra.pop("nota", None)  # a nota é só das correções
+    melhor_motor = extra.get("motor") == "btc" and (atual or {}).get("motor") != "btc"
+    if por is None and atual and (atual.get("origem") != "automatica" or (atual.get("cobertura", 0) >= cobertura and not melhor_motor)):
+        return atual, False
+    batida = batida or (atual or {}).get("batida")  # uma correção sem andamento guarda o que já havia
+    if por is not None:  # uma correção mantém o contorno do volume e o motor da análise que corrige
+        extra = {**{k: atual[k] for k in ("onda", "ondaPs", "motor") if atual and k in atual}, **extra}
+    novo = {"chave": chave, "linha": linha, "cobertura": cobertura, "em": agora, **({"batida": batida} if batida else {}), **extra,
+            "origem": "automatica" if por is None else "humana", "estado": "revisto" if revisto else "por-rever",
+            **({"por": por} if por else {}), "historico": ([{k: v for k, v in atual.items() if k != "historico"}] + atual.get("historico", []))[:10] if atual else []}
+    todos[chave] = novo
+    return novo, True
 GRAVACAO = threading.Lock()
 # erros de validação já existentes antes de uma gravação, guardados enquanto dados/ não mudar por fora
 CONHECIDOS = {"assinatura": None, "erros": set()}
@@ -47,6 +101,11 @@ CSP_BASE = "object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-act
 CSP_SCRIPTS = "'self' https://cdnjs.cloudflare.com https://www.youtube.com"
 # P4: as APIs oficiais dos leitores do Vimeo e do SoundCloud (leitor.js), para a fila avançar quando o vídeo ou o som acaba
 CSP_SCRIPTS += " https://player.vimeo.com https://w.soundcloud.com"
+# o motor dos acordes (site/js/motor-acordes.js) corre um modelo em WebAssembly (onnxruntime-web, do cdnjs)
+CSP_SCRIPTS += " 'wasm-unsafe-eval'"
+# o SDK oficial do Facebook, para o leitor de vídeo dar o tempo e a fila avançar (leitor.js, montarFacebook); só se carrega
+# quando toca um vídeo do Facebook
+CSP_SCRIPTS += " https://connect.facebook.net"
 ESTADO_GUARDADO = {}  # /api/estado em memória enquanto o índice não mudar (api_estado)
 ONERROR_EM_LINHA = ["this.closest('figure').remove()", "this.remove()"]
 _HASHES = {}
@@ -205,7 +264,7 @@ class Pedido(SimpleHTTPRequestHandler):
     def do_POST(self):
         """Escritas: gravar alterações do modo de edição e importar playlists do YouTube lidas pelo leitor oficial."""
         caminho = urlparse(self.path).path
-        if caminho not in ("/api/playlist", "/api/gravar"):
+        if caminho not in ("/api/playlist", "/api/gravar", "/api/acordes", "/api/acordes/corrigir"):
             return self.json({"erro": "rota desconhecida"}, 404)
         if not self.mesma_origem():
             return self.json({"erro": "pedido recusado: só o próprio site, neste computador, pode gravar"}, 403)
@@ -216,6 +275,19 @@ class Pedido(SimpleHTTPRequestHandler):
             return self.json({"erro": f"pedido inválido ({e})"}, 400)
         if caminho == "/api/gravar":
             return self.gravar(pedido)
+        if caminho.startswith("/api/acordes"):
+            try:
+                chave, linha, cobertura, batida, extra = validar_acordes(pedido)
+            except ValueError as e:
+                return self.json({"erro": str(e)}, 400)
+            with GRAVACAO:
+                todos = ler_json(ACORDES) if ACORDES.exists() else {}
+                # na cópia local quem corrige é o dono (api_sessao)
+                por = (self.api_sessao(None, {}).get("contribuidor") or {}).get("id", "dono") if caminho.endswith("corrigir") else None
+                r, mudou = guardar_acordes(todos, chave, linha, cobertura, por, bool(pedido.get("revisto")), batida, extra)
+                if mudou:
+                    escrever_json(ACORDES, todos)
+            return self.json({"ok": True, "guardado": mudou, **{k: v for k, v in r.items() if k != "historico"}})
         try:
             lista = str(pedido.get("lista", ""))
             if not re.fullmatch(r"[A-Za-z0-9_-]{10,64}", lista):
@@ -305,6 +377,15 @@ class Pedido(SimpleHTTPRequestHandler):
         if ONLINE["atras"]:  # depois de um git pull com o servidor a correr, o aviso desaparece logo (sem esperar pelo fetch)
             contar_atras()
         return {"modo": "local", "contribuidor": dono, "atras": ONLINE["atras"]}
+
+    def api_acordes(self, db, q):
+        """Os acordes guardados de um vídeo (chave «youtube:<id>»), ou {}."""
+        chave = q.get("chave", "")
+        todos = ler_json(ACORDES) if ACORDES.exists() else {}
+        if q.get("lista"):  # que vídeos já têm acordes (análise em lote)
+            return {"chaves": sorted(todos)}
+        r = todos.get(chave) if RE_CHAVE_ACORDES.fullmatch(chave) else None
+        return {k: v for k, v in r.items() if k != "historico"} if r else {}
 
     def api_historico(self, db, q):
         """Versões de um ficheiro de dados (git log), a mais recente primeiro; o que ainda não foi publicado vem à frente."""

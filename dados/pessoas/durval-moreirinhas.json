@@ -739,6 +739,11 @@
       ]
     }
   ],
-  "ligacoes": [],
+  "ligacoes": [
+    {
+      "rotulo": "Spotify",
+      "url": "https://open.spotify.com/artist/2XyVbQdBqYaPUO9R0tit3L"
+    }
+  ],
   "estado_revisao": "rascunho"
 }

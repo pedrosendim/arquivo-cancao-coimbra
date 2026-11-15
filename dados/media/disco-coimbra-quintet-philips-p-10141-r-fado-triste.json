@@ -7,7 +7,10 @@
   "data": "",
   "pessoas": [
     "luiz-goes",
-    "coimbra-quintet"
+    "coimbra-quintet",
+    "antonio-portugal",
+    "jorge-godinho",
+    "manuel-pepe"
   ],
   "obras": [],
   "gravacao": "coimbra-quintet-philips-p-10141-r",
@@ -17,6 +20,42 @@
       "url": "https://www.discogs.com/release/8452079",
       "doc": "discogs:w0a8482a9d9ad7fcb",
       "citacao": "Vídeo: Fado Triste — https://www.youtube.com/watch?v=oYPPor7Ge54"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oYPPor7Ge54",
+      "doc": "youtube:w1874f4d1d247fca1",
+      "citacao": "Fado Triste"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oYPPor7Ge54",
+      "doc": "youtube:w1874f4d1d247fca1",
+      "citacao": "Luís Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oYPPor7Ge54",
+      "doc": "youtube:w1874f4d1d247fca1",
+      "citacao": "Vocalist, Associated Performer: Luís Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oYPPor7Ge54",
+      "doc": "youtube:w1874f4d1d247fca1",
+      "citacao": "Associated Performer: António Portugal"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oYPPor7Ge54",
+      "doc": "youtube:w1874f4d1d247fca1",
+      "citacao": "Associated Performer: Jorge Godinho"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=oYPPor7Ge54",
+      "doc": "youtube:w1874f4d1d247fca1",
+      "citacao": "Associated Performer: Manuel Pepe"
     }
   ],
   "estado_revisao": "rascunho"

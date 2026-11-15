@@ -6,7 +6,10 @@
   "titulo": "Canção de um Tempo - Francisco Cidade no Convento São Francisco",
   "data": "",
   "pessoas": [
-    "francisco-cidade"
+    "francisco-cidade",
+    "anselmo-batista",
+    "francisco-zagalo",
+    "luis-carvalho"
   ],
   "obras": [],
   "gravacao": "",
@@ -15,6 +18,24 @@
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=muDrdObfuMo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=muDrdObfuMo",
+      "doc": "youtube:wb548e4f33a0e1b3d",
+      "citacao": "Canção de um Tempo - Francisco Cidade no Convento São Francisco"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=muDrdObfuMo",
+      "doc": "youtube:wb548e4f33a0e1b3d",
+      "citacao": "Canção de um Tempo, na voz de Francisco Cidade, acompanhado por Anselmo Batista e Francisco Zagalo na guitarra de Coimbra e Luís Carvalho na viola."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=muDrdObfuMo",
+      "doc": "youtube:wb548e4f33a0e1b3d",
+      "citacao": "Francisco Zagalo"
     }
   ],
   "nota": "Publicado no canal «Francisco Zagalo», com o título «Canção de um Tempo - Francisco Cidade no Convento São Francisco». Ligado às pessoas que o título nomeia; o título não indica se são intérpretes ou autores.",

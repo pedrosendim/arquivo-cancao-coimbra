@@ -6,15 +6,51 @@
   "titulo": "Altas Torres | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "vasco-rodrigues",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "altas-torres"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/C_ULu1N2YyQ/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ",
+      "doc": "youtube:w1810a40b34a1d48a",
+      "citacao": "Altas Torres | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ",
+      "doc": "youtube:w1810a40b34a1d48a",
+      "citacao": "Letra: Luís Afonso e Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ",
+      "doc": "youtube:w1810a40b34a1d48a",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas e Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ",
+      "doc": "youtube:w1810a40b34a1d48a",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ",
+      "doc": "youtube:w1810a40b34a1d48a",
+      "citacao": "Voz: Luís Afonso"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Altas Torres | Novos Vinte». O título não nomeia os intérpretes.",

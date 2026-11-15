@@ -233,6 +233,7 @@
     }
   ],
   "relacoes": [
+    {"tipo": "filho_de", "alvo": "francisco-dias", "fontes": [{"fonte": "gc-i", "url": "https://guitarradecoimbra.blogspot.com/2005/04/lisboa-antes.html", "doc": "gc-i:111238177448970309", "citacao": "Victor Morgado, que acompanha habitualmente Francisco Dias, pai do Ricardo Dias, já antes referido neste Blog."}], "nota": ""},
     {"tipo": "membro_de", "alvo": "seccao-de-fado-da-aac", "fontes": [{"fonte": "gc-i", "url": "https://guitarradecoimbra.blogspot.com/2006/08/levar-para-frias_115522690560936378.html", "doc": "gc-i:115522690560936378", "citacao": "numa época em que também ensinava guitarra nessa agremiação Ricardo Dias"}], "nota": "Ensinou guitarra na Secção, na época em que Luís Carlos Santos era monitor de viola (data não indicada)."},
     {
       "tipo": "membro_de",

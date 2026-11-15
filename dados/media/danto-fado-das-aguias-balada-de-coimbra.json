@@ -6,15 +6,46 @@
   "titulo": "Fado das Águias + Balada de Coimbra | Grupo de Fado d'Anto",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "fado-das-aguias",
+    "balada-de-coimbra"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/70GX_WR4JqM/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=70GX_WR4JqM"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=70GX_WR4JqM",
+      "doc": "youtube:w8211970506906178",
+      "citacao": "Fado das Águias + Balada de Coimbra | Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=70GX_WR4JqM",
+      "doc": "youtube:w8211970506906178",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=70GX_WR4JqM",
+      "doc": "youtube:w8211970506906178",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=70GX_WR4JqM",
+      "doc": "youtube:w8211970506906178",
+      "citacao": "Voz: Luís Afonso"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Fado das Águias + Balada de Coimbra | Grupo de Fado d'Anto».",

@@ -6,7 +6,11 @@
   "titulo": "Rapsódia de Coimbra - Francisco Zagalo",
   "data": "",
   "pessoas": [
-    "francisco-zagalo"
+    "francisco-zagalo",
+    "tiago-jose-rodrigues",
+    "simao-mota",
+    "antonio-brojo",
+    "antonio-portugal"
   ],
   "obras": [],
   "gravacao": "",
@@ -15,6 +19,30 @@
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=nRCvDVVb9gc"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nRCvDVVb9gc",
+      "doc": "youtube:w37f3ae96fa1836df",
+      "citacao": "Rapsódia de Coimbra - Francisco Zagalo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nRCvDVVb9gc",
+      "doc": "youtube:w37f3ae96fa1836df",
+      "citacao": "Rapsódia de Coimbra, de Francisco Zagalo, acompanhada por Tiago José Rodrigues na guitarra de Coimbra e por Simão Mota à viola."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nRCvDVVb9gc",
+      "doc": "youtube:w37f3ae96fa1836df",
+      "citacao": "Rapsódia de músicas de António Brojo e António Portugal."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nRCvDVVb9gc",
+      "doc": "youtube:w37f3ae96fa1836df",
+      "citacao": "Francisco Zagalo"
     }
   ],
   "nota": "Publicado no canal «Francisco Zagalo», com o título «Rapsódia de Coimbra - Francisco Zagalo». Ligado às pessoas que o título nomeia; o título não indica se são intérpretes ou autores.",

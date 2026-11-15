@@ -7,7 +7,8 @@
   "data": "",
   "pessoas": [
     "edmundo-de-bettencourt",
-    "artur-paredes"
+    "artur-paredes",
+    "alexandre-de-rezende"
   ],
   "obras": [],
   "gravacao": "edmundo-de-bettencourt-columbia-8122",
@@ -17,6 +18,18 @@
       "url": "https://www.discogs.com/release/13364299",
       "doc": "discogs:w136781c0c67307f1",
       "citacao": "Vídeo: Inquietação - Edmundo Bettencourt 1928 — https://www.youtube.com/watch?v=r10ytl_mfaI"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=r10ytl_mfaI",
+      "doc": "youtube:wfaa91740412755fc",
+      "citacao": "Inquietação - Edmundo Bettencourt 1928"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=r10ytl_mfaI",
+      "doc": "youtube:wfaa91740412755fc",
+      "citacao": "Alexandre Rezende e Edmundo Bittencourt"
     }
   ],
   "estado_revisao": "rascunho"

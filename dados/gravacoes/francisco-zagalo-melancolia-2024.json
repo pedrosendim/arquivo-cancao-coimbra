@@ -25,73 +25,97 @@
       "n": 1,
       "titulo": "Melancolia",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-1-spotify"
+      ]
     },
     {
       "n": 2,
       "titulo": "Mar da Figueira",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-2-spotify"
+      ]
     },
     {
       "n": 3,
       "titulo": "Quinta do Braçal",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-3-spotify"
+      ]
     },
     {
       "n": 4,
       "titulo": "Variações em Ré Menor",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-4-spotify"
+      ]
     },
     {
       "n": 5,
       "titulo": "O Ano da Morte de Inês de Castro",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-5-spotify"
+      ]
     },
     {
       "n": 6,
       "titulo": "Um Diálogo",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-6-spotify"
+      ]
     },
     {
       "n": 7,
       "titulo": "Variações em Lá Menor",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-7-spotify"
+      ]
     },
     {
       "n": 8,
       "titulo": "Harmonia",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-8-spotify"
+      ]
     },
     {
       "n": 9,
       "titulo": "Solitude",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-9-spotify"
+      ]
     },
     {
       "n": 10,
       "titulo": "Revelação",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-10-spotify"
+      ]
     },
     {
       "n": 11,
       "titulo": "Dança do Entardecer",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-11-spotify"
+      ]
     },
     {
       "n": 12,
       "titulo": "Balada da Quinta da Nogueira",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-francisco-zagalo-melancolia-2024-12-spotify"
+      ]
     }
   ],
   "capa": {
@@ -106,7 +130,7 @@
     ]
   },
   "ligacoes": {
-    "spotify": "",
+    "spotify": "https://open.spotify.com/album/4a0dHGjAdasuW5CUB4y7xv",
     "youtube": "",
     "discogs": "https://www.discogs.com/release/32996745",
     "musicbrainz": ""

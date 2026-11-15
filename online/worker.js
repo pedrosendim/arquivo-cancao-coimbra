@@ -16,6 +16,7 @@ import * as gravar from './api/gravar.js';
 import * as propostas from './api/propostas.js';
 import * as decidir from './api/propostas-decidir.js';
 import * as retirar from './api/propostas-retirar.js';
+import * as acordes from './api/acordes.js';
 
 // a classe do armazém tem de sair deste ficheiro para a Cloudflare a encontrar (wrangler.jsonc)
 export { Armazem } from './armazem.js';
@@ -27,6 +28,7 @@ const ROTAS = {
   '/api/mensagem': mensagens.enviar, '/api/mensagens': mensagens.lista, '/api/foto': foto,
   '/api/entrar': entrar, '/api/entrar/github': entrarGithub, '/api/sair': sair, '/api/sessao': sessao, '/api/dados': dados,
   '/api/gravar': gravar, '/api/propostas': propostas, '/api/propostas/decidir': decidir, '/api/propostas/retirar': retirar,
+  '/api/acordes': acordes, '/api/acordes/corrigir': acordes.corrigir,
 };
 
 export default {

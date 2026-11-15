@@ -9,13 +9,33 @@
     "luiz-goes",
     "coimbra-quintet"
   ],
-  "obras": [],
+  "obras": [
+    "o-meu-desejo-luiz-goes"
+  ],
   "gravacao": "coimbra-quintet-philips-p-10141-r",
   "miniatura": "https://i.ytimg.com/vi/ktENwR4ijz8/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=ktENwR4ijz8"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ktENwR4ijz8",
+      "doc": "youtube:w742f78fd0ec23a67",
+      "citacao": "Mi Deseo (O Meu Desejo)"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ktENwR4ijz8",
+      "doc": "youtube:w742f78fd0ec23a67",
+      "citacao": "Composer: Luiz Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ktENwR4ijz8",
+      "doc": "youtube:w742f78fd0ec23a67",
+      "citacao": "Lyricist: Luiz Goes"
     }
   ],
   "nota": "identificado pelo título na plataforma: vídeo «Mi Deseo (O Meu Desejo)» (canal Luiz Goes - Topic).",

@@ -1,0 +1,30 @@
+{
+  "id": "yt-balada-dos-meus-amores",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=nWSYkhtp2fA",
+  "titulo": "Balada dos meus amores",
+  "data": "",
+  "pessoas": [
+    "luiz-goes"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/nWSYkhtp2fA/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nWSYkhtp2fA",
+      "doc": "youtube:w6833ccf08bda9e1a",
+      "citacao": "Balada dos meus amores"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=nWSYkhtp2fA",
+      "doc": "youtube:w6833ccf08bda9e1a",
+      "citacao": "Luiz Goes"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Luiz Goes - Topic» a 2016-12-01. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

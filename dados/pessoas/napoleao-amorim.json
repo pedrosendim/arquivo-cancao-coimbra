@@ -1,0 +1,202 @@
+{
+  "id": "napoleao-amorim",
+  "tipo": "pessoa",
+  "nome": "Napoleão Amorim",
+  "nomes_alternativos": [
+    "Napoleão Ferreira Amorim"
+  ],
+  "papeis": [
+    "cantor"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2006/01/manuel-julio-1915-1982-biografia-breve.html",
+      "doc": "gc-i:113787628139646328",
+      "citacao": "Em 1944-45 dividiu os solos do Orfeon com outros dois serenateiros, Napoleão Amorim e Mário Mendes."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2014/03/manuel-branquinho-e-pedro-ramalho.html",
+      "doc": "gc-v:2191302853770751435",
+      "citacao": "em 1951 vai ao Brasil, na célebre viagem do TEUC, em que o Grupo de Fados integrava para além dele, na viola, Tavares de Melo e no canto, Camacho Vieira e Napoleão Amorim."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/05/napoleao-amorim-uma-das-grandes-vozes_13.html",
+      "doc": "gc-iii:8885501185529896179",
+      "citacao": "Napoleão Amorim, uma das grandes vozes do Canto de Coimbra, aqui acompanhado no Fado da Sugestão, por António Portugal e António Brojo em guitarra, Aurélio Reis e Luís Filipe em viola. Foi no \"Tempos de Coimbra\", no ano de 1985, para a RTP."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2023/10/falecimento-de-napoleao-amorim.html",
+      "doc": "gc-v:4041147641030562509",
+      "citacao": "Chega-nos a notícia do falecimento do Eng. Napoleão Ferreira Amorim (30.10.2023), cantor, que teve passagens pelas FCiências da UC e da UP, tendo concluído na última sua formatura. O tenor Napoleão Amorim, natural de Espinho, era o mais antigo cantor da escola clássica em atividade. Deixou alguns registos fonográficos, gravados no outono da vida."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "Napoleão Ferreira Amorim",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2023/10/falecimento-de-napoleao-amorim.html",
+          "doc": "gc-v:4041147641030562509",
+          "citacao": "Eng. Napoleão Ferreira Amorim"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "n. 1924",
+      "data": "1924",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/manuel-branquinho.html",
+          "doc": "gc-v:2760474974079693510",
+          "citacao": "Napoleão Amorim (n. 1924)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "naturalidade",
+      "valor": "Espinho",
+      "local": "Espinho",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2023/10/falecimento-de-napoleao-amorim.html",
+          "doc": "gc-v:4041147641030562509",
+          "citacao": "O tenor Napoleão Amorim, natural de Espinho"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "30 de outubro de 2023",
+      "data": "2023-10-30",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2023/10/falecimento-de-napoleao-amorim.html",
+          "doc": "gc-v:4041147641030562509",
+          "citacao": "Chega-nos a notícia do falecimento do Eng. Napoleão Ferreira Amorim (30.10.2023)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "passagens pelas Faculdades de Ciências da UC e da UP; formatura concluída na UP",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2023/10/falecimento-de-napoleao-amorim.html",
+          "doc": "gc-v:4041147641030562509",
+          "citacao": "teve passagens pelas FCiências da UC e da UP, tendo concluído na última sua formatura"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "tenor; dividiu os solos do Orfeon em 1944-45",
+      "data": "1944",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/01/manuel-julio-1915-1982-biografia-breve.html",
+          "doc": "gc-i:113787628139646328",
+          "citacao": "Em 1944-45 dividiu os solos do Orfeon com outros dois serenateiros, Napoleão Amorim e Mário Mendes."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "cantor do Grupo de Fados na viagem do TEUC ao Brasil (1951)",
+      "data": "1951",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/03/manuel-branquinho-e-pedro-ramalho.html",
+          "doc": "gc-v:2191302853770751435",
+          "citacao": "em 1951 vai ao Brasil, na célebre viagem do TEUC, em que o Grupo de Fados integrava para além dele, na viola, Tavares de Melo e no canto, Camacho Vieira e Napoleão Amorim."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "«Fado da Sugestão» no programa «Tempos de Coimbra» (RTP, 1985)",
+      "data": "1985",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/05/napoleao-amorim-uma-das-grandes-vozes_13.html",
+          "doc": "gc-iii:8885501185529896179",
+          "citacao": "aqui acompanhado no Fado da Sugestão, por António Portugal e António Brojo em guitarra, Aurélio Reis e Luís Filipe em viola. Foi no \"Tempos de Coimbra\", no ano de 1985, para a RTP."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "deixou alguns registos fonográficos, gravados no outono da vida",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2023/10/falecimento-de-napoleao-amorim.html",
+          "doc": "gc-v:4041147641030562509",
+          "citacao": "Deixou alguns registos fonográficos, gravados no outono da vida."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "«talvez o melhor intérprete do fado de Coimbra, nos últimos tempos»",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/08/balada-de-coimbra-crnica-assinada-pelo.html",
+          "doc": "gc-i:112492569514854602",
+          "citacao": "Napoleão Amorim foi talvez o melhor intérprete do fado de Coimbra, nos últimos tempos."
+        }
+      ],
+      "conflito": false,
+      "nota": "Crónica transcrita no post «Balada de Coimbra»."
+    }
+  ],
+  "relacoes": [],
+  "imagens": [
+    {
+      "url": "http://photos1.blogger.com/hello/10/9241/1024/Em%20casa%20de%20Moniz%20Palme%20(2).jpg",
+      "legenda": "O Eng. Napoleão Amorim em momento de descontração durante o ensaio (em casa de Moniz Palme).",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/08/em-casa-de-moniz-palme-2-o-eng.html",
+          "doc": "gc-i:115628088506542318",
+          "citacao": "O Eng. Napoleão Amorim em momento de descontração durante o ensaio referido na imagem anterior."
+        }
+      ]
+    }
+  ],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

@@ -8,17 +8,18 @@ import { editando } from '../edicao.js';
 import { botaoNova } from '../fichas.js';
 import { alternarMortos, botaoMortos } from '../ouvir.js';
 
-const SEPARADORES = { videos: 'Vídeos', ineditos: 'Inéditos do blogue', audio: 'Áudio', partituras: 'Partituras', imagens: 'Imagens', playlists: 'Playlists' };
-const TIPO = { videos: 'video', ineditos: 'video', audio: 'audio', partituras: 'partitura', imagens: 'imagem' };
-const FIXA = { ineditos: 'blogger' };
+const SEPARADORES = { videos: 'Vídeos', audio: 'Áudio', partituras: 'Partituras', imagens: 'Imagens', playlists: 'Playlists' };
+const TIPO = { videos: 'video', audio: 'audio', partituras: 'partitura', imagens: 'imagem' };
+const FIXA = {}; // separadores presos a uma só origem (nenhum, desde que os vídeos do blogue passaram a ser um filtro de «Vídeos»)
 const SEM_ORIGENS = ['imagens', 'partituras', 'playlists']; // separadores sem o seletor de origens
 const POR_VEZ = 60; // cartões de media catalogado desenhados de cada vez («Mostrar mais»)
 const PLATAFORMAS = {
-  videos: ['youtube', 'rtp-arquivos', 'blogger', 'vimeo', 'facebook', 'dailymotion', 'rtp-play'], ineditos: [],
+  videos: ['youtube', 'rtp-arquivos', 'blogger', 'vimeo', 'facebook', 'dailymotion', 'rtp-play'],
   audio: ['soundcloud', 'ficheiro', 'internet-archive', 'spotify'], partituras: [], imagens: [], playlists: [],
 };
+// só os vídeos do blogue (origem «Vídeo Blogger»): o que são
+const SO_BLOGGER = 'Vídeos carregados diretamente no Blogger pelos autores dos blogues: não estão no YouTube nem noutras plataformas. Tocam aqui, a partir do próprio Blogger.';
 const EXPLICACAO = {
-  ineditos: 'Vídeos carregados diretamente no Blogger pelos autores do blogue — não estão publicados no YouTube nem noutras plataformas. Tocam aqui, a partir do próprio Blogger.',
   partituras: 'Partituras interativas (MuseScore) publicadas nos posts. O MuseScore não permite mostrá-las dentro de outros sites, por isso abrem no próprio MuseScore, num separador novo, com reprodução e leitura compasso a compasso.',
   videos: 'Inclui as fichas do RTP Arquivos (abrem no site da RTP).',
 };
@@ -145,15 +146,17 @@ function cartoesPorDocumento(lista, abertos) {
 export function mediateca(el, params) {
   // online não há a cópia dos blogues: só o media catalogado nas fichas (sem imagens, partituras nem playlists importadas)
   const arquivo = comArquivo();
-  const separadores = arquivo ? SEPARADORES : { videos: SEPARADORES.videos, ineditos: SEPARADORES.ineditos, audio: SEPARADORES.audio };
+  const separadores = arquivo ? SEPARADORES : { videos: SEPARADORES.videos, audio: SEPARADORES.audio };
   let sep = separadores[params.separador] ? params.separador : 'videos';
-  let q = params.q || '', plataformas = (params.plataforma || '').split(',').filter(Boolean), ordem = params.ordem || '', pagina = 1, ultimos = [];
+  // o antigo separador «Inéditos do blogue» é agora «Vídeos» com a origem «Vídeo Blogger» (as ligações antigas continuam a dar)
+  const antigoIneditos = params.separador === 'ineditos';
+  let q = params.q || '', plataformas = antigoIneditos ? ['blogger'] : (params.plataforma || '').split(',').filter(Boolean), ordem = params.ordem || '', pagina = 1, ultimos = [];
   let estado = arquivo ? params.estado || '' : 'catalogados';
   let grupos = [], mostrados = 0, paraOuvir = []; // «Só catalogados»: os grupos filtrados, quantos já estão desenhados e os que tocam aqui
   const abertos = new Set();
 
   el.innerHTML = html`<div class="conteudo mediateca">
-    <header class="cabecalho"><p class="sobretitulo">Música</p><h1>Mediateca</h1>
+    <header class="cabecalho cabecalho-lista"><h1>Mediateca</h1>
       <p class="lead">${arquivo ? 'Tudo o que os blogues incorporaram ou ligaram — vídeos, áudios e fotografias — com o texto que os acompanha.'
         : 'Os vídeos e áudios identificados nas fichas, com as pessoas e obras de cada um.'}
         <span class="so-largo">Os vídeos tocam no leitor em baixo e continuam enquanto navega.</span></p>
@@ -162,6 +165,7 @@ export function mediateca(el, params) {
       html`<button role="tab" data-sep="${k}" aria-selected="${String(k === sep)}">${n}</button>`)}</div>
     <div class="barra-filtros filtros-mediateca">
       <input class="campo" type="search" id="q" placeholder="Nome, obra, local…" aria-label="Procurar na mediateca" value="${q}">
+      <button type="button" class="ficha" id="so-blogue" aria-pressed="false" title="${SO_BLOGGER}">Inéditos do blogue</button>
       <button type="button" class="botao abrir-filtros" id="abrir-filtros" aria-expanded="false" aria-controls="filtros-extra">Filtros</button>
       <div class="filtros-extra" id="filtros-extra">
         <div class="alternar-estado" id="estado" role="group" aria-label="Que media mostrar">
@@ -193,8 +197,14 @@ export function mediateca(el, params) {
       escolhidos: plataformas }).s : '';
     $('#tudo-fila').hidden = sep === 'imagens' || sep === 'partituras';
     $('#estado').hidden = !arquivo || sep === 'imagens' || sep === 'partituras';
-    $('#explicacao').textContent = EXPLICACAO[sep] || '';
+    explicar();
     desenharEstado();
+  };
+  // «Inéditos do blogue»: atalho para a origem «Vídeo Blogger» (os vídeos carregados diretamente nos blogues)
+  const soBlogue = () => sep === 'videos' && plataformas.length === 1 && plataformas[0] === 'blogger';
+  const explicar = () => {
+    $('#explicacao').textContent = soBlogue() ? SO_BLOGGER : EXPLICACAO[sep] || '';
+    $('#so-blogue').hidden = sep !== 'videos'; $('#so-blogue').setAttribute('aria-pressed', String(soBlogue()));
   };
   /** Total e, se houver, «+ N com link morto» (redesenha sem recarregar a página). */
   const total = (texto, mortos) => { $('#total').innerHTML = html`${texto} ${botaoMortos(mortos)}`.s; };
@@ -279,7 +289,8 @@ export function mediateca(el, params) {
     opcoesPlataforma(); carregar();
   };
   $('#q').oninput = debounce((e) => { q = e.target.value.trim(); carregar(); }, 300);
-  $('.barra-filtros', el).addEventListener('filtro', (e) => { plataformas = e.detail; carregar(); });
+  $('.barra-filtros', el).addEventListener('filtro', (e) => { plataformas = e.detail; explicar(); carregar(); });
+  $('#so-blogue').onclick = () => { plataformas = soBlogue() ? [] : ['blogger']; opcoesPlataforma(); carregar(); };
   $('#ordem').onchange = (e) => { ordem = e.target.value; carregar(); };
   $('#estado').onclick = (e) => { const b = e.target.closest('[data-estado]'); if (b && b.dataset.estado !== estado) { estado = b.dataset.estado; carregar(); } };
   // no telemóvel, os filtros (menos a procura) ficam atrás de um botão, para os vídeos aparecerem no primeiro ecrã

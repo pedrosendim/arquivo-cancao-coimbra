@@ -1,0 +1,217 @@
+{
+  "id": "alfredo-correia",
+  "tipo": "pessoa",
+  "nome": "Alfredo Correia",
+  "nomes_alternativos": [
+    "Alfredo António Augusto da Glória Correia",
+    "Alfredo Glória Correia"
+  ],
+  "papeis": [
+    "cantor",
+    "compositor",
+    "letrista"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+      "doc": "gc-iii:5208937346424027512",
+      "citacao": "Natural da cidade do Porto, onde concluiu o Liceu D. Manuel II, Afredo Correia formou-se na Faculdade de Direito da UC na década de 1950. Enquanto estudante, foi sócio do Orfeon Académico regido pelo Maestro Manuel Raposo Marques."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+      "doc": "gc-iii:5208937346424027512",
+      "citacao": "Alfredo Correia só viria a afirmar-se como intérprete da Canção de Coimbra após 1974"
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+      "doc": "gc-iii:5208937346424027512",
+      "citacao": "Assim é que em 1975 se junta a alguns antigos cultores que iam aparecendo na sede da extinta Académica/Equipa de Futebol da AAC, aos Arcos do Jardim, e inicia um meritório trabalho de ensaios e performances em espaços públicos e privados."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+      "doc": "gc-iii:5208937346424027512",
+      "citacao": "Com a nova formação desenvolveria Alfredo Correia consistente actividade nos palcos de Coimbra, Portugal e estrangeiro. Dos trabalhos em estúdio, levados a cabo no final da primeira metada da década de 1980, resultou a sua presença como tenor-solista em diversas gravações da antologia vinil “Tempos de Coimbra”."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+      "doc": "gc-iii:5208937346424027512",
+      "citacao": "O advogado Alfredo Correia, que nos últimos anos aprendera a conviver com a doença, faleceu na cidade de Coimbra em o dia 23 de Junho de 2009."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "Alfredo António Augusto da Glória Correia",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "Música: Alfredo António Augusto da Glória Correia (?-2009)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "naturalidade",
+      "valor": "Porto",
+      "local": "Porto",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "Natural da cidade do Porto"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Coimbra, 23 de junho de 2009",
+      "data": "2009-06-23",
+      "local": "Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "faleceu na cidade de Coimbra em o dia 23 de Junho de 2009."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "Liceu D. Manuel II (Porto); Faculdade de Direito da UC, década de 1950",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "onde concluiu o Liceu D. Manuel II, Afredo Correia formou-se na Faculdade de Direito da UC na década de 1950."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "profissao",
+      "valor": "advogado no foro conimbricense",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "Advogado no foro conimbricense"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "sócio do Orfeon Académico enquanto estudante; intérprete da Canção de Coimbra após 1974",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "Enquanto estudante, foi sócio do Orfeon Académico regido pelo Maestro Manuel Raposo Marques."
+        },
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "Alfredo Correia só viria a afirmar-se como intérprete da Canção de Coimbra após 1974"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "tenor-solista em gravações da antologia «Tempos de Coimbra»",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "resultou a sua presença como tenor-solista em diversas gravações da antologia vinil “Tempos de Coimbra”."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "«Igreja de Santa Cruz» no programa «Tempos de Coimbra» (1985)",
+      "data": "1985",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/06/alfredo-correia-canta-igreja-de-santa.html",
+          "doc": "gc-iii:8755621589271062753",
+          "citacao": "Alfredo Correia canta \"Igreja de Santa Cruz\" no programa Tempos de Coimbra, 1985, acompanhado por António Portugal e António Brojo em guitarra, Aurélio Reis e Luís Filipe em viola."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "«Fado Sepúlveda» na Aula Magna (1985), acompanhado por Rui Pato, António Brojo, António Portugal, Aurélio Reis e Luís Filipe",
+      "data": "1985",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/06/ainda-na-continuacao-do-aniversario-de.html",
+          "doc": "gc-iii:8505606421846301197",
+          "citacao": "vídeo de um espectáculo na Aula Magna, em 1985, em que acompanha Alfredo Correia no Fado Sepúlveda, estando na guitarra António Brojo e António Portugal e na viola, também Aurélio Reis e Luís Filipe."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "música e letra de «Sonho» (1980)",
+      "data": "1980",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "Música: Alfredo António Augusto da Glória Correia (?-2009) Letra: Alfredo António Augusto da Glória Correia (?-2009) Incipit: Quando a noite descer suavemente Origem: Coimbra Data: 1980"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [
+    {
+      "url": "http://photos1.blogger.com/img/258/3919/1024/Tempos%20de%20Coimbra%202%20Alfredo%20Correia.jpg",
+      "legenda": "Alfredo Correia. Foto do «Tempo(s) de Coimbra».",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/alfredo-correia.html",
+          "doc": "gc-i:111445528009347542",
+          "citacao": "Alfredo Correia. Foto do \"Tempo(s) de Coimbra\""
+        }
+      ]
+    }
+  ],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

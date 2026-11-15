@@ -1,0 +1,36 @@
+{
+  "id": "aguarela-portuguesa",
+  "titulo": "Aguarela Portuguesa",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "antonio-portugal"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: António Portugal",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=RsqyXfCT3Mg",
+          "doc": "youtube:wa912360b34b00ee9",
+          "citacao": "Música: António Portugal"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=RsqyXfCT3Mg",
+      "doc": "youtube:wa912360b34b00ee9",
+      "citacao": "Aguarela Portuguesa | Grupo de Fado d'Anto | Serenata Monumental 2023"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

@@ -6,15 +6,46 @@
   "titulo": "Trova Nova | Grupo de Fado d'Anto | Serenata da Latada 2023",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "trova-nova"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/xLSPMpTKiAI/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=xLSPMpTKiAI"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xLSPMpTKiAI",
+      "doc": "youtube:wad27d17a182278a2",
+      "citacao": "Trova Nova | Grupo de Fado d'Anto | Serenata da Latada 2023"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xLSPMpTKiAI",
+      "doc": "youtube:wad27d17a182278a2",
+      "citacao": "Voz: Sendim Miranda, Tiago Rocha, Luís Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xLSPMpTKiAI",
+      "doc": "youtube:wad27d17a182278a2",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xLSPMpTKiAI",
+      "doc": "youtube:wad27d17a182278a2",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Trova Nova | Grupo de Fado d'Anto | Serenata da Latada 2023».",

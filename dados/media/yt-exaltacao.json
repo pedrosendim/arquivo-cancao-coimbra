@@ -1,0 +1,30 @@
+{
+  "id": "yt-exaltacao",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=8hVaNTtXkk4",
+  "titulo": "Exaltação",
+  "data": "",
+  "pessoas": [
+    "mario-rovira"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/8hVaNTtXkk4/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=8hVaNTtXkk4",
+      "doc": "youtube:wed06db19fc104e7b",
+      "citacao": "Exaltação"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=8hVaNTtXkk4",
+      "doc": "youtube:wed06db19fc104e7b",
+      "citacao": "Poema de Miguel Torga cantado por Mário Rovira"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Pedro Santos Martins» a 2009-12-05. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

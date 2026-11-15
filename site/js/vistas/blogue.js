@@ -7,7 +7,7 @@ import { rascunhosDoBlogue } from '../rascunhos.js';
 
 const podeMexer = (post) => editando() && (post.autor === sessao()?.id || podeAprovar());
 
-const cabecalho = html`<header class="cabecalho"><p class="sobretitulo">Sobre o arquivo</p><h1>Blogue</h1>
+const cabecalho = html`<header class="cabecalho cabecalho-lista"><h1>Blogue</h1>
   <p class="lead">Textos assinados por quem contribui para o arquivo: novidades, pedidos de ajuda, memórias e histórias.
     São opiniões e testemunhos dos seus autores: ligam às fichas, mas não são fontes delas.</p></header>`;
 

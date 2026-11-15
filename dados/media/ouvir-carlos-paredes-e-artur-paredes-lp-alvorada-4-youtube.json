@@ -8,13 +8,27 @@
   "pessoas": [
     "carlos-paredes"
   ],
-  "obras": [],
+  "obras": [
+    "variacoes-em-si-menor-artur-paredes"
+  ],
   "gravacao": "carlos-paredes-e-artur-paredes-lp-alvorada",
   "miniatura": "https://i.ytimg.com/vi/-rZg4RmHAFU/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=-rZg4RmHAFU"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=-rZg4RmHAFU",
+      "doc": "youtube:wfc9e180d3b3adb9c",
+      "citacao": "Carlos Paredes - \"Variações em Si Menor\" do disco \"Carlos Paredes / Artur Paredes\" (LP 1972)"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=-rZg4RmHAFU",
+      "doc": "youtube:wfc9e180d3b3adb9c",
+      "citacao": "Composto e tocado (guitarra de Coimbra) por Carlos Paredes"
     }
   ],
   "nota": "identificado pelo título na plataforma: vídeo «Carlos Paredes - \"Variações em Si Menor\" do disco \"Carlos Paredes / Artur Paredes\" (LP 1972)» (canal DoTempoDosSonhos).",

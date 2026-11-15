@@ -6,15 +6,84 @@
   "titulo": "NOVOS VINTE | Grande Concerto de Apresentação",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "jose-alberto-rabaca"
   ],
-  "obras": [],
+  "obras": [
+    "balada-da-despedida-2023-2024-danto",
+    "fado-para-um-eterno-amor",
+    "que-me-espera-o-tempo",
+    "altas-torres",
+    "beijo-sagrado",
+    "balada-da-lembranca",
+    "balada-da-despedida-2022-2023-danto"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/g1gWAUSVCOU/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "NOVOS VINTE | Grande Concerto de Apresentação"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "José Rabaça"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "0:05:16 Balada da Despedida 2023/2024"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "0:10:07 Fado Para Um Eterno Amor"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "0:13:50 Que Me Espera o Tempo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "0:27:55 Altas Torres"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "0:37:40 Beijo Sagrado"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "1:08:25 Balada da Lembrança"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "1:15:59 Balada da Despedida 2022/2023"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g1gWAUSVCOU",
+      "doc": "youtube:w97d6db7d969a9145",
+      "citacao": "Balada da Despedida 2023/2024"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «NOVOS VINTE | Grande Concerto de Apresentação». O título não nomeia os intérpretes.",

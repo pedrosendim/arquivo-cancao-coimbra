@@ -131,6 +131,20 @@ main { padding-right: max(clamp(16px, 4vw, 56px), env(safe-area-inset-right)); }
 .cabecalho { margin-bottom: 28px; }
 .sobretitulo { font: 500 12px var(--f-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--ouro); margin: 0 0 8px; }
 .cabecalho p.lead { font: 400 17px/1.6 var(--f-leitura); color: var(--texto-2); max-width: 680px; margin: 10px 0 0; }
+/* cabeçalhos das listas (Pessoas, Obras, Mediateca…): compactos, como nas aplicações da Apple — o título à esquerda e, na
+   mesma linha, a procura e os filtros (ou os separadores); sem sobretítulo nem frase de apresentação, para sobrar ecrã */
+main:has(> .conteudo > .cabecalho-lista) { padding-top: 22px; }
+.cabecalho-lista { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; min-height: 44px; margin: 0 0 14px; }
+.cabecalho-lista h1 { font-size: clamp(28px, 2.6vw, 36px); line-height: 1.1; }
+.cabecalho-lista .lead { display: none; }
+.cabecalho-lista .acoes-lista { margin: 0; }
+@media (min-width: 900px) {
+  .conteudo:has(> .cabecalho-lista + .barra-filtros), .conteudo:has(> .cabecalho-lista + .separadores) { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 28px; align-items: center; }
+  :where(.conteudo:has(> .cabecalho-lista + .barra-filtros), .conteudo:has(> .cabecalho-lista + .separadores)) > * { grid-column: 1 / -1; min-width: 0; }
+  .conteudo > .cabecalho-lista { grid-column: 1; }
+  .conteudo > .cabecalho-lista + .barra-filtros, .conteudo > .cabecalho-lista + .separadores { grid-column: 2; margin: 0 0 14px; }
+  .conteudo > .cabecalho-lista + .separadores { justify-self: end; border-bottom: 0; }
+}
 .seccao { margin: 40px 0 0; }
 .seccao > h2 { display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 1px solid var(--linha); }
 .seccao > h2 small { font: 400 13px var(--f-ui); color: var(--texto-3); }
@@ -650,6 +664,21 @@ textarea.campo { height: auto; padding: 9px 12px; line-height: 1.5; resize: vert
 .par-e { color: var(--texto-3); font-style: italic; }
 .par-ficha small { display: block; color: var(--texto-3); font-size: 12.5px; margin-top: 2px; }
 @media (max-width: 700px) { .par { grid-template-columns: 1fr; } .par-e { display: none; } }
+/* pessoas lado a lado (Por validar): os dados das duas fichas, para decidir sem as abrir */
+.par-rico { align-items: start; }
+.par-ficha-rica { min-width: 0; background: var(--superficie); border: 1px solid var(--linha); border-radius: 8px; padding: 12px 14px; }
+.par-cabeca { display: flex; gap: 12px; align-items: center; margin-bottom: 8px; }
+.par-cabeca .par-retrato { width: 56px; height: 56px; flex: none; border-radius: 50%; overflow: hidden; font-size: 18px; }
+.par-cabeca .par-retrato img { width: 100%; height: 100%; object-fit: cover; }
+.par-dados { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 0; font: 13px/1.45 var(--f-ui); }
+.par-dados dt { color: var(--texto-3); font-size: 11.5px; letter-spacing: .04em; text-transform: uppercase; padding-top: 2px; }
+.par-dados dd { margin: 0; min-width: 0; overflow-wrap: anywhere; color: var(--texto-2); }
+.par-dados .par-facto { display: block; }
+.par-dados .comum, .par-dados .comum a { color: var(--vinho); font-weight: 700; }
+.par-rico .par-e { align-self: center; }
+.par-comum { color: var(--vinho); }
+.par-longe { color: var(--texto-2); font-style: italic; }
+@media (max-width: 700px) { .par-dados { grid-template-columns: 1fr; } .par-dados dt { padding-top: 6px; } }
 /* histórico e propostas: o que muda */
 .diferencas { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 3px; font: 14px/1.5 var(--f-ui); }
 .diferencas li { padding: 3px 8px; border-radius: 4px; }
@@ -1752,3 +1781,219 @@ form.preenchido { outline: 2px solid var(--ouro); outline-offset: 3px; }
   .g-nome b { font-size: 16px; }
   .g-mem { width: calc(100vw - 32px); }
 }
+
+/* ===== Acordes (vistas/acordes.js e o botão «Acordes» do leitor) ===== */
+.leitor-botoes #leitor-acordes { width: auto; padding: 0 10px; border: 1px solid var(--linha-forte); color: var(--texto); font: 600 13px var(--f-ui); font-variant-numeric: tabular-nums; }
+.leitor-botoes #leitor-acordes[aria-pressed="true"] { background: var(--texto); border-color: var(--texto); color: var(--fundo); }
+/* com a página dos acordes aberta, o ecrã do leitor vai para o canto superior esquerdo (posição fixa, sem recarregar o vídeo):
+   sem o desfoque da barra, que faria do leitor a referência das posições fixas */
+.leitor.em-acordes { backdrop-filter: none; background: var(--superficie); }
+/* na página dos acordes o vídeo já tem o seu lugar: «Expandir» não teria efeito (o ecrã inteiro está no próprio leitor) */
+.leitor.em-acordes #leitor-expandir { display: none; }
+/* o leitor do Facebook (plugin pelo SDK, leitor.js): o iframe que o Facebook cria ocupa o ecrã todo do leitor */
+.leitor-ecra .fb-video, .leitor-ecra .fb-video > span, .leitor-ecra .fb-video iframe { width: 100% !important; height: 100% !important; }
+/* ---- página dos acordes (vistas/acordes.js): num só ecrã, como uma aplicação. Em cima o vídeo e o painel do acorde; em baixo
+   a barra e a área da linha de som (ou dos compassos, de todos os acordes, da letra). Pelas orientações da Apple: grupos de
+   cantos arredondados com separadores finos (listas «inset grouped»), controlos segmentados e steppers compactos, rótulos
+   à vista, e material translúcido só no que flutua por cima (os ajustes). */
+.acordes-pagina { --ac-gap: 12px; --ac-cabeca: 36px; --ac-barra: 36px; --ac-area: 168px; max-width: 1640px; display: flex; flex-direction: column; gap: var(--ac-gap); }
+.ac-cabeca { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; min-height: var(--ac-cabeca); }
+.ac-titulo { flex: 1 1 320px; min-width: 0; margin: 0; font: 600 clamp(20px, 1.9vw, 26px)/1.25 var(--f-titulo); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ac-sobre { margin-right: 12px; font: 600 11px var(--f-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--ouro); vertical-align: 4px; }
+.ac-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.ac-chip { display: inline-flex; align-items: center; height: 26px; padding: 0 11px; border-radius: 999px; background: var(--superficie-2); border: 1px solid var(--linha); font: 500 12.5px var(--f-ui); color: var(--texto-2); white-space: nowrap; }
+.ac-chip.estado { color: var(--ouro-forte); background: var(--ouro-suave); border-color: transparent; }
+.ac-chip.ok { color: var(--verde); background: var(--verde-suave); border-color: transparent; }
+.ac-palco { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr); gap: var(--ac-gap); }
+.ac-video-caixa { min-width: 0; min-height: 0; }
+.ac-video { aspect-ratio: 16 / 9; width: 100%; border-radius: 14px; background: #000; }
+/* o painel: os dois cartões (agora, a seguir) e a lista de como se tocam */
+.ac-painel { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 10px; border-radius: 18px; background: var(--superficie); border: 1px solid var(--linha); box-shadow: var(--sombra); }
+/* os quatro comandos de todos os dias, em grelha 2 × 2: o nome por cima e o controlo a toda a largura */
+.ac-comandos { flex: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 10px; }
+.ac-campo { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.ac-campo-rotulo { padding-left: 2px; font: 600 11px var(--f-ui); letter-spacing: .07em; text-transform: uppercase; color: var(--texto-3); white-space: nowrap; }
+.ac-campo .segmentado, .ac-campo .ac-stepper { display: flex; width: 100%; }
+.ac-campo .segmentado button { flex: 1; padding: 0 8px; }
+.ac-campo .ac-stepper output { flex: 1; }
+/* os cartões: o nome do acorde, o diagrama (tocar = ouvir) e, no de agora, as outras posições */
+.ac-cartoes { display: grid; grid-template-columns: 1.3fr 1fr; gap: 10px; }
+.ac-cartao { display: flex; flex-direction: column; align-items: stretch; min-width: 0; min-height: 0; padding: 8px 10px; border: 1px solid var(--linha); border-radius: 13px; background: var(--fundo); color: var(--texto); text-align: center; }
+.ac-dg-botao { position: relative; display: flex; flex-direction: column; min-height: 0; padding: 2px; border: 0; border-radius: 10px; background: none; color: inherit; cursor: pointer; font: inherit; transition: background .15s, transform .15s; }
+.ac-dg-botao:hover:not(:disabled) { background: color-mix(in srgb, var(--texto) 5%, transparent); }
+.ac-dg-botao:active:not(:disabled) { transform: scale(.98); }
+.ac-dg-botao:disabled { cursor: default; }
+.ac-dg-botao:focus-visible { outline: 2px solid var(--ouro); outline-offset: 1px; }
+.ac-posicao { display: flex; align-items: center; justify-content: center; gap: 4px; margin-top: 2px; }
+.ac-posicao button { width: 30px; height: 26px; border: 0; border-radius: 7px; background: var(--fundo-2); color: var(--texto); font: 600 15px/1 var(--f-ui); cursor: pointer; }
+.ac-posicao button:hover:not(:disabled) { background: var(--linha); }
+.ac-posicao button:disabled { opacity: .35; cursor: default; }
+.ac-posicao output { min-width: 4.5em; font: 500 12px var(--f-ui); color: var(--texto-2); font-variant-numeric: tabular-nums; }
+.ac-agora { border-color: color-mix(in srgb, var(--ouro) 50%, var(--linha)); background: color-mix(in srgb, var(--ouro) 7%, var(--fundo)); }
+.ac-rotulo { text-align: left; font: 600 11px var(--f-ui); letter-spacing: .1em; text-transform: uppercase; color: var(--texto-3); white-space: nowrap; }
+.ac-agora .ac-rotulo { color: var(--ouro); }
+.ac-quando { font-weight: 500; letter-spacing: 0; text-transform: none; font-family: var(--f-mono); }
+.ac-nome { display: block; margin: 2px 0 4px; font: 600 clamp(28px, 2.6vw, 44px)/1.05 var(--f-titulo); color: var(--ouro-forte); min-height: 1.05em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ac-seguinte .ac-nome { font-size: clamp(22px, 2vw, 32px); color: var(--texto-2); }
+/* o diagrama ocupa o espaço que sobra no cartão (o SVG guarda as proporções) */
+.ac-dg { position: relative; display: block; height: 150px; color: var(--texto); }
+.ac-dg > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ac-seguinte .ac-dg { opacity: .72; }
+.ac-ouvir { position: absolute; right: 4px; bottom: 4px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--texto); color: var(--fundo); font-size: 10px; opacity: 0; transition: opacity .15s; }
+.ac-dg-botao:hover:not(:disabled) .ac-ouvir, .ac-dg-botao:focus-visible .ac-ouvir { opacity: .85; }
+.diagrama { display: block; width: 100%; height: auto; stroke: none; stroke-width: 0; overflow: visible; }
+.diagrama text { font-family: var(--f-ui); }
+.diagrama .diagrama-dedo { fill: var(--fundo); }
+/* lista agrupada: uma opção por linha, rótulo à esquerda e controlo à direita, separadores finos recolhidos à esquerda */
+.ac-lista { display: grid; border-radius: 13px; background: var(--fundo); border: 1px solid var(--linha); }
+.ac-opcao { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 40px; padding: 3px 5px 3px 14px; font: 500 13.5px var(--f-ui); color: var(--texto); }
+.ac-opcao + .ac-opcao { background: linear-gradient(var(--linha), var(--linha)) 14px 0 / calc(100% - 14px) 1px no-repeat; }
+.ac-opcao[hidden] { display: none; }
+.ac-opcao > span, .ac-opcao > label { min-width: 0; }
+.ac-opcao small { display: block; margin-top: 1px; font: 400 11.5px/1.3 var(--f-ui); color: var(--texto-3); }
+.ac-opcao > .segmentado, .ac-opcao > .ac-stepper, .ac-opcao > .botao, .ac-opcao > input { flex: none; }
+.ac-opcao.ac-abrir { flex-wrap: wrap; justify-content: flex-start; gap: 8px; padding: 8px 10px; }
+/* secções com título, como nas definições do iOS */
+.ac-seccao { margin: 14px 14px 5px; font: 600 11px var(--f-ui); letter-spacing: .08em; text-transform: uppercase; color: var(--texto-3); }
+.ac-seccao:first-child { margin-top: 2px; }
+/* controlo segmentado: escolhas que se excluem (o «segmented control» da Apple) */
+.segmentado { display: inline-flex; padding: 2px; gap: 2px; border-radius: 9px; background: var(--fundo-2); border: 1px solid var(--linha); }
+.segmentado button { min-height: 30px; padding: 0 12px; border: 0; border-radius: 7px; background: none; font: 500 13px var(--f-ui); color: var(--texto-2); cursor: pointer; white-space: nowrap; transition: background .15s, color .15s; }
+.segmentado button:hover { color: var(--texto); }
+.segmentado button[aria-pressed="true"] { background: var(--superficie); color: var(--texto); box-shadow: 0 1px 2px rgba(0,0,0,.12), 0 0 0 .5px rgba(0,0,0,.06); }
+.segmentado button[hidden] { display: none; }
+/* − valor +, como o «stepper» da Apple */
+.ac-stepper { display: inline-flex; align-items: center; gap: 2px; padding: 2px; border-radius: 9px; background: var(--fundo-2); border: 1px solid var(--linha); }
+.ac-stepper-rotulo { padding: 0 8px 0 10px; font: 500 13px var(--f-ui); color: var(--texto-3); }
+.ac-stepper button { min-width: 32px; min-height: 30px; border: 0; border-radius: 7px; background: none; color: var(--texto); font: 500 16px/1 var(--f-ui); cursor: pointer; }
+.ac-stepper button:hover { background: var(--superficie); }
+.ac-stepper output { min-width: 2.8em; text-align: center; font: 600 13px var(--f-mono); }
+.ac-vel-valor { min-width: 3.6em !important; font: 600 13px var(--f-mono) !important; font-variant-numeric: tabular-nums; }
+.ac-stepper button:disabled { opacity: .35; cursor: default; background: none; }
+.ac-progresso { flex: none; height: 34px; position: relative; border: 1px solid var(--linha); border-radius: 10px; overflow: hidden; background: var(--fundo); }
+.ac-progresso i { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--ouro-suave); transition: width .3s; }
+.ac-progresso span { position: relative; display: block; padding: 8px 12px; font: 500 13px var(--f-ui); color: var(--texto-2); }
+.ac-vazio { flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px 8px 12px; border-radius: 10px; background: var(--ouro-suave); }
+.ac-vazio p { margin: 0; font-size: 14px; }
+/* a doca: a barra (o que se vê, o troço, a velocidade, a escala, os ajustes) e a área por baixo */
+.ac-doca { position: relative; z-index: 5; display: flex; flex-direction: column; gap: 8px; }
+.ac-barra { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; min-height: var(--ac-barra); }
+.ac-espaco { flex: 1; }
+.ac-grupo { display: inline-flex; align-items: center; gap: 8px; }
+.ac-grupo[hidden] { display: none; }
+.ac-barra-rotulo { font: 500 12.5px var(--f-ui); color: var(--texto-3); white-space: nowrap; }
+.ac-troco-ctl { display: inline-flex; align-items: center; border-radius: 9px; background: var(--ouro-suave); border: 1px solid color-mix(in srgb, var(--ouro) 40%, transparent); overflow: hidden; }
+.ac-troco-ctl[hidden] { display: none; }
+.ac-troco-ctl button { min-height: 32px; padding: 0 12px; border: 0; background: none; color: var(--ouro-forte); font: 600 13px var(--f-ui); cursor: pointer; white-space: nowrap; }
+.ac-troco-ctl button[aria-pressed="true"] { background: var(--ouro); color: var(--fundo); }
+.ac-troco-ctl #ac-limpar { font-size: 17px; padding: 0 11px; border-left: 1px solid color-mix(in srgb, var(--ouro) 40%, transparent); }
+.ac-botao-ajustes { min-height: 34px; padding: 0 14px; border-radius: 9px; border: 1px solid var(--linha-forte); background: var(--superficie); color: var(--texto); font: 500 13px var(--f-ui); cursor: pointer; white-space: nowrap; }
+.ac-botao-ajustes[aria-expanded="true"] { background: var(--texto); color: var(--fundo); border-color: var(--texto); }
+/* «Mais definições»: um popover que abre para cima, em material translúcido, como no macOS e no iOS */
+.ac-ajustes { position: absolute; right: 0; bottom: calc(100% + 8px); z-index: 8; width: min(420px, 100%); max-height: min(70vh, 560px); overflow-y: auto; overscroll-behavior: contain; padding: 6px 10px 10px; border-radius: 16px; background: color-mix(in srgb, var(--superficie) 80%, transparent); -webkit-backdrop-filter: saturate(180%) blur(28px); backdrop-filter: saturate(180%) blur(28px); border: 1px solid color-mix(in srgb, var(--linha-forte) 60%, transparent); box-shadow: var(--sombra-forte); }
+.ac-ajustes[hidden] { display: none; }
+.ac-barra[hidden] { display: none; }
+/* editar os acordes: a barra muda (como o «Editar» do iOS), a linha ganha um contorno, e o acorde escolhido abre o inspetor */
+.ac-barra-edicao { padding: 0 4px 0 12px; border-radius: 11px; background: var(--ouro-suave); }
+.ac-edicao-titulo { font: 600 13px var(--f-ui); color: var(--ouro-forte); white-space: nowrap; cursor: help; }
+.ac-primario { background: var(--ouro-forte); border-color: var(--ouro-forte); color: var(--fundo); }
+.ac-primario[aria-expanded="true"] { background: var(--texto); border-color: var(--texto); }
+.a-editar .ac-linha { box-shadow: 0 0 0 2px var(--ouro); }
+.ac-guardar-painel { width: min(380px, 100%); }
+.ac-opcao-texto { flex-direction: column; align-items: stretch; gap: 6px; padding: 10px 12px 10px 14px; }
+.ac-opcao-texto textarea { width: 100%; resize: vertical; min-height: 52px; padding: 8px 10px; border: 1px solid var(--linha-forte); border-radius: 8px; background: var(--superficie); color: var(--texto); font: 400 13.5px/1.4 var(--f-ui); }
+.ac-guardar-botoes { display: flex; justify-content: flex-end; gap: 8px; margin: 12px 4px 2px; }
+.ac-comandos[hidden], .ac-cartoes[hidden] { display: none; }
+.ac-edicao-dica { margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--ouro-suave); font: 500 12.5px/1.4 var(--f-ui); color: var(--ouro-forte); }
+.ac-edicao-dica[hidden] { display: none; }
+/* o inspetor do acorde escolhido: no painel, no lugar dos comandos e dos cartões (por cima do vídeo ficaria tapado) */
+.ac-inspetor { display: grid; align-content: start; gap: 6px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 10px 12px 12px; border-radius: 13px; background: var(--fundo); border: 1px solid color-mix(in srgb, var(--ouro) 50%, var(--linha)); }
+.ac-inspetor[hidden] { display: none; }
+.ac-insp-cabeca { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.ac-insp-cabeca b { font: 600 24px/1.1 var(--f-titulo); color: var(--ouro-forte); }
+.ac-insp-cabeca span { flex: 1; font: 500 12px var(--f-mono); color: var(--texto-3); }
+.ac-insp-cabeca .ac-insp-afinacao { order: 3; flex-basis: 100%; font: 500 11.5px var(--f-ui); }
+.ac-insp-cabeca button { order: 2; }
+.ac-insp-cabeca button { width: 28px; height: 28px; border: 0; border-radius: 50%; background: var(--fundo-2); color: var(--texto-2); font-size: 16px; cursor: pointer; }
+.ac-insp-rotulo { margin-top: 2px; font: 600 10.5px var(--f-ui); letter-spacing: .08em; text-transform: uppercase; color: var(--texto-3); }
+.ac-notas, .ac-tipos { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
+.ac-tipos { grid-template-columns: repeat(4, 1fr); }
+.ac-notas button, .ac-tipos button, .ac-insp-acoes button { min-height: 32px; padding: 0 4px; border: 1px solid var(--linha); border-radius: 8px; background: var(--fundo); color: var(--texto); font: 500 13px var(--f-ui); cursor: pointer; white-space: nowrap; }
+.ac-notas button:hover, .ac-tipos button:hover, .ac-insp-acoes button:hover:not(:disabled) { border-color: var(--ouro); }
+.ac-notas button[aria-pressed="true"], .ac-tipos button[aria-pressed="true"], .ac-insp-acoes button[aria-pressed="true"] { background: var(--ouro-forte); border-color: var(--ouro-forte); color: var(--fundo); }
+.ac-insp-baixo { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.ac-insp-baixo select { min-height: 32px; padding: 0 8px; border: 1px solid var(--linha); border-radius: 8px; background: var(--fundo); color: var(--texto); font: 500 13px var(--f-ui); }
+.ac-insp-acoes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-top: 4px; }
+.ac-insp-acoes button:disabled { opacity: .4; cursor: default; }
+.ac-dica { margin: 10px 14px 4px; font-size: 12px; line-height: 1.45; color: var(--texto-3); }
+.ac-interruptor { min-width: 0; cursor: pointer; }
+.ac-interruptor-caixa { appearance: none; width: 42px; height: 26px; margin: 0; border-radius: 13px; background: var(--linha-forte); position: relative; cursor: pointer; transition: background .2s; flex: none; }
+.ac-interruptor-caixa::after { content: ""; position: absolute; top: 2px; left: 2px; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .2s; }
+.ac-interruptor-caixa:checked { background: var(--verde); }
+.ac-interruptor-caixa:checked::after { transform: translateX(16px); }
+.ac-interruptor-caixa:focus-visible { outline: 2px solid var(--ouro); outline-offset: 2px; }
+/* a área de baixo: sempre da mesma altura, seja qual for a vista */
+.ac-area { position: relative; height: var(--ac-area); }
+.ac-area > [hidden] { display: none !important; }
+.ac-linha { position: relative; height: 100%; border-radius: 14px; background: var(--superficie); border: 1px solid var(--linha); overflow: hidden; }
+.ac-linha canvas { display: block; touch-action: pan-y; cursor: pointer; }
+.ac-linha canvas:focus-visible { outline: 2px solid var(--ouro); outline-offset: -2px; border-radius: 14px; }
+.ac-sem-onda { position: absolute; left: 50%; top: 62%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 10px; max-width: calc(100% - 24px); padding: 6px 8px 6px 14px; border-radius: 12px; background: color-mix(in srgb, var(--superficie) 82%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid var(--linha); box-shadow: var(--sombra); font: 500 13px var(--f-ui); color: var(--texto-2); }
+.ac-sem-onda[hidden] { display: none; }
+.ac-grelha { height: 100%; overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); align-content: start; grid-auto-rows: max-content; gap: 8px; padding: 2px; }
+.ac-compasso { display: flex; border: 1px solid var(--linha); border-radius: 10px; overflow: hidden; background: var(--superficie); }
+.ac-tempo { flex: 1; min-width: 0; height: 46px; border: 0; border-right: 1px solid var(--linha); background: none; color: var(--texto); font: 600 16px var(--f-titulo); cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 4px; }
+.ac-tempo:last-child { border-right: 0; }
+.ac-tempo span { color: var(--texto-3); font-weight: 400; }
+.ac-tempo.atual { background: var(--ouro); color: var(--fundo); }
+.ac-tempo.atual span { color: var(--fundo); }
+.ac-faixa { height: 100%; display: flex; gap: 6px; overflow-x: auto; padding: 8px; border-radius: 14px; background: var(--superficie); border: 1px solid var(--linha); scroll-snap-type: x proximity; }
+.ac-mini { flex: none; height: 100%; aspect-ratio: 3 / 4; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 4px 4px 2px; border: 1px solid transparent; border-radius: 12px; background: none; color: var(--texto); cursor: pointer; scroll-snap-align: start; font: inherit; }
+.ac-mini:hover { border-color: var(--linha); background: var(--fundo); }
+.ac-mini b { font: 600 17px var(--f-titulo); color: var(--ouro-forte); }
+.ac-mini .diagrama { flex: 1 1 0; min-height: 0; width: 100%; height: 100%; }
+.ac-letra { height: 100%; overflow-y: auto; padding: 12px 18px; border: 1px solid var(--linha); border-radius: 14px; background: var(--superficie); }
+.ac-letra .sobretitulo { margin-bottom: 6px; }
+.ac-letra .letra { white-space: pre-line; font: 400 15.5px/1.65 var(--f-leitura, var(--f-titulo)); columns: 3 16rem; column-gap: 36px; }
+.ac-abrir { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.ac-abrir-ficheiro { cursor: pointer; }
+/* computador: tudo num ecrã, sem descer a página. O vídeo fica com até 60% da largura (e nunca mais alto do que a janela
+   deixa); o painel ao lado tem exatamente a altura do vídeo: os quatro comandos em cima e os acordes por baixo, com o
+   espaço que sobrar. A linha de som fica com o resto da janela, até 300 px. */
+@media (min-width: 1100px) and (min-height: 620px) {
+  main:has(> .acordes-pagina) { padding-top: 14px; padding-bottom: calc(14px + var(--leitor-h)); }
+  .acordes-pagina {
+    --ac-area: clamp(132px, 19vh, 210px);
+    --ac-pagina-h: calc(100dvh - var(--cabecalho-h) - var(--leitor-h) - 28px);
+    --ac-palco-h: calc(var(--ac-pagina-h) - var(--ac-cabeca) - var(--ac-barra) - var(--ac-area) - 2 * var(--ac-gap) - 8px);
+    height: var(--ac-pagina-h);
+  }
+  .ac-cabeca { height: var(--ac-cabeca); flex-wrap: nowrap; }
+  .ac-chips { flex-wrap: nowrap; }
+  .ac-palco { flex: none; grid-template-columns: minmax(0, min(calc(var(--ac-palco-h) * 16 / 9), 60%)) minmax(360px, 1fr); }
+  /* contain: size — o painel não conta para a altura da linha: quem a decide é o vídeo */
+  .ac-painel { contain: size; min-height: 0; overflow: hidden; }
+  .ac-cartoes { flex: 1 1 0; min-height: 0; }
+  .ac-inspetor { flex: 1 1 0; }
+  .ac-dg-botao { flex: 1 1 0; }
+  .ac-dg { flex: 1 1 0; min-height: 0; height: auto; }
+  .ac-barra { height: var(--ac-barra); flex: none; flex-wrap: nowrap; }
+  .ac-doca { flex: 1 0 auto; max-height: calc(var(--ac-barra) + 8px + 300px); }
+  .ac-area { flex: 1 1 var(--ac-area); min-height: var(--ac-area); height: auto; }
+}
+@media (min-width: 1100px) and (max-width: 1260px) { #ac-escala .ac-barra-rotulo { display: none; } .ac-barra { overflow-x: auto; scrollbar-width: none; } }
+@media (pointer: coarse) { .ac-opcao { min-height: 44px; } .segmentado button, .ac-stepper button { min-height: 36px; } }
+@media (max-width: 1099px), (max-height: 619px) { .ac-palco { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .ac-nome { font-size: 30px; } .ac-seguinte .ac-nome { font-size: 24px; } .ac-dg { height: 130px; } .ac-campo .segmentado button { padding: 0 4px; } .ac-opcao { padding-left: 12px; } .ac-opcao .segmentado button { padding: 0 9px; } }
+/* análise em lote (#/acordes/analisar) */
+.lote-numeros { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 18px 0 10px; color: var(--texto-2); font-size: 14px; }
+.lote-numeros b { font: 600 22px var(--f-titulo); color: var(--texto); margin-right: 4px; }
+.lote-barra { height: 12px; border-radius: 6px; background: var(--fundo-2); border: 1px solid var(--linha); overflow: hidden; }
+.lote-barra i { display: block; height: 100%; width: 0; background: var(--ouro); transition: width .4s; }
+.lote-atual { margin: 8px 0 14px; font: 12.5px var(--f-mono); color: var(--texto-3); min-height: 1.4em; }
+.lote-botoes { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; font-size: 13.5px; color: var(--texto-2); }
+.lote-registo { margin: 18px 0 0; padding: 0; list-style: none; font-size: 13.5px; }
+.lote-registo li { padding: 6px 0; border-top: 1px solid var(--linha); }
+.lote-registo li.falha { color: var(--texto-3); }
+.lote-registo small { color: var(--texto-3); margin-left: 6px; }
+#ac-braco { cursor: pointer; }

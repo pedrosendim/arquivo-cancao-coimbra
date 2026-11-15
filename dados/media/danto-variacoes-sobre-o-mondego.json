@@ -6,15 +6,38 @@
   "titulo": "Variações Sobre o Mondego | Grupo de Fado d'Anto",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "variacoes-sobre-o-mondego-goncalo-paredes"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/eVOheOWgUOE/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=eVOheOWgUOE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=eVOheOWgUOE",
+      "doc": "youtube:wd6cab5b87ca57a37",
+      "citacao": "Variações Sobre o Mondego | Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=eVOheOWgUOE",
+      "doc": "youtube:wd6cab5b87ca57a37",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=eVOheOWgUOE",
+      "doc": "youtube:wd6cab5b87ca57a37",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Variações Sobre o Mondego | Grupo de Fado d'Anto».",

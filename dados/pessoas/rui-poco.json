@@ -1,0 +1,75 @@
+{
+  "id": "rui-poco",
+  "tipo": "pessoa",
+  "nome": "Rui Poço",
+  "nomes_alternativos": [
+    "Rui Poço Ferreira"
+  ],
+  "papeis": [
+    "violista"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "acompanha Paulo Soares em «Ensaio nº 1» de Octávio Sérgio, no Conservatório de Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2012/07/paulo-soares-interpreta-ao-vivo.html",
+          "doc": "gc-iv:3504137156966597224",
+          "citacao": "Paulo Soares interpreta ao vivo, acompanhado de Rui Poço, \"Ensaio nº 1\" de Octávio Sérgio, no Conservatório de Coimbra."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "viola dedilhada num concerto de Paulo Soares no Conservatório de Coimbra (2012)",
+      "data": "2012-03",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2012/03/paulo-soares-em-mais-um-importante.html",
+          "doc": "gc-iv:5159493754907750555",
+          "citacao": "É acompanhado por Rui Poço, em viola dedilhada."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "inauguração da Rua Carlos Paredes, em Coimbra, à viola com Paulo Soares",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/07/inaugurao-da-rua-carlos-paredes-em_10.html",
+          "doc": "gc-i:112100688565133640",
+          "citacao": "Inauguração da Rua Carlos Paredes, em Coimbra, com Paulo Soares à guitarra e Rui Poço Ferreira à viola."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "acompanhou",
+      "alvo": "paulo-soares",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2012/07/paulo-soares-interpreta-ao-vivo.html",
+          "doc": "gc-iv:3504137156966597224",
+          "citacao": "Paulo Soares interpreta ao vivo, acompanhado de Rui Poço"
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

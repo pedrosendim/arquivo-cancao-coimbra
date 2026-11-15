@@ -6,7 +6,9 @@
   "titulo": "Passatempo — Artur Paredes",
   "data": "",
   "pessoas": [
-    "artur-paredes"
+    "artur-paredes",
+    "carlos-paredes",
+    "armenio-silva"
   ],
   "obras": [
     "passatempo-artur-paredes"
@@ -19,6 +21,18 @@
       "url": "https://www.discogs.com/release/34166371",
       "doc": "discogs:wb4aff6df37773b75",
       "citacao": "Vídeo: Artur Paredes e Carlos Paredes - Passatempo — https://www.youtube.com/watch?v=DSEUr7q4Loc"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=DSEUr7q4Loc",
+      "doc": "youtube:wbf530dbeb35b66a5",
+      "citacao": "Artur Paredes e Carlos Paredes - Passatempo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=DSEUr7q4Loc",
+      "doc": "youtube:wbf530dbeb35b66a5",
+      "citacao": "Viola: Arménio Silva"
     }
   ],
   "estado_revisao": "rascunho"

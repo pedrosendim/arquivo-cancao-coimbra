@@ -6,15 +6,48 @@
   "titulo": "Balada da Despedida 2022/2023 | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "pedro-sendim-miranda",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "jose-alberto-rabaca",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "balada-da-despedida-2022-2023-danto"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/Hx9Zh2KIFvM/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=Hx9Zh2KIFvM"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Hx9Zh2KIFvM",
+      "doc": "youtube:waf77a7bac19eb4e5",
+      "citacao": "Balada da Despedida 2022/2023 | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Hx9Zh2KIFvM",
+      "doc": "youtube:waf77a7bac19eb4e5",
+      "citacao": "Voz: Luís Afonso, Tiago Rocha, Pedro Sendim Miranda e José Sendim Miranda"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Hx9Zh2KIFvM",
+      "doc": "youtube:waf77a7bac19eb4e5",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas, Mário Domingos, Diogo Mendes e José Rabaça"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Hx9Zh2KIFvM",
+      "doc": "youtube:waf77a7bac19eb4e5",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada da Despedida 2022/2023 | Novos Vinte». O título não nomeia os intérpretes.",

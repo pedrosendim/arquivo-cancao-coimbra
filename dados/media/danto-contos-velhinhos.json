@@ -6,15 +6,45 @@
   "titulo": "Contos Velhinhos | Grupo de Fado d'Anto",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "contos-velhinhos"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/lApAreDFKos/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=lApAreDFKos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lApAreDFKos",
+      "doc": "youtube:w1160a426a70fa755",
+      "citacao": "Contos Velhinhos | Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lApAreDFKos",
+      "doc": "youtube:w1160a426a70fa755",
+      "citacao": "Voz: Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lApAreDFKos",
+      "doc": "youtube:w1160a426a70fa755",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lApAreDFKos",
+      "doc": "youtube:w1160a426a70fa755",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Contos Velhinhos | Grupo de Fado d'Anto».",

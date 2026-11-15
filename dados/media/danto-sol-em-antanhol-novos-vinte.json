@@ -6,15 +6,44 @@
   "titulo": "Sol em Antanhol | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "sol-em-antanhol"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/kGGPl4j7emw/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=kGGPl4j7emw"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kGGPl4j7emw",
+      "doc": "youtube:w0dc5b710775c655c",
+      "citacao": "Sol em Antanhol | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kGGPl4j7emw",
+      "doc": "youtube:w0dc5b710775c655c",
+      "citacao": "Música: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kGGPl4j7emw",
+      "doc": "youtube:w0dc5b710775c655c",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas, Mário Domingos e Diogo Mendes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kGGPl4j7emw",
+      "doc": "youtube:w0dc5b710775c655c",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Sol em Antanhol | Novos Vinte». O título não nomeia os intérpretes.",

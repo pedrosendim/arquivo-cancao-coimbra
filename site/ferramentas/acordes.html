@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acordes (experiência)</title>
+  <!-- Experiência (caminho B): reconhecer os acordes de um vídeo no próprio computador, a ouvir o som deste separador
+       (com autorização de quem ouve) ou o microfone. Nada é descarregado nem guardado fora deste browser: só os nomes dos
+       acordes, por vídeo, no armazenamento local. Ver site/ferramentas/acordes.js. -->
+  <style>
+    :root { --papel: #f3ede1; --tinta: #231a12; --ouro: #93691d; --ouro-forte: #7a3b16; --linha: #d9cdb5; --suave: #6f6252; --cartao: #fbf8f1; }
+    @media (prefers-color-scheme: dark) { :root { --papel: #17120d; --tinta: #efe6d4; --ouro: #d2a54e; --ouro-forte: #e8b866; --linha: #3a3026; --suave: #a89a86; --cartao: #211a13; color-scheme: dark; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--papel); color: var(--tinta); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 1100px; margin: 0 auto; padding: 24px max(16px, env(safe-area-inset-left)) 48px max(16px, env(safe-area-inset-right)); }
+    h1 { font: 600 28px/1.15 Georgia, "Times New Roman", serif; margin: 0 0 4px; }
+    .sub { color: var(--suave); margin: 0 0 20px; max-width: 60ch; }
+    form { display: flex; gap: 8px; margin-bottom: 16px; }
+    input[type=url] { flex: 1; min-width: 0; padding: 10px 12px; border: 1px solid var(--linha); border-radius: 6px; background: var(--cartao); color: inherit; font: inherit; }
+    button, select { font: inherit; padding: 9px 14px; border-radius: 6px; border: 1px solid var(--linha); background: var(--cartao); color: inherit; cursor: pointer; }
+    button.forte { background: var(--tinta); color: var(--papel); border-color: var(--tinta); }
+    .botao-ficheiro { font: inherit; padding: 9px 14px; border-radius: 6px; border: 1px solid var(--ouro); color: var(--ouro-forte); cursor: pointer; white-space: nowrap; }
+    form { flex-wrap: wrap; }
+    audio { width: 100%; }
+    [hidden] { display: none !important; }
+    button:disabled { opacity: .5; cursor: default; }
+    .grelha { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+    @media (max-width: 820px) { .grelha { grid-template-columns: 1fr; } }
+    .leitor { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 8px; overflow: hidden; }
+    .leitor iframe, .leitor > div { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .painel { background: var(--cartao); border: 1px solid var(--linha); border-radius: 8px; padding: 16px; }
+    .agora { display: flex; align-items: baseline; gap: 18px; min-height: 92px; }
+    .agora b { font: 600 64px/1 Georgia, serif; color: var(--ouro-forte); }
+    .agora span { font: 500 26px/1 Georgia, serif; color: var(--suave); }
+    .agora small { font-size: 13px; color: var(--suave); }
+    .controlos { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+    .controlos label { font-size: 13px; color: var(--suave); display: flex; gap: 6px; align-items: center; }
+    .estado { font-size: 13px; color: var(--suave); min-height: 1.5em; margin: 8px 0 0; }
+    .barra { height: 6px; background: var(--linha); border-radius: 3px; overflow: hidden; margin-top: 6px; }
+    .barra i { display: block; height: 100%; width: 0; background: var(--ouro); }
+    .fita { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0 4px; }
+    .fita span { flex: none; padding: 6px 10px; border: 1px solid var(--linha); border-radius: 6px; font: 600 15px Georgia, serif; }
+    .fita span em { display: block; font: 11px ui-monospace, monospace; color: var(--suave); font-style: normal; }
+    .fita span.atual { border-color: var(--ouro); background: color-mix(in srgb, var(--ouro) 14%, transparent); }
+    .croma { display: grid; grid-template-columns: repeat(12, 1fr); gap: 3px; height: 54px; align-items: end; margin-top: 12px; }
+    .croma i { background: var(--ouro); opacity: .75; border-radius: 2px 2px 0 0; min-height: 2px; }
+    .notas { display: grid; grid-template-columns: repeat(12, 1fr); gap: 3px; font: 10px ui-monospace, monospace; color: var(--suave); text-align: center; }
+    .origem { margin: 6px 0 0; font: 500 12px ui-monospace, monospace; color: var(--ouro-forte); }
+    .origem.revisto { color: #3d7a3a; }
+    /* o braço: madeira escura nos dois temas, notas cor de osso, a fundamental a ouro */
+    .braco { margin-top: 22px; }
+    .separadores { display: flex; gap: 6px; margin-bottom: 10px; max-width: 440px; }
+    .separadores button { flex: 1; padding: 7px 10px; font-size: 13px; background: transparent; }
+    .separadores button[aria-selected="true"] { background: #2a1d14; color: #f1e7cf; border-color: #2a1d14; }
+    #braco { display: block; width: 100%; height: auto; border-radius: 10px; background: #1f1610; }
+    .legenda { margin: 6px 0 0; font-size: 12px; color: var(--suave); }
+    details { margin-top: 18px; color: var(--suave); font-size: 13.5px; }
+    details p { max-width: 70ch; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Acordes de um vídeo</h1>
+  <p class="sub">Experiência: o computador ouve o vídeo e reconhece os acordes. Tudo é feito neste browser; nada é descarregado.</p>
+  <form id="f"><input type="url" id="url" aria-label="Endereço do vídeo do YouTube" placeholder="https://www.youtube.com/watch?v=…" value="https://www.youtube.com/watch?v=Hx9Zh2KIFvM"><button class="forte">Abrir vídeo</button>
+    <label class="botao-ficheiro">Abrir um ficheiro de áudio<input type="file" id="ficheiro" accept="audio/*,.mp3,.m4a,.wav,.flac,.ogg" hidden></label></form>
+  <div class="grelha">
+    <div>
+      <div class="leitor"><div id="leitor"></div></div>
+      <audio id="audio" controls hidden></audio>
+      <div class="controlos">
+        <label>Velocidade <select id="velocidade"><option>0.5</option><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option></select></label>
+        <label>Tom <button type="button" id="menos" aria-label="Meio tom abaixo">−</button><b id="tom">0</b><button type="button" id="mais" aria-label="Meio tom acima">+</button></label>
+        <label><input type="checkbox" id="coimbra" checked> Nomes de Coimbra (guitarra e viola em Si♭)</label>
+        <label><input type="checkbox" id="letras"> C D E em vez de Dó Ré Mi</label>
+      </div>
+    </div>
+    <div class="painel">
+      <div class="agora" aria-live="polite"><b id="agora">—</b><span id="depois"></span><small id="quando"></small></div>
+      <div class="controlos">
+        <button type="button" class="forte" id="rapida">Análise rápida (2×, sem som)</button>
+        <button type="button" id="parar" disabled>Parar</button>
+      </div>
+      <div class="barra"><i id="progresso"></i></div>
+      <p class="estado" id="estado">Abra um vídeo e escolha como ouvir.</p>
+      <p class="origem" id="origem" hidden></p>
+      <div class="fita" id="fita"></div>
+      <div class="croma" id="croma" aria-hidden="true"></div>
+      <div class="notas" aria-hidden="true"><span>Dó</span><span>Dó#</span><span>Ré</span><span>Mi♭</span><span>Mi</span><span>Fá</span><span>Fá#</span><span>Sol</span><span>Sol#</span><span>Lá</span><span>Si♭</span><span>Si</span></div>
+      <button type="button" id="apagar" style="margin-top:12px">Apagar os acordes deste vídeo</button>
+    </div>
+  </div>
+  <section class="braco" aria-label="Notas do acorde no braço">
+    <div class="separadores" role="tablist" aria-label="Instrumento">
+      <button type="button" role="tab" aria-selected="true" data-inst="guitarra">Guitarra de Coimbra</button>
+      <button type="button" role="tab" aria-selected="false" data-inst="viola">Viola</button>
+    </div>
+    <svg id="braco" viewBox="0 0 640 178" role="img" aria-label="Onde estão as notas do acorde no braço"></svg>
+    <p class="legenda">I fundamental · III terceira (♭III menor) · V quinta · ♭VII sétima</p>
+  </section>
+  <details>
+    <summary>Como funciona e limites</summary>
+    <p><b>Ficheiro de áudio</b> (uma gravação sua, um CD, uma compra): é analisado inteiro em poucos segundos, sem sair deste computador, e toca-se aqui com os acordes. É o caminho rápido.</p>
+    <p><b>Vídeo do YouTube</b>: o browser não deixa a página ouvir o leitor do YouTube e o áudio não se descarrega (regras do YouTube e do arquivo). Por isso pede-se licença para partilhar o som deste separador (Chrome ou Edge, num computador). A «análise rápida» toca o vídeo a 2× sem som nas colunas (o máximo do leitor): demora metade da duração do vídeo. Depois os acordes aparecem à medida que a música corre, a qualquer velocidade.</p>
+    <p><b>Nomes de Coimbra</b>: a guitarra e a viola de Coimbra estão «em Si♭» — chama-se Ré ao que soa Dó. Com a opção ligada, mostra-se o acorde ouvido mais um tom. Transpor muda os nomes; o som fica no tom original. As barras mostram as notas tal como soam.</p>
+    <p>O reconhecimento compara a energia de cada nota (croma) com os acordes maiores, menores e de sétima, e prefere os da tonalidade. Engana-se sobretudo nas passagens rápidas e quando a guitarra ornamenta muito: é para experimentar.</p>
+  </details>
+</main>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="acordes.js"></script>
+</body>
+</html>

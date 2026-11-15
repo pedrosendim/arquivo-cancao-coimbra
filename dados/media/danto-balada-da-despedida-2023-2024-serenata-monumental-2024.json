@@ -6,15 +6,54 @@
   "titulo": "Balada da Despedida 2023/2024 | Grupo de Fado d'Anto | Serenata Monumental 2024",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "seccao-de-fado-da-aac",
+    "tiago-rocha",
+    "pedro-sendim-miranda",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "balada-da-despedida-2023-2024-danto"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/lm8BzErDKzY/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=lm8BzErDKzY"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lm8BzErDKzY",
+      "doc": "youtube:we617fd754db86d3b",
+      "citacao": "Balada da Despedida 2023/2024 | Grupo de Fado d'Anto | Serenata Monumental 2024"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lm8BzErDKzY",
+      "doc": "youtube:we617fd754db86d3b",
+      "citacao": "No entanto, contrariando a decisão tomada por superiores, a Secção de Fado da Associação Académica de Coimbra que sempre defendeu e lutou para a Serenata Monumental voltar à Sé Velha, viu se obrigada a realizar a mesma em regime de manifestação."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lm8BzErDKzY",
+      "doc": "youtube:we617fd754db86d3b",
+      "citacao": "Voz: Tiago Rocha, Pedro Sendim Miranda, Luís Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lm8BzErDKzY",
+      "doc": "youtube:we617fd754db86d3b",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas, Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lm8BzErDKzY",
+      "doc": "youtube:we617fd754db86d3b",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada da Despedida 2023/2024 | Grupo de Fado d'Anto | Serenata Monumental 2024».",

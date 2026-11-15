@@ -6,15 +6,45 @@
   "titulo": "Rosas Brancas | Grupo de Fado d'Anto",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda"
   ],
-  "obras": [],
+  "obras": [
+    "rosas-brancas-afonso-de-sousa"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/IK6tVSUw0NY/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=IK6tVSUw0NY"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=IK6tVSUw0NY",
+      "doc": "youtube:w64a898d30e1bd6f6",
+      "citacao": "Rosas Brancas | Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=IK6tVSUw0NY",
+      "doc": "youtube:w64a898d30e1bd6f6",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=IK6tVSUw0NY",
+      "doc": "youtube:w64a898d30e1bd6f6",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=IK6tVSUw0NY",
+      "doc": "youtube:w64a898d30e1bd6f6",
+      "citacao": "Voz: Pedro Sendim"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Rosas Brancas | Grupo de Fado d'Anto».",

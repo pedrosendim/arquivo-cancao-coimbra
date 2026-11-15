@@ -6,15 +6,37 @@
   "titulo": "Canto do Amanhecer | Grupo de Fado d'Anto | Serenata da Latada 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "canto-do-amanhecer"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/xRfhZ4sU7Jg/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=xRfhZ4sU7Jg"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xRfhZ4sU7Jg",
+      "doc": "youtube:w2b3d6abe1261f024",
+      "citacao": "Canto do Amanhecer | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xRfhZ4sU7Jg",
+      "doc": "youtube:w2b3d6abe1261f024",
+      "citacao": "Guitarra: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xRfhZ4sU7Jg",
+      "doc": "youtube:w2b3d6abe1261f024",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Canto do Amanhecer | Grupo de Fado d'Anto | Serenata da Latada 2022».",

@@ -1,0 +1,44 @@
+{
+  "id": "yt-cantiga-de-um-vagabundo",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=MjVLpPxePNM",
+  "titulo": "Cantiga de um vagabundo",
+  "data": "",
+  "pessoas": [
+    "luiz-goes"
+  ],
+  "obras": [
+    "cantiga-de-um-vagabundo"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/MjVLpPxePNM/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=MjVLpPxePNM",
+      "doc": "youtube:w9277eefbe97c1a43",
+      "citacao": "Cantiga de um vagabundo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=MjVLpPxePNM",
+      "doc": "youtube:w9277eefbe97c1a43",
+      "citacao": "Luiz Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=MjVLpPxePNM",
+      "doc": "youtube:w9277eefbe97c1a43",
+      "citacao": "Composer: Luiz Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=MjVLpPxePNM",
+      "doc": "youtube:w9277eefbe97c1a43",
+      "citacao": "Lyricist: Luiz Goes"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Luiz Goes - Topic» a 2021-07-14. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

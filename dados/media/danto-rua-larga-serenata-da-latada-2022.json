@@ -6,15 +6,45 @@
   "titulo": "Rua Larga | Grupo de Fado d'Anto | Serenata da Latada 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda"
   ],
-  "obras": [],
+  "obras": [
+    "rua-larga"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/OOa2KAypUZM/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=OOa2KAypUZM"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=OOa2KAypUZM",
+      "doc": "youtube:w70ccddcef86460c5",
+      "citacao": "Rua Larga | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=OOa2KAypUZM",
+      "doc": "youtube:w70ccddcef86460c5",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=OOa2KAypUZM",
+      "doc": "youtube:w70ccddcef86460c5",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=OOa2KAypUZM",
+      "doc": "youtube:w70ccddcef86460c5",
+      "citacao": "Voz: Pedro Sendim"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Rua Larga | Grupo de Fado d'Anto | Serenata da Latada 2022».",

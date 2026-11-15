@@ -6,15 +6,44 @@
   "titulo": "Beijo Sagrado | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "mario-domingos",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "beijo-sagrado"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/BwqPLlrLtc0/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=BwqPLlrLtc0"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=BwqPLlrLtc0",
+      "doc": "youtube:w4c3d9fbcb5bdb433",
+      "citacao": "Beijo Sagrado | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=BwqPLlrLtc0",
+      "doc": "youtube:w4c3d9fbcb5bdb433",
+      "citacao": "Voz: Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=BwqPLlrLtc0",
+      "doc": "youtube:w4c3d9fbcb5bdb433",
+      "citacao": "Guitarra de Coimbra: Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=BwqPLlrLtc0",
+      "doc": "youtube:w4c3d9fbcb5bdb433",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Beijo Sagrado | Novos Vinte». O título não nomeia os intérpretes.",

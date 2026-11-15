@@ -1,0 +1,50 @@
+{
+  "id": "barco-a-vela",
+  "titulo": "Barco à Vela",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "grupo-de-fado-maio"
+  ],
+  "letra": [
+    "grupo-de-fado-maio"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música e Letra: Grupo de Fado MAIO",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=DKWCsrQ0OAA",
+          "doc": "youtube:w46c8f0cac2a7b1ab",
+          "citacao": "Música e Letra: Grupo de Fado MAIO"
+        },
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=DuTJjXPZYZU",
+          "doc": "youtube:w6e6c88da0b2809bd",
+          "citacao": "Música e Letra: Grupo de Fado MAIO"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=DKWCsrQ0OAA",
+      "doc": "youtube:w46c8f0cac2a7b1ab",
+      "citacao": "Barco à Vela - Grupo de Fado MAIO | Serenata Monumental 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=DuTJjXPZYZU",
+      "doc": "youtube:w6e6c88da0b2809bd",
+      "citacao": "Barco à Vela - Grupo de Fado MAIO | Grande Gala do XVIII Mês do Fado"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

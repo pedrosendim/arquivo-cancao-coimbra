@@ -162,6 +162,7 @@ Os vídeos e imagens **embutidos nos blogues** já ficam catalogados automaticam
 
 - A plataforma é só um rótulo: o site reconhece-a pelo endereço.
 - `letras` (opcional): que versão da letra se canta neste vídeo ou áudio, por obra (`id` de `obras[].letras`, ou `letra-texto`). Quem não escolhe versão fica sem o campo: o leitor mostra a primeira versão da obra, e pode trocar-se. A obra tem de estar também em `obras`. Uma obra ou uma versão que já não exista, ou uma obra fora de `obras`, dá um aviso do `validar.py`, que não pára a publicação.
+- **Cada vídeo ou áudio liga-se a uma obra** (`obras`), exceto entrevistas, conversas e semelhantes (decisão do fundador, 15-11-2026). Uma obra pode ter várias letras e versões. Títulos diferentes podem ser a mesma obra («Fado Solitário» e «Solitário»): procura-se também sem «Fado»/«Balada», sem acentos e nos `titulos_alternativos`. Músicas com o mesmo nome mas arranjo e harmonia completamente diferentes são outra obra, mas são raras: na dúvida liga-se à obra com esse nome (corrige-se depois à mão). **Exceção: títulos genéricos de peças instrumentais** («Variações em Lá menor», «Variações em Ré menor», «Fantasia», «Dança»…): há muitas, de músicos diferentes, por isso só se liga quando a fonte diz o autor; sem autor, fica sem obra.
 - O mesmo vídeo ou faixa (o mesmo endereço) tem uma só ficha. Noutra edição do mesmo registo, a faixa usa o id dessa ficha em `faixas[].media`.
 - Um media retirado do catálogo por um editor fica em `dados/excluidos.json` (ver «Contribuições humanas») e não se volta a criar.
 
@@ -213,6 +214,11 @@ O utilizador pediu expressamente pesquisa na internet sobre **grupos, fotografia
 - Um site sério que ainda não está registado (instituições, imprensa, sites oficiais de artistas, associações ou luthiers, bases discográficas, Wikimedia) regista-se com `fontes.py propor ... --pedido-geral "<para quê>"`. Fica aprovado provisoriamente; o utilizador confirma depois.
 - Nunca servem como fonte de factos: redes sociais, fóruns, sites de letras sem autoria, lojas, páginas geradas automaticamente.
 - Spotify e YouTube servem só para ouvir: `ligacoes.spotify`/`ligacoes.youtube` da gravação, ou ficha em `dados/media/` com a fonte `spotify`/`youtube`, sem factos.
+- **Canais do YouTube indicados pelo fundador (decisão de 13-11-2026).** Há canais de pessoas que publicam muita Canção de Coimbra, e a descrição de cada vídeo costuma dizer quem canta, quem toca e quem são os autores. Recolhem-se com `python scripts/youtube_canal.py canal UC…` (ou `lista`/`video`), que arquiva o título, a data e a descrição de cada vídeo; depois `indexar.py --paginas`.
+  - Nem tudo o que está nestes canais é Canção de Coimbra: só se cataloga o vídeo cuja descrição ou título o mostre (obra, intérprete ou ocasião da Canção de Coimbra). Os casos duvidosos vão para o relatório.
+  - A descrição liga o vídeo às pessoas e às obras que nomeia (`pessoas`, `obras` da ficha em `dados/media/`), com a frase da descrição como citação (fonte `youtube`, `url` do vídeo). Uma pessoa só se liga quando o nome é de uma única ficha do arquivo; nomes partilhados ou sem ficha ficam no relatório.
+  - Não sustenta factos das fichas das pessoas (datas, biografia, relações).
+  - Nas obras, sim (decisão do fundador, 14-11-2026: «todas as músicas que fores encontrando podes ir catalogando e colocando no obras e letras»): a autoria (música, letra) que a descrição indica e a letra que a própria descrição publica, cada uma com a frase como citação. Por isso a fonte `youtube` tem também o uso `factos` em `fontes/fontes.json`. Uma atribuição que diverge de outra fonte fica com `"conflito": true`, sem escolher.
 
 ### Grupos
 

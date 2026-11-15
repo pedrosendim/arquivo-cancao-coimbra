@@ -1,0 +1,50 @@
+{
+  "id": "fado-da-ansiedade",
+  "titulo": "Fado da Ansiedade",
+  "titulos_alternativos": [],
+  "genero": "fado",
+  "musica": [
+    "francisco-menano"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: Francisco Menano",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=AbEGvqoEc_8",
+          "doc": "youtube:w63f40dc9807994d8",
+          "citacao": "Música: Francisco Menano"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Letra: Popular/ Martinho Nobre de Mel",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=AbEGvqoEc_8",
+          "doc": "youtube:w63f40dc9807994d8",
+          "citacao": "Letra: Popular/ Martinho Nobre de Mel"
+        }
+      ],
+      "conflito": false,
+      "nota": "Assim escrito na descrição."
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=AbEGvqoEc_8",
+      "doc": "youtube:w63f40dc9807994d8",
+      "citacao": "Fado da Ansiedade - Grupo de Fado MAIO | Serenata Monumental 2021"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

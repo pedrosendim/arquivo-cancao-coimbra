@@ -1,0 +1,107 @@
+{
+  "id": "herminio-menino",
+  "tipo": "pessoa",
+  "nome": "Hermínio Menino",
+  "nomes_alternativos": [],
+  "papeis": [
+    "guitarrista"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2006/02/orfeon-acadmico-de-coimbra-em-angola.html",
+      "doc": "gc-i:113934232821786720",
+      "citacao": "Orfeon Académico de Coimbra, em Angola, no ano de 1967. Podem ver-se os componentes do Grupo de Fados e Canções de Coimbra, António Andias e Hermínio Menino (gg), Jorge Rino (v), Barros Madeira e José Manuel Santos, cantores."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/07/joao-farinha-canta-menina-e-moca-no.html",
+      "doc": "gc-iii:2422315835785260524",
+      "citacao": "João Farinha canta \"Menina e Moça\", no programa Cantos e Contos de Coimbra, de Sansão Coelho, do ano de 1982, acompanhado por Hermínio Menino e Luís Almeida em guitarra, Carlos Martins e Zeni Almeida em viola."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nascimento",
+      "valor": "n. 1938",
+      "data": "1938",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "Hermínio Menino (n. 1938)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "guitarra no Grupo de Fados e Canções de Coimbra do Orfeon Académico, em Angola (1967)",
+      "data": "1967",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/02/orfeon-acadmico-de-coimbra-em-angola.html",
+          "doc": "gc-i:113934232821786720",
+          "citacao": "Orfeon Académico de Coimbra, em Angola, no ano de 1967. Podem ver-se os componentes do Grupo de Fados e Canções de Coimbra, António Andias e Hermínio Menino (gg)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "guitarra no programa «Cantos e Contos de Coimbra», de Sansão Coelho (1982)",
+      "data": "1982",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/joao-farinha-canta-menina-e-moca-no.html",
+          "doc": "gc-iii:2422315835785260524",
+          "citacao": "João Farinha canta \"Menina e Moça\", no programa Cantos e Contos de Coimbra, de Sansão Coelho, do ano de 1982, acompanhado por Hermínio Menino e Luís Almeida em guitarra, Carlos Martins e Zeni Almeida em viola."
+        },
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/jose-leitao-canta-la-longe-no-programa.html",
+          "doc": "gc-iii:9211611239039810933",
+          "citacao": "José Leitão canta \"Lá Longe\", no programa televisivo de Sansão Coelho, Cantos e Contos de Coimbra, de 1982, acompanhado por Hermínio Menino e Luís Almeida em guitarra, Carlos Martins e Zeni Almeida em viola."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "acompanhou",
+      "alvo": "jose-leitao",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/jose-leitao-canta-la-longe-no-programa.html",
+          "doc": "gc-iii:9211611239039810933",
+          "citacao": "José Leitão canta \"Lá Longe\", no programa televisivo de Sansão Coelho, Cantos e Contos de Coimbra, de 1982, acompanhado por Hermínio Menino e Luís Almeida em guitarra, Carlos Martins e Zeni Almeida em viola."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "mario-pombo",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "Foi acompanhado por Octávio Sérgio (n. 1937), David Leandro (n. 1937), Hermínio Menino (n. 1938), José Niza (1938 – 2011), e muitos outros."
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

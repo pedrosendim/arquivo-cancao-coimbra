@@ -12,7 +12,7 @@ Comunicar com o utilizador em **português europeu**.
 - **Divergências entre fontes ficam visíveis** (`"conflito": true`), sem escolher versão.
 - Fichas escritas pela IA ficam `"estado_revisao": "rascunho"`; só o dono ou um editor marcam `revisto`.
 - **Contribuições humanas ficam assinadas** (✎: quem, quando, porquê) e nunca são fonte, tal como o blogue (`dados/blogue/`). A IA não as cria em nome de ninguém nem as altera. Ver «Contribuições humanas» em `dados/ESQUEMA.md`.
-- Media: reproduzir apenas pelos leitores oficiais (YouTube, Spotify, Vimeo, Blogger, SoundCloud, Internet Archive, MuseScore) ou ligar ao site original. Não descarregar nem voltar a alojar vídeos/áudio. RTP Arquivos: recolher só as fichas descritivas (`scripts/rtp_arquivos.py`, pelo sitemap e pela pesquisa do site); o vídeo abre no site da RTP. Discogs: só pela API (`scripts/discogs.py`), o site tem proteção anti-robô. Nunca contornar bloqueios.
+- Media: reproduzir apenas pelos leitores oficiais (YouTube, Spotify, Vimeo, Blogger, SoundCloud, Internet Archive, MuseScore) ou ligar ao site original. Não descarregar nem voltar a alojar vídeos/áudio. Exceção autorizada pelo fundador (14-11-2026): os vídeos dos canais dele (Pedro Sendim Miranda, Grupo de Fado d'Anto), transferidos por ele no YouTube Studio, podem ser abertos na página Acordes («Analisar com o ficheiro original») para tirar os acordes; o ficheiro é lido só na memória do browser, não se guarda nem se envia, e nunca se usam programas como o yt-dlp. RTP Arquivos: recolher só as fichas descritivas (`scripts/rtp_arquivos.py`, pelo sitemap e pela pesquisa do site); o vídeo abre no site da RTP. Discogs: só pela API (`scripts/discogs.py`), o site tem proteção anti-robô. Nunca contornar bloqueios.
 - Orientações de pesquisa atualizadas (grupos, fotografias, luthiers, discografia, fontes por «pedido geral»): ver o fim de `dados/ESQUEMA.md`.
 
 ## Estrutura
@@ -27,6 +27,9 @@ site/js/icones.js      ícones dos atributos das pessoas (guitarra, viola, canto
 site/ARVORES.md        guia das árvores de família e de escolas (disposição, linhas, cartões, navegação): seguir sempre
 site/js/vistas/guitarra.js  a guitarra da página inicial (câmara, cordas, acordes, som, memórias); imagens em site/img/guitarra/
 scripts/guitarra/      render.html + render.js: refazem as imagens da guitarra (abrir no browser, «Exportar as peças»)
+site/js/motor-acordes.js  reconhecimento de acordes no browser: modelo BTC (ISMIR 2019, MIT) em site/modelos/, com onnxruntime-web do cdnjs; o som capturado fica só na memória
+scripts/modelos/       exportar_btc.py: converte o BTC para ONNX (única exceção à biblioteca padrão: corre uma vez, num ambiente à parte com PyTorch)
+site/js/digitacoes.js  digitações habituais da guitarra e da viola ensinadas pelo fundador (passam à frente das sugeridas); site/js/diagrama.js desenha-as
 scripts/               recolha, índice, pesquisa, validação, construção, servidor (só biblioteca padrão do Python)
 site/                  site estático (HTML/CSS/JS sem build); site/dados/base.json é gerado
 online/, wrangler.jsonc  versão online (Cloudflare Worker + ficheiros estáticos + armazém Durable Object): entrar com conta própria ou com o GitHub, propostas (pull requests), repor versões, alterações imediatas
@@ -45,7 +48,9 @@ python scripts/indexar.py                  # reconstruir índice de pesquisa + m
 python scripts/rtp_arquivos.py sitemap|procurar|recolher|pessoa|pesquisar   # fichas do RTP Arquivos
 python scripts/rtp_catalogar.py [--simular]  # fichas da RTP da Canção de Coimbra → dados/media/rtp-*.json
 python scripts/spotify.py guardar|testar      # chave da API do Spotify, só neste computador (fora do projeto)
+python scripts/spotify.py faixas|artistas [--simular]   # pela API: faixas das gravações sem media e páginas de artista (duvidosos só no relatório)
 python scripts/discogs.py procurar|artista|lancamento|master       # discografia pela API do Discogs
+python scripts/youtube_canal.py canal UC…|lista URL|video ID       # vídeos de canais indicados, com a descrição (servidor local ligado)
 python scripts/verificar_media.py          # marca vídeos YouTube/Blogger que já não tocam
 python scripts/pesquisar.py '"Nome"'       # pesquisar o arquivo
 python scripts/ler_post.py <doc_id|url>    # ler um documento arquivado

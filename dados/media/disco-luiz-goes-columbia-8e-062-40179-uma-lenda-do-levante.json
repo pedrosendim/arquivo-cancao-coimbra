@@ -6,7 +6,8 @@
   "titulo": "«Uma Lenda Do Levante» — Luiz Goes, Canções de Amor e de Esperança (Columbia 8E 062 40179); vídeo indicado no Discogs: «Uma lenda do levante»",
   "data": "",
   "pessoas": [
-    "luiz-goes"
+    "luiz-goes",
+    "antonio-andias"
   ],
   "obras": [],
   "gravacao": "luiz-goes-columbia-8e-062-40179",
@@ -16,6 +17,24 @@
       "url": "https://www.discogs.com/release/5421739",
       "doc": "discogs:w416af803d3cb6287",
       "citacao": "Vídeo: Uma lenda do levante — https://www.youtube.com/watch?v=VmXwnD0orBo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=VmXwnD0orBo",
+      "doc": "youtube:wa71d8dc7b1022ba3",
+      "citacao": "Uma lenda do levante"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=VmXwnD0orBo",
+      "doc": "youtube:wa71d8dc7b1022ba3",
+      "citacao": "Luiz Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=VmXwnD0orBo",
+      "doc": "youtube:wa71d8dc7b1022ba3",
+      "citacao": "Composer: António Andias"
     }
   ],
   "estado_revisao": "rascunho"

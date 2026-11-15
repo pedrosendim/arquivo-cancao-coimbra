@@ -1,0 +1,46 @@
+{
+  "id": "balada-de-maio",
+  "titulo": "Balada de Maio",
+  "titulos_alternativos": [],
+  "genero": "balada",
+  "musica": [],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música e Letra: António Vicente",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=wNkuGs9Idjs",
+          "doc": "youtube:w559f8ffce597b5f8",
+          "citacao": "Música e Letra: António Vicente"
+        },
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=XGCVZJD_Mt0",
+          "doc": "youtube:wd88d591cd97a2e21",
+          "citacao": "Música e Letra: António Vicente"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=wNkuGs9Idjs",
+      "doc": "youtube:w559f8ffce597b5f8",
+      "citacao": "Balada de Maio - Grupo de Fado MAIO | Serenata Monumental 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=XGCVZJD_Mt0",
+      "doc": "youtube:wd88d591cd97a2e21",
+      "citacao": "Balada de Maio - Grupo de Fado MAIO | Grande Gala do XVIII Mês do Fado"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

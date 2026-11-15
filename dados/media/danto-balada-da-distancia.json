@@ -6,15 +6,37 @@
   "titulo": "Balada da Distância | Grupo de Fado d'Anto",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda"
   ],
-  "obras": [],
+  "obras": [
+    "balada-da-distancia"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/p2XrbaEirJM/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=p2XrbaEirJM"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=p2XrbaEirJM",
+      "doc": "youtube:wd52ccba7fa71598c",
+      "citacao": "Balada da Distância | Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=p2XrbaEirJM",
+      "doc": "youtube:wd52ccba7fa71598c",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=p2XrbaEirJM",
+      "doc": "youtube:wd52ccba7fa71598c",
+      "citacao": "Voz: Pedro Sendim"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada da Distância | Grupo de Fado d'Anto».",

@@ -6,15 +6,45 @@
   "titulo": "Cantares do Penedo | Grupo de Fado d'Anto | Serenata da Latada 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "cantares-do-penedo"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/9QIPikBBN3A/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=9QIPikBBN3A"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=9QIPikBBN3A",
+      "doc": "youtube:w6108444bca097bcc",
+      "citacao": "Cantares do Penedo | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=9QIPikBBN3A",
+      "doc": "youtube:w6108444bca097bcc",
+      "citacao": "Voz: Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=9QIPikBBN3A",
+      "doc": "youtube:w6108444bca097bcc",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=9QIPikBBN3A",
+      "doc": "youtube:w6108444bca097bcc",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Cantares do Penedo | Grupo de Fado d'Anto | Serenata da Latada 2022».",

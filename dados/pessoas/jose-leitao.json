@@ -1,0 +1,61 @@
+{
+  "id": "jose-leitao",
+  "tipo": "pessoa",
+  "nome": "José Leitão",
+  "nomes_alternativos": [],
+  "papeis": [
+    "cantor"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "canta «Lá Longe» no programa «Cantos e Contos de Coimbra», de Sansão Coelho (1982)",
+      "data": "1982",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/jose-leitao-canta-la-longe-no-programa.html",
+          "doc": "gc-iii:9211611239039810933",
+          "citacao": "José Leitão canta \"Lá Longe\", no programa televisivo de Sansão Coelho, Cantos e Contos de Coimbra, de 1982, acompanhado por Hermínio Menino e Luís Almeida em guitarra, Carlos Martins e Zeni Almeida em viola."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "canta «Canção de Fornos» no programa «Cantos e Contos de Coimbra» (1982)",
+      "data": "1982",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/09/jose-leitao-canta-cancao-de-fornos-no.html",
+          "doc": "gc-iii:2005473101076013826",
+          "citacao": "José Leitão canta \"Canção de Fornos\", no programa de Sansão Coelho, Cantos e Contos de Coimbra, de 1982."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "canta «Rezas à Noite» no programa «Cantos e Contos de Coimbra» (1982)",
+      "data": "1982",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2011/01/jose-leitao-canta-rezas-noite-no_24.html",
+          "doc": "gc-iv:3173873405035219116",
+          "citacao": "José Leitão canta \"Rezas à Noite\", no programa de Sansão Coelho Cantos e Contos de Coimbra, de 1982."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

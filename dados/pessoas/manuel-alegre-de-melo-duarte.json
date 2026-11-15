@@ -2,7 +2,9 @@
   "id": "manuel-alegre-de-melo-duarte",
   "tipo": "pessoa",
   "nome": "Manuel Alegre de Melo Duarte",
-  "nomes_alternativos": [],
+  "nomes_alternativos": [
+    "Manuel Alegre"
+  ],
   "papeis": [],
   "biografia": [],
   "factos": [],
@@ -62,5 +64,6 @@
   ],
   "imagens": [],
   "ligacoes": [],
-  "estado_revisao": "rascunho"
+  "estado_revisao": "rascunho",
+  "nota_editor": "«Manuel Alegre» é o escritor Manuel Alegre de Melo Duarte; «Manuel Portugal», guitarrista e jornalista, é outra pessoa, Manuel Alegre Portugal: identificação do editor do arquivo (14-11-2026)."
 }

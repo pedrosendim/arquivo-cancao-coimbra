@@ -6,15 +6,45 @@
   "titulo": "Fado Corrido de Coimbra | Grupo de Fado d'Anto",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "fado-corrido-de-coimbra"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/iPPCyaaTC7M/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=iPPCyaaTC7M"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=iPPCyaaTC7M",
+      "doc": "youtube:wcfef47638ecfd2b7",
+      "citacao": "Fado Corrido de Coimbra | Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=iPPCyaaTC7M",
+      "doc": "youtube:wcfef47638ecfd2b7",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=iPPCyaaTC7M",
+      "doc": "youtube:wcfef47638ecfd2b7",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=iPPCyaaTC7M",
+      "doc": "youtube:wcfef47638ecfd2b7",
+      "citacao": "Voz: Luís Afonso"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Fado Corrido de Coimbra | Grupo de Fado d'Anto».",

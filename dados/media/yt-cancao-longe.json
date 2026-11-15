@@ -1,0 +1,42 @@
+{
+  "id": "yt-cancao-longe",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=ARZnctiygpo",
+  "titulo": "Canção longe",
+  "data": "",
+  "pessoas": [
+    "jose-afonso"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/ARZnctiygpo/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ARZnctiygpo",
+      "doc": "youtube:wca45923dea12518d",
+      "citacao": "Canção longe"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ARZnctiygpo",
+      "doc": "youtube:wca45923dea12518d",
+      "citacao": "José Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ARZnctiygpo",
+      "doc": "youtube:wca45923dea12518d",
+      "citacao": "Music: José Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ARZnctiygpo",
+      "doc": "youtube:wca45923dea12518d",
+      "citacao": "Composer: José Afonso"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «José Afonso - Topic» a 2014-11-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

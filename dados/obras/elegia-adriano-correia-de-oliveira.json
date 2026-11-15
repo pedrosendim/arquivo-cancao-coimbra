@@ -1,0 +1,83 @@
+{
+  "id": "elegia-adriano-correia-de-oliveira",
+  "titulo": "Elegia",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "rui-pato",
+    "adriano-correia-de-oliveira"
+  ],
+  "letra": [
+    "rui-pato",
+    "adriano-correia-de-oliveira"
+  ],
+  "ano": "",
+  "letras": [
+    {
+      "id": "youtube-jfdcamara",
+      "rotulo": "Publicada na descrição do vídeo «Adriano Correia de Oliveira - Elegia» (YouTube)",
+      "citacao": "O vento desfolha a tarde\nO vento desfolha a tarde\nComo a dor desfolha o peito\nComo a dor desfolha o peito\n\nVai-se a tarde ficam penas\nVai-se a tarde ficam penas\nNa roseira do meu peito\nNa roseira do meu peito\n\nE se à tarde ficam penas\nE se à tarde ficam penas\nSenhora por vós eu morro\nSenhora por vós eu morro\n\nNa roseira do meu peito\nNa roseira do meu peito\nSenhora meu bem fermosa\nSenhora meu bem fermosa",
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=l1H4YG8UCZI",
+      "doc": "youtube:wbbbd971603836611"
+    }
+  ],
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra e Música: Luís de Andrade, Rui Pato e Adriano Correia de Oliveira",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=l1H4YG8UCZI",
+          "doc": "youtube:wbbbd971603836611",
+          "citacao": "Letra e Música: Luís de Andrade, Rui Pato e Adriano Correia de Oliveira"
+        },
+        {
+          "fonte": "galaxia-sonora-coimbra",
+          "url": "https://galaxiasonoracoimbra.blogspot.com/2020/01/elegia-luis-de-andrade-rui-pato-e.html",
+          "doc": "galaxia-sonora-coimbra:9031104900588175761",
+          "citacao": "Letra e Música: Luís de Andrade, Rui Pato e Adriano Correia de Oliveira"
+        }
+      ],
+      "conflito": false,
+      "nota": "Luís de Andrade não tem ficha."
+    },
+    {
+      "campo": "gravacao",
+      "valor": "Álbum: Adriano Correia de Oliveira (1967)",
+      "data": "1967",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=l1H4YG8UCZI",
+          "doc": "youtube:wbbbd971603836611",
+          "citacao": "Álbum: Adriano Correia de Oliveira (1967)"
+        },
+        {
+          "fonte": "galaxia-sonora-coimbra",
+          "url": "https://galaxiasonoracoimbra.blogspot.com/2020/01/elegia-luis-de-andrade-rui-pato-e.html",
+          "doc": "galaxia-sonora-coimbra:9031104900588175761",
+          "citacao": "Álbum: Adriano Correia de Oliveira (1967)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=l1H4YG8UCZI",
+      "doc": "youtube:wbbbd971603836611",
+      "citacao": "Adriano Correia de Oliveira - Elegia"
+    },
+    {
+      "fonte": "galaxia-sonora-coimbra",
+      "url": "https://galaxiasonoracoimbra.blogspot.com/2020/01/elegia-luis-de-andrade-rui-pato-e.html",
+      "doc": "galaxia-sonora-coimbra:9031104900588175761",
+      "citacao": "Elegia - Luís de Andrade, Rui Pato e Adriano Correia de Oliveira"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

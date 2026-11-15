@@ -1,0 +1,36 @@
+{
+  "id": "yt-maria-faia",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=x_yGHnP0J8M",
+  "titulo": "Maria Faia",
+  "data": "",
+  "pessoas": [
+    "jose-afonso"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/x_yGHnP0J8M/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=x_yGHnP0J8M",
+      "doc": "youtube:w4839f1106c847cac",
+      "citacao": "Maria Faia"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=x_yGHnP0J8M",
+      "doc": "youtube:w4839f1106c847cac",
+      "citacao": "José Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=x_yGHnP0J8M",
+      "doc": "youtube:w4839f1106c847cac",
+      "citacao": "Arranger: José Afonso"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «José Afonso - Topic» a 2021-11-25. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

@@ -8,13 +8,21 @@
   "pessoas": [
     "grupo-de-fado-danto"
   ],
-  "obras": [],
+  "obras": [
+    "o-sol-anda-la-no-ceu"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/7Ahfhw5qSdE/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=7Ahfhw5qSdE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=7Ahfhw5qSdE",
+      "doc": "youtube:w9f9d823375baed70",
+      "citacao": "O Sol anda lá no Céu | Grupo de Fado d'Anto | Serenata Monumental 2023"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «O Sol anda lá no Céu | Grupo de Fado d'Anto | Serenata Monumental 2023».",

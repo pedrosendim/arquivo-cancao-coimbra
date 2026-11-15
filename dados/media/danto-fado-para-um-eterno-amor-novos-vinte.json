@@ -6,15 +6,45 @@
   "titulo": "Fado Para Um Eterno Amor | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "fado-para-um-eterno-amor"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/PebJm_8_6fo/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=PebJm_8_6fo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PebJm_8_6fo",
+      "doc": "youtube:w23a66ebddf486234",
+      "citacao": "Fado Para Um Eterno Amor | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PebJm_8_6fo",
+      "doc": "youtube:w23a66ebddf486234",
+      "citacao": "Voz: Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PebJm_8_6fo",
+      "doc": "youtube:w23a66ebddf486234",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas e Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PebJm_8_6fo",
+      "doc": "youtube:w23a66ebddf486234",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Fado Para Um Eterno Amor | Novos Vinte». O título não nomeia os intérpretes.",

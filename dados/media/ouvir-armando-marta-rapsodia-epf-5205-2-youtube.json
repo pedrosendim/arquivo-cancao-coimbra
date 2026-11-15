@@ -6,15 +6,32 @@
   "titulo": "Os Teus Olhos — Armando Marta",
   "data": "",
   "pessoas": [
-    "armando-marta"
+    "armando-marta",
+    "eduardo-de-melo",
+    "ernesto-de-melo",
+    "durval-moreirinhas"
   ],
-  "obras": [],
+  "obras": [
+    "os-teus-olhos-eduardo-de-melo"
+  ],
   "gravacao": "armando-marta-rapsodia-epf-5205",
   "miniatura": "https://i.ytimg.com/vi/wwa79x2Di2k/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=wwa79x2Di2k"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=wwa79x2Di2k",
+      "doc": "youtube:w2c64356b5e49728f",
+      "citacao": "Armando Marta  -  Os Teus Olhos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=wwa79x2Di2k",
+      "doc": "youtube:w2c64356b5e49728f",
+      "citacao": "Armando Marta canta \" Os teus Olhos \" , letra e música de Eduardo de Melo , acompanhado por Eduardo de Melo e Ernesto de Melo-Durval Moreirinhas..."
     }
   ],
   "nota": "identificado pelo título na plataforma: vídeo «Armando Marta  -  Os Teus Olhos» (canal Joaquim Silva). O vídeo não indica o disco.",

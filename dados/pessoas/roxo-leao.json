@@ -1,0 +1,190 @@
+{
+  "id": "roxo-leao",
+  "tipo": "pessoa",
+  "nome": "Roxo Leão",
+  "nomes_alternativos": [
+    "António José Roxo Leão"
+  ],
+  "papeis": [
+    "cantor",
+    "violista",
+    "compositor",
+    "letrista"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+      "doc": "gc-v:3743416012961650746",
+      "citacao": "António José Roxo Leão nasceu em Moçambique em 08.10.1926. Faleceu em Moçambique no ano de 2015. Estabeleceu-se em Coimbra no ano letivo de 1942-1943, como aluno do Colégio de São Pedro onde travou conhecimento com o guitarrista João Bagão."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+      "doc": "gc-v:3743416012961650746",
+      "citacao": "Matriculou-se nos preparatórios de engenharia da Faculdade de Ciências da UC nos finais da década de 1940, dando nas vistas como cantor, viola e compositor amador"
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+      "doc": "gc-v:3743416012961650746",
+      "citacao": "Nos inícios da década de 1950, concretamente em 1952, o jovem Roxo Leão fez o que muitos estudantes de Coimbra matriculados em farmácia e engenharia faziam, transferiu-se para a Univ. do Porto (UP)."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+      "doc": "gc-v:3743416012961650746",
+      "citacao": "Com eles gravou Roxo Leão o EP Coimbra em Lourenço Marques (1961), tendo vocalizado o clássico Fado do Meu Menino."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "António José Roxo Leão",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "António José Roxo Leão nasceu em Moçambique em 08.10.1926."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Moçambique, 8 de outubro de 1926",
+      "data": "1926-10-08",
+      "local": "Moçambique",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "António José Roxo Leão nasceu em Moçambique em 08.10.1926."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Moçambique, 2015",
+      "data": "2015",
+      "local": "Moçambique",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "Faleceu em Moçambique no ano de 2015."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "Colégio de São Pedro (Coimbra, 1942-1943); preparatórios de engenharia na FC/UC; engenharia civil na Universidade do Porto (16.11.1955)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "Estabeleceu-se em Coimbra no ano letivo de 1942-1943, como aluno do Colégio de São Pedro"
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "Acabaria o curso de engenharia civil em 16.11.1955"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "cantor, viola e compositor amador",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "dando nas vistas como cantor, viola e compositor amador"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "EP «Coimbra em Lourenço Marques» (1961): canta o «Fado do Meu Menino»",
+      "data": "1961",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "Com eles gravou Roxo Leão o EP Coimbra em Lourenço Marques (1961), tendo vocalizado o clássico Fado do Meu Menino."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "música e letra de «O Belo é Obra de Deus»",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "O BELO É OBRA DE DEUS Música e letra de António José Roxo Leão"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "admite-se que tenha composto «O Belo é Obra de Deus» c. 1950-1951; segundo José Niza é a única composição reportada a Roxo Leão",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "admitindo-se que tenha composto nesse período o tema O BELO É OBRA DE DEUS (ca. 1950-1951)"
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2026/04/memoria-de-roxo-leao.html",
+          "doc": "gc-v:3743416012961650746",
+          "citacao": "a única composição reportada à responsabilidade de Roxo Leão é O Belo é obra de Deus."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "«O Belo é Obra de Deus», fado de Roxo Leão, cantado por Alcindo Costa na serenata de homenagem a Amália Rodrigues (1994)",
+      "data": "1994-06-30",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/12/alcino-costa-na-homenagem-amalia.html",
+          "doc": "gc-iii:5070085322211034755",
+          "citacao": "canta um fado de Roxo Leão, chamado \"O Belo é Obra de Deus\""
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

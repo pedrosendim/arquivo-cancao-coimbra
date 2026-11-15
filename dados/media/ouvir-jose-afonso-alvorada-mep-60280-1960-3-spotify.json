@@ -1,0 +1,23 @@
+{
+  "id": "ouvir-jose-afonso-alvorada-mep-60280-1960-3-spotify",
+  "tipo": "audio",
+  "plataforma": "spotify",
+  "url": "https://open.spotify.com/track/3Fz9apj36sTYBfZdOCG2cF",
+  "titulo": "Aquela Moça da Aldeia — José Afonso",
+  "data": "",
+  "pessoas": [
+    "jose-afonso"
+  ],
+  "obras": [
+    "aquela-moca-da-aldeia"
+  ],
+  "gravacao": "jose-afonso-alvorada-mep-60280-1960",
+  "fontes": [
+    {
+      "fonte": "spotify",
+      "url": "https://open.spotify.com/track/3Fz9apj36sTYBfZdOCG2cF"
+    }
+  ],
+  "nota": "Identificado pelo título na plataforma: faixa «Aquela Moça Da Aldeia» de José Afonso, do álbum «Barcos & Remos» (2023); não é o mesmo disco, e a plataforma não diz se é a mesma gravação.",
+  "estado_revisao": "rascunho"
+}

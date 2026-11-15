@@ -1,0 +1,91 @@
+{
+  "id": "steve-fernandes",
+  "tipo": "pessoa",
+  "nome": "Steve Fernandes",
+  "nomes_alternativos": [],
+  "papeis": [
+    "violista"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "viola no Grupo In Illo Tempore, Serenata da Festa das Latas (2014)",
+      "data": "2014",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/serenata-da-festa-das-latas-2014.html",
+          "doc": "gc-v:8526279570400192904",
+          "citacao": "Serenata da Festa das Latas, 2014. Grupo In Illo Tempore. Luís Silva toca \"Passatempo\" de Artur Paredes, acompanhado à guitarra por Manuel Coroa e à viola por Steve Fernandes."
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/antonio-marinheiro-de-carlos-paredes.html",
+          "doc": "gc-v:7780790517235084395",
+          "citacao": "\"António Marinheiro\" de Carlos Paredes, tocado por Manuel Coroa, na Serenata da Latada, 2014. Foi o grupo de Fado e Guitarra de Coimbra In illo Tempore. Acompanhou à viola, Steve Fernandes."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "corrigido num comentário: a viola não era João Luís Silva mas Steve Fernandes",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/serenata-da-festa-das-latas-2014.html#c4062444938019909761",
+          "doc": "gc-v:c4062444938019909761",
+          "citacao": "Apenas um reparo no que diz respeito à viola: não é João Luís Silva mas sim Steve Fernandes."
+        }
+      ],
+      "conflito": false,
+      "nota": "Comentário anónimo ao post (2014-11-01)."
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "membro_de",
+      "alvo": "grupo-in-illo-tempore",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/serenata-da-festa-das-latas-2014.html",
+          "doc": "gc-v:8526279570400192904",
+          "citacao": "Serenata da Festa das Latas, 2014. Grupo In Illo Tempore. Luís Silva toca \"Passatempo\" de Artur Paredes, acompanhado à guitarra por Manuel Coroa e à viola por Steve Fernandes."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "manuel-coroa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/antonio-marinheiro-de-carlos-paredes.html",
+          "doc": "gc-v:7780790517235084395",
+          "citacao": "\"António Marinheiro\" de Carlos Paredes, tocado por Manuel Coroa, na Serenata da Latada, 2014. Foi o grupo de Fado e Guitarra de Coimbra In illo Tempore. Acompanhou à viola, Steve Fernandes."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "luis-silva",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/serenata-da-festa-das-latas-2014.html",
+          "doc": "gc-v:8526279570400192904",
+          "citacao": "Serenata da Festa das Latas, 2014. Grupo In Illo Tempore. Luís Silva toca \"Passatempo\" de Artur Paredes, acompanhado à guitarra por Manuel Coroa e à viola por Steve Fernandes."
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

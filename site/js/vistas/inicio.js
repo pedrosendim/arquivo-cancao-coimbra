@@ -77,7 +77,7 @@ export async function inicio(el) {
       <button type="button" class="g-seguinte" id="g-seguinte" aria-label="Guitarra seguinte"><b aria-hidden="true">→</b><span id="g-n">1/${VARIANTES.length}</span></button>
       <button type="button" class="g-som" id="g-som" aria-pressed="false">Som desligado</button>
     </div>
-    <div class="g-acorde" hidden><button type="button" class="botao primario" id="g-tocar">Tocar o acorde</button><button type="button" class="botao" id="g-limpar">Tirar os dedos</button></div>
+    <div class="g-acorde" hidden><button type="button" class="botao primario" id="g-tocar">Tocar o acorde</button><button type="button" class="botao" id="g-limpar">Limpar</button></div>
 
     <section class="g-abertura" ${attrs({ 'data-y': 104, 'data-y-m': 194 })}>
       <div class="g-texto">
@@ -96,7 +96,7 @@ export async function inicio(el) {
       <ul class="g-oculto">${nomes.map((p) => html`<li><a href="#/pessoa/${p.id}">${p.nome}</a> ${vida(p)}</li>`)}</ul>
     </section>
     <section class="g-corpo" ${attrs({ 'data-y': 436, 'data-y-fim': 550 })}>
-      <p class="g-oculto">Guitarra de Coimbra: toque nos trastes para pôr os dedos e ouvir o acorde.</p>
+      <p class="g-oculto">Guitarra de Coimbra: toque nos trastes para pôr os dedos e ouvir o acorde; por cima da pestana, marca as ordens que não se tocam.</p>
     </section>
     <section class="g-mergulho" ${attrs({ 'data-y': 550 })}>
       <div class="g-dentro">

@@ -36,7 +36,7 @@ export function procurar(el, params) {
   let q = params.q || '';
   const abertos = new Set();
   el.innerHTML = html`<div class="conteudo estreito">
-    <header class="cabecalho"><p class="sobretitulo">Procurar</p><h1>Procurar no arquivo</h1>
+    <header class="cabecalho cabecalho-lista"><h1>Procurar no arquivo</h1>
       <p class="lead">Pessoas, grupos, obras, discos, instrumentos e os vídeos e áudios catalogados nas fichas — pelo nome ou
         por outro nome por que as fontes os referem, com as palavras por qualquer ordem.</p></header>
     <div class="barra-filtros" role="search"><input class="campo" type="search" id="q" value="${q}" autocomplete="off"

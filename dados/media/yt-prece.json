@@ -1,0 +1,30 @@
+{
+  "id": "yt-prece",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=zXGB2SElWIE",
+  "titulo": "Prece",
+  "data": "",
+  "pessoas": [
+    "adriano-correia-de-oliveira"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/zXGB2SElWIE/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=zXGB2SElWIE",
+      "doc": "youtube:w08728dd58a4ac1e3",
+      "citacao": "Prece"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=zXGB2SElWIE",
+      "doc": "youtube:w08728dd58a4ac1e3",
+      "citacao": "Adriano Correia De Oliveira"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Adriano Correia de Oliveira - Topic» a 2015-03-13. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

@@ -372,6 +372,11 @@
       ]
     }
   ],
-  "ligacoes": [],
+  "ligacoes": [
+    {
+      "rotulo": "Spotify",
+      "url": "https://open.spotify.com/artist/0BuxfavBFepSPETSA3R3wf"
+    }
+  ],
   "estado_revisao": "rascunho"
 }

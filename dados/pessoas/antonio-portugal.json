@@ -648,6 +648,11 @@
       ]
     }
   ],
-  "ligacoes": [],
+  "ligacoes": [
+    {
+      "rotulo": "Spotify",
+      "url": "https://open.spotify.com/artist/51vD2LPSC7dwlNqiR2GGzL"
+    }
+  ],
   "estado_revisao": "rascunho"
 }

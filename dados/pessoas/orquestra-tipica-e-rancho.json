@@ -86,6 +86,11 @@
   ],
   "relacoes": [],
   "imagens": [],
-  "ligacoes": [],
+  "ligacoes": [
+    {
+      "rotulo": "Spotify",
+      "url": "https://open.spotify.com/artist/7F2Zw8w3Yp2XsANDKSKKd7"
+    }
+  ],
   "estado_revisao": "rascunho"
 }

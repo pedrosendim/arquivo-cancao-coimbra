@@ -5,13 +5,27 @@
   "url": "https://www.youtube.com/watch?v=PYGEFp8ZI7o",
   "titulo": "Rainha Do Choupal — Ângelo Fernandes",
   "data": "",
-  "pessoas": [],
+  "pessoas": [
+    "angelo-fernandes"
+  ],
   "obras": [],
   "gravacao": "fados-de-coimbra-parlophone-8e-046-40169",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=PYGEFp8ZI7o"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PYGEFp8ZI7o",
+      "doc": "youtube:w0dbc7e06bed1e493",
+      "citacao": "Rainha do choupal"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PYGEFp8ZI7o",
+      "doc": "youtube:w0dbc7e06bed1e493",
+      "citacao": "Ângelo Fernandes"
     }
   ],
   "nota": "identificado pelo título na plataforma: «Rainha do choupal (canal «Angelo Fernandes - Topic»)»",

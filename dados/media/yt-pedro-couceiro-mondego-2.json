@@ -1,0 +1,33 @@
+{
+  "id": "yt-pedro-couceiro-mondego-2",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=avmM-lOMqGg",
+  "titulo": "Pedro Couceiro - Mondego",
+  "data": "",
+  "pessoas": [
+    "frias-goncalves",
+    "carlos-couceiro",
+    "francisco-de-vasconcelos",
+    "carlos-figueiredo"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/avmM-lOMqGg/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=avmM-lOMqGg",
+      "doc": "youtube:wad6de0722ca047e9",
+      "citacao": "Pedro Couceiro - Mondego"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=avmM-lOMqGg",
+      "doc": "youtube:wad6de0722ca047e9",
+      "citacao": "Pedro Couceiro, acompanhado pelas guitarras de Frias Gonçalves, Carlos Couceiro, Francisco Vasconcelos e pelas violas de Ferreira Alves e Carlos Figueiredo."
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «coimbra513» a 2011-12-15. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

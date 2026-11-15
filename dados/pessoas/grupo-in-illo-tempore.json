@@ -1,0 +1,94 @@
+{
+  "id": "grupo-in-illo-tempore",
+  "tipo": "grupo",
+  "nome": "In Illo Tempore",
+  "nomes_alternativos": [
+    "Grupo In Illo Tempore",
+    "grupo de Fado e Guitarra de Coimbra In illo Tempore",
+    "Grupo de fado “In Illo Tempore” da secção de fado da AAC"
+  ],
+  "papeis": [
+    "agrupamento"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-iv",
+      "url": "https://guitarrasdecoimbra2.blogspot.com/2012/04/na-proxima-semana-realizar-se-a-gala-de.html",
+      "doc": "gc-iv:1654247344404094838",
+      "citacao": "Na próxima semana realizar-se-á a Gala de Abertura com a participação dos grupos: Praxis Nova; Fernando Marques Ensemble; Sangue Novo; In Illo Tempore; Raposódia."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2014/03/u-c-e-s-p-c-o-d-e-s-b-e-r-e-i-n-i-c-i-t.html",
+      "doc": "gc-v:5903954775053400292",
+      "citacao": "Grupo de fado “In Illo Tempore” da secção de fado da AAC."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2014/11/serenata-da-festa-das-latas-2014.html",
+      "doc": "gc-v:8526279570400192904",
+      "citacao": "Serenata da Festa das Latas, 2014. Grupo In Illo Tempore. Luís Silva toca \"Passatempo\" de Artur Paredes, acompanhado à guitarra por Manuel Coroa e à viola por Steve Fernandes."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2014/11/antonio-marinheiro-de-carlos-paredes.html",
+      "doc": "gc-v:7780790517235084395",
+      "citacao": "\"António Marinheiro\" de Carlos Paredes, tocado por Manuel Coroa, na Serenata da Latada, 2014. Foi o grupo de Fado e Guitarra de Coimbra In illo Tempore. Acompanhou à viola, Steve Fernandes."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "atividade",
+      "valor": "grupo de fado da Secção de Fado da AAC",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/03/u-c-e-s-p-c-o-d-e-s-b-e-r-e-i-n-i-c-i-t.html",
+          "doc": "gc-v:5903954775053400292",
+          "citacao": "Grupo de fado “In Illo Tempore” da secção de fado da AAC."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "Gala de Abertura (abril de 2012), com Praxis Nova, Fernando Marques Ensemble, Sangue Novo e Raposódia",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2012/04/na-proxima-semana-realizar-se-a-gala-de.html",
+          "doc": "gc-iv:1654247344404094838",
+          "citacao": "Na próxima semana realizar-se-á a Gala de Abertura com a participação dos grupos: Praxis Nova; Fernando Marques Ensemble; Sangue Novo; In Illo Tempore; Raposódia."
+        }
+      ],
+      "conflito": false,
+      "nota": "Post de 3 de abril de 2012 (cartaz «Mês do Fado»)."
+    },
+    {
+      "campo": "atuacao",
+      "valor": "Serenata da Festa das Latas (Latada) de 2014: Luís Silva, Manuel Coroa e Steve Fernandes",
+      "data": "2014",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/serenata-da-festa-das-latas-2014.html",
+          "doc": "gc-v:8526279570400192904",
+          "citacao": "Serenata da Festa das Latas, 2014. Grupo In Illo Tempore. Luís Silva toca \"Passatempo\" de Artur Paredes, acompanhado à guitarra por Manuel Coroa e à viola por Steve Fernandes."
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/11/antonio-marinheiro-de-carlos-paredes.html",
+          "doc": "gc-v:7780790517235084395",
+          "citacao": "\"António Marinheiro\" de Carlos Paredes, tocado por Manuel Coroa, na Serenata da Latada, 2014. Foi o grupo de Fado e Guitarra de Coimbra In illo Tempore. Acompanhou à viola, Steve Fernandes."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

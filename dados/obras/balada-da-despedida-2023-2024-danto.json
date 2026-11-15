@@ -1,0 +1,64 @@
+{
+  "id": "balada-da-despedida-2023-2024-danto",
+  "titulo": "Balada da Despedida 2023/2024",
+  "titulos_alternativos": [],
+  "genero": "balada",
+  "musica": [
+    "grupo-de-fado-danto"
+  ],
+  "letra": [
+    "grupo-de-fado-danto"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra e Música: Grupo de Fado d'Anto",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=-TKeskbXh2c",
+          "doc": "youtube:wac72e5a6b67e7546",
+          "citacao": "Letra e Música: Grupo de Fado d'Anto"
+        },
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=lm8BzErDKzY",
+          "doc": "youtube:we617fd754db86d3b",
+          "citacao": "Letra e Música: Grupo de Fado d'Anto"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Balada da Despedida do ano letivo 2023/2024, de autoria do Grupo de Fado d'Anto, dedicada a todos os estudantes de Coimbra, em especial aos finalistas",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=lm8BzErDKzY",
+          "doc": "youtube:we617fd754db86d3b",
+          "citacao": "não podia faltar uma Balada da Despedida respetiva ao ano letivo 2023/2024. De autoria do Grupo de Fado d’Anto dedicamos esta Balada a todos os estudantes de Coimbra, em especial aos finalistas."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=-TKeskbXh2c",
+      "doc": "youtube:wac72e5a6b67e7546",
+      "citacao": "Balada da Despedida 2023/2024 | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lm8BzErDKzY",
+      "doc": "youtube:we617fd754db86d3b",
+      "citacao": "Balada da Despedida 2023/2024 | Grupo de Fado d'Anto | Serenata Monumental 2024"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

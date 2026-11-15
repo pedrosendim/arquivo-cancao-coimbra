@@ -6,7 +6,8 @@
   "titulo": "«À Meia Noite ao Luar» — Estudantina Universitária de Coimbra (CD-SF001); vídeo indicado no Discogs",
   "data": "",
   "pessoas": [
-    "estudantina-universitaria-de-coimbra"
+    "estudantina-universitaria-de-coimbra",
+    "seccao-de-fado-da-aac"
   ],
   "obras": [],
   "gravacao": "",
@@ -16,6 +17,30 @@
       "url": "https://www.discogs.com/release/7354811",
       "doc": "discogs:w06048f87c1b299e4",
       "citacao": "Vídeo: À Meia Noite ao Luar — https://www.youtube.com/watch?v=mx2yNUDz2e4"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=mx2yNUDz2e4",
+      "doc": "youtube:wd568f2f814544f28",
+      "citacao": "À Meia Noite ao Luar"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=mx2yNUDz2e4",
+      "doc": "youtube:wd568f2f814544f28",
+      "citacao": "Estudantina Universitária de Coimbra"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=mx2yNUDz2e4",
+      "doc": "youtube:wd568f2f814544f28",
+      "citacao": "Secção de Fado da Associação Académica de Coimbra"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=mx2yNUDz2e4",
+      "doc": "youtube:wd568f2f814544f28",
+      "citacao": "℗ Secção de Fado da Associação Académica de Coimbra"
     }
   ],
   "estado_revisao": "rascunho"

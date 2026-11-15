@@ -7,15 +7,57 @@
   "data": "",
   "pessoas": [
     "luiz-goes",
-    "coimbra-quintet"
+    "coimbra-quintet",
+    "antonio-portugal",
+    "jorge-godinho",
+    "manuel-pepe",
+    "levi-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "fado-da-despedida-luiz-goes"
+  ],
   "gravacao": "coimbra-quintet-philips-421078-be",
   "miniatura": "https://i.ytimg.com/vi/_EDXfOLQ9o0/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=_EDXfOLQ9o0"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_EDXfOLQ9o0",
+      "doc": "youtube:wd706aa0b470595ee",
+      "citacao": "Fado Triste - Luiz Goes e Coimbra Quintet"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_EDXfOLQ9o0",
+      "doc": "youtube:wd706aa0b470595ee",
+      "citacao": "Luiz Goes/Coimbra Quintet"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_EDXfOLQ9o0",
+      "doc": "youtube:wd706aa0b470595ee",
+      "citacao": "António Portugal/Jorge Godinho (gg)"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_EDXfOLQ9o0",
+      "doc": "youtube:wd706aa0b470595ee",
+      "citacao": "Manuel Pepe/Levy Baptista (vv)"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_EDXfOLQ9o0",
+      "doc": "youtube:wd706aa0b470595ee",
+      "citacao": "Arranjo de acompanhamento de António Portugal"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=_EDXfOLQ9o0",
+      "doc": "youtube:wd706aa0b470595ee",
+      "citacao": "Fado Triste [sic]=Fado da Despedida do5º Ano Jurídico de 1912"
     }
   ],
   "nota": "identificado pelo título na plataforma: vídeo «Fado Triste - Luiz Goes e Coimbra Quintet» (canal mnvesaust).",

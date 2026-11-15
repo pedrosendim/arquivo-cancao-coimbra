@@ -35,12 +35,12 @@ function avatar(p) {
 export function grupos(el, params) {
   const todos = E.base.pessoas.filter((p) => p.tipo === 'grupo');
   if (!todos.length) {
-    el.innerHTML = html`<div class="conteudo"><header class="cabecalho"><p class="sobretitulo">Estudar</p><h1>Grupos</h1></header>${vazioCurado('grupos')}</div>`.s;
+    el.innerHTML = html`<div class="conteudo"><header class="cabecalho cabecalho-lista"><h1>Grupos</h1></header>${vazioCurado('grupos')}</div>`.s;
     return;
   }
   let q = params.q || '';
   el.innerHTML = html`<div class="conteudo">
-    <header class="cabecalho"><p class="sobretitulo">Estudar</p><h1>Grupos</h1>
+    <header class="cabecalho cabecalho-lista"><h1>Grupos</h1>
       <p class="lead">Grupos de fado, quintetos, trios e conjuntos — com as formações que as fontes documentam.</p>
       ${editando() ? html`<p class="acoes-lista">${botaoNova('pessoas', true)}</p>` : ''}</header>
     <div class="barra-filtros"><input class="campo" type="search" id="q" placeholder="Grupo ou membro" aria-label="Procurar nos grupos" value="${q}"></div>

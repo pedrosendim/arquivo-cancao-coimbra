@@ -1,0 +1,32 @@
+{
+  "id": "yt-balada-do-outono",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=U89Fmh2CwOA",
+  "titulo": "Balada do Outono",
+  "data": "",
+  "pessoas": [
+    "jose-afonso"
+  ],
+  "obras": [
+    "balada-do-outono"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/U89Fmh2CwOA/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=U89Fmh2CwOA",
+      "doc": "youtube:w6f5d2ae807072626",
+      "citacao": "Balada do Outono"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=U89Fmh2CwOA",
+      "doc": "youtube:w6f5d2ae807072626",
+      "citacao": "José Afonso"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «José Afonso - Topic» a 2015-03-13. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

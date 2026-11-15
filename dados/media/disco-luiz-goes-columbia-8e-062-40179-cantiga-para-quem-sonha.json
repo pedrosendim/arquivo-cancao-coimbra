@@ -6,7 +6,8 @@
   "titulo": "«Cantiga Para Quem Sonha» — Luiz Goes, Canções de Amor e de Esperança (Columbia 8E 062 40179); vídeo indicado no Discogs: «Cantiga para quem sonha»",
   "data": "",
   "pessoas": [
-    "luiz-goes"
+    "luiz-goes",
+    "joao-gomes"
   ],
   "obras": [],
   "gravacao": "luiz-goes-columbia-8e-062-40179",
@@ -16,6 +17,24 @@
       "url": "https://www.discogs.com/release/5421739",
       "doc": "discogs:w416af803d3cb6287",
       "citacao": "Vídeo: Cantiga para quem sonha — https://www.youtube.com/watch?v=zFc5GYz5uSA"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=zFc5GYz5uSA",
+      "doc": "youtube:w7bcd4741c021f128",
+      "citacao": "Cantiga para quem sonha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=zFc5GYz5uSA",
+      "doc": "youtube:w7bcd4741c021f128",
+      "citacao": "Luiz Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=zFc5GYz5uSA",
+      "doc": "youtube:w7bcd4741c021f128",
+      "citacao": "Composer: João Gomes"
     }
   ],
   "estado_revisao": "rascunho"

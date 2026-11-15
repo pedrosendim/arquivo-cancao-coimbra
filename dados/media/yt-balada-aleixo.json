@@ -1,0 +1,44 @@
+{
+  "id": "yt-balada-aleixo",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=X1RZLdPlMFA",
+  "titulo": "Balada aleixo",
+  "data": "",
+  "pessoas": [
+    "jose-afonso"
+  ],
+  "obras": [
+    "balada-aleixo"
+  ],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/X1RZLdPlMFA/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=X1RZLdPlMFA",
+      "doc": "youtube:w4d528a9fdb963d17",
+      "citacao": "Balada aleixo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=X1RZLdPlMFA",
+      "doc": "youtube:w4d528a9fdb963d17",
+      "citacao": "José Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=X1RZLdPlMFA",
+      "doc": "youtube:w4d528a9fdb963d17",
+      "citacao": "Music: José Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=X1RZLdPlMFA",
+      "doc": "youtube:w4d528a9fdb963d17",
+      "citacao": "Composer: José Afonso"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «José Afonso - Topic» a 2014-11-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

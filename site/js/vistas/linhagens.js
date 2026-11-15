@@ -547,7 +547,7 @@ export async function linhagens(el, params) {
   const [anterior, seguinte] = sep === 'familias' ? ['Família anterior', 'Família seguinte'] : ['Escola anterior', 'Escola seguinte'];
 
   el.innerHTML = html`<div class="conteudo">
-    <header class="cabecalho"><p class="sobretitulo">Estudar</p><h1>Linhagens</h1>
+    <header class="cabecalho cabecalho-lista"><h1>Linhagens</h1>
       <p class="lead">${sep === 'familias'
         ? 'As famílias da Canção de Coimbra, cada uma com a sua árvore — pais, mães, cônjuges, irmãos e filhos que as fontes nomeiam —, pela ordem da história.'
         : 'Quem aprendeu com quem, separado pelo que se aprende: guitarra, viola, canto e construção de instrumentos.'}</p></header>

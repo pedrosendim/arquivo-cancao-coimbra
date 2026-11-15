@@ -1,0 +1,125 @@
+{
+  "id": "alberto-ribeiro",
+  "tipo": "pessoa",
+  "nome": "Alberto Ribeiro",
+  "nomes_alternativos": [
+    "Alberto Dias Ribeiro"
+  ],
+  "papeis": [
+    "cantor"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2015/04/coimbra-e-uma-licao-o-contributo-de.html",
+      "doc": "gc-v:4272066793662682997",
+      "citacao": "Cançonetista radiofónico e cinematográfico, fadista e actor, nasceu em Ermesinde, concelho de Valongo, a 29.02.1920 e faleceu em Lisboa a 26.06.2000."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/07/alberto-ribeiro-canta-feiticeira-de.html",
+      "doc": "gc-iii:880590275306632205",
+      "citacao": "Alberto Ribeiro canta \"Feiticeira\", de Ângelo Araújo, no filme Capas Negras."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2015/04/coimbra-e-uma-licao-o-contributo-de.html",
+      "doc": "gc-v:4272066793662682997",
+      "citacao": "Devemos considerar Alberto Ribeiro um intérprete da Canção de Coimbra? Em nossa opinião não, sendo mais correto estudar a sua produção e performance como um businessman ou um show man na Coimbralândia."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "Alberto Dias Ribeiro",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2015/04/coimbra-e-uma-licao-o-contributo-de.html",
+          "doc": "gc-v:4272066793662682997",
+          "citacao": "O CONTRIBUTO DE ALBERTO DIAS RIBEIRO (1920-2000)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Ermesinde, Valongo, 29 de fevereiro de 1920",
+      "data": "1920-02-29",
+      "local": "Ermesinde",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2015/04/coimbra-e-uma-licao-o-contributo-de.html",
+          "doc": "gc-v:4272066793662682997",
+          "citacao": "nasceu em Ermesinde, concelho de Valongo, a 29.02.1920"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Lisboa, 26 de junho de 2000",
+      "data": "2000-06-26",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2015/04/coimbra-e-uma-licao-o-contributo-de.html",
+          "doc": "gc-v:4272066793662682997",
+          "citacao": "faleceu em Lisboa a 26.06.2000"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "profissao",
+      "valor": "cançonetista radiofónico e cinematográfico, fadista e actor",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2015/04/coimbra-e-uma-licao-o-contributo-de.html",
+          "doc": "gc-v:4272066793662682997",
+          "citacao": "Cançonetista radiofónico e cinematográfico, fadista e actor"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "canta «Feiticeira», de Ângelo Araújo, no filme «Capas Negras»",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/alberto-ribeiro-canta-feiticeira-de.html",
+          "doc": "gc-iii:880590275306632205",
+          "citacao": "Alberto Ribeiro canta \"Feiticeira\", de Ângelo Araújo, no filme Capas Negras."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "o autor do estudo entende que não se deve considerar Alberto Ribeiro um intérprete da Canção de Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2015/04/coimbra-e-uma-licao-o-contributo-de.html",
+          "doc": "gc-v:4272066793662682997",
+          "citacao": "Devemos considerar Alberto Ribeiro um intérprete da Canção de Coimbra? Em nossa opinião não"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

@@ -6,9 +6,12 @@
   "titulo": "Projeto «Canções Pagãs» (2016): voz de Nuno Dias, piano de Luís Figueiredo (vídeo 1)",
   "data": "2016",
   "pessoas": [
-    "nuno-dias"
+    "nuno-dias",
+    "luiz-goes"
   ],
-  "obras": [],
+  "obras": [
+    "romagem-a-lapa"
+  ],
   "gravacao": "",
   "fontes": [
     {
@@ -16,6 +19,24 @@
       "url": "https://guitarradecoimbra4.blogspot.com/2021/05/cancoes-pagas-um-disco-gravado-por-nuno.html",
       "doc": "gc-v:617394938779813570",
       "citacao": "Vídeos do projeto CANÇÕES PAGÃS, voz de Nuno Dias, piano por Luís Figueiredo, 2016."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=227r6sXSNic",
+      "doc": "youtube:wa21afd8d11236ebf",
+      "citacao": "NUNO DIAS / LUÍS FIGUEIREDO - \"ROMAGEM À LAPA\" (DO DISCO \"CANÇÕES PAGÃS\")"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=227r6sXSNic",
+      "doc": "youtube:wa21afd8d11236ebf",
+      "citacao": "\"Romagem à Lapa\" (Leonel Neves / Luiz Goes) do disco \"Canções Pagãs\" (Nuno Dias / Luís Figueiredo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=227r6sXSNic",
+      "doc": "youtube:wa21afd8d11236ebf",
+      "citacao": "Nuno Dias (voz)"
     }
   ],
   "estado_revisao": "rascunho"

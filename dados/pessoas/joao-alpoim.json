@@ -1,0 +1,181 @@
+{
+  "id": "joao-alpoim",
+  "tipo": "pessoa",
+  "nome": "João Alpoim",
+  "nomes_alternativos": [
+    "João Kopke Mimoso de Barros Alpoim"
+  ],
+  "papeis": [
+    "violista"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/02/joao-alpoim.html",
+      "doc": "gc-v:1933247261003629129",
+      "citacao": "Faz hoje 82 anos, 15 de Fevereiro de 2013, que nasceu em Meadela, Viana do Castelo, JOÃO KOPKE MIMOSO DE BARROS ALPOIM. Faleceu em Lisboa, a 15 de Junho de 2011."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/02/joao-alpoim.html",
+      "doc": "gc-v:1933247261003629129",
+      "citacao": "João Alpoim, acaba os estudos secundários matricula-se na Universidade de Coimbra, a 5 de Setembro de 1952, onde realiza os preparatórios de engenharia."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/02/joao-alpoim.html",
+      "doc": "gc-v:1933247261003629129",
+      "citacao": "Em Coimbra, fez parte do Teatro dos Estudantes da Universidade de Coimbra, TEUC, nos anos de 1952 a 1957"
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/02/joao-alpoim.html",
+      "doc": "gc-v:1933247261003629129",
+      "citacao": "um dia é convidado pelo seu companheiro na AAECL, Dr. António Toscano, para se juntar ao Grupo de Fados e Guitarradas de Coimbra “Porta Férrea”, no qual se conservou alguns anos. Posteriormente, transitou para o Grupo de Fados e Guitarradas de Coimbra “Serenata de Coimbra”"
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/05/fernando-rolim-que-vai-ser-homenageado.html",
+      "doc": "gc-iii:2466497382734319595",
+      "citacao": "Aqui apresenta-se no programa televisivo de José Mesquita, Canção de Coimbra - Anos 80, de 1989, acompanhado por Francisco Vasconcelos (g), Alcindo Costa (g), João Alpoim (v) e Álvaro Bandeira (v)."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "João Kopke Mimoso de Barros Alpoim",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/joao-alpoim.html",
+          "doc": "gc-v:1933247261003629129",
+          "citacao": "JOÃO KOPKE MIMOSO DE BARROS ALPOIM"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Meadela, Viana do Castelo, 15 de fevereiro de 1931",
+      "data": "1931-02-15",
+      "local": "Meadela, Viana do Castelo",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/paradela-de-oliveira-e-joao-alpoim.html",
+          "doc": "gc-v:5687414461729417862",
+          "citacao": "neste dia 15 de Fevereiro de 1931, nasceu JOÃO ALPOIM em Meadela, concelho e distrito de Viana do Castelo."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Lisboa, 15 de junho de 2011",
+      "data": "2011-06-15",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/joao-alpoim.html",
+          "doc": "gc-v:1933247261003629129",
+          "citacao": "Faleceu em Lisboa, a 15 de Junho de 2011."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "na sua residência em Alfragide (Amadora), 15 de junho de 2011",
+      "data": "2011-06-15",
+      "local": "Alfragide (Amadora)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/paradela-de-oliveira-e-joao-alpoim.html",
+          "doc": "gc-v:5687414461729417862",
+          "citacao": "Faleceu na sua residência em Alfragide (Amadora), a 15 de Junho de 2011."
+        }
+      ],
+      "conflito": false,
+      "nota": "O post de 2013 diz «Faleceu em Lisboa» no início e «faleceu na sua casa de Alfragide, Amadora» no fim; regista-se o local de cada formulação."
+    },
+    {
+      "campo": "formacao",
+      "valor": "preparatórios de engenharia na UC (1952); licenciatura em Engenharia Mecânica no Porto (1960)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/joao-alpoim.html",
+          "doc": "gc-v:1933247261003629129",
+          "citacao": "matricula-se na Universidade de Coimbra, a 5 de Setembro de 1952, onde realiza os preparatórios de engenharia. Segue depois para a Faculdade de Engenharia do Porto, onde se vem a licenciar em Engenharia Mecânica, no ano de 1960."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "viola no programa «Canção de Coimbra - Anos 80», de José Mesquita (1989)",
+      "data": "1989",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/05/fernando-rolim-que-vai-ser-homenageado.html",
+          "doc": "gc-iii:2466497382734319595",
+          "citacao": "Aqui apresenta-se no programa televisivo de José Mesquita, Canção de Coimbra - Anos 80, de 1989, acompanhado por Francisco Vasconcelos (g), Alcindo Costa (g), João Alpoim (v) e Álvaro Bandeira (v)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "LP «De Coimbra para a UNICEF», Videofono, com o Grupo «Serenata de Coimbra»",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/joao-alpoim.html",
+          "doc": "gc-v:1933247261003629129",
+          "citacao": "tendo participado na gravação do fonograma de canções e guitarradas de Coimbra, LP “De Coimbra para a UNICEF”, etiqueta Videofono, VCD, saído em 1997."
+        }
+      ],
+      "conflito": false,
+      "nota": "O post diz «saído em 1997»."
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "membro_de",
+      "alvo": "grupo-serenata-de-coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/joao-alpoim.html",
+          "doc": "gc-v:1933247261003629129",
+          "citacao": "Posteriormente, transitou para o Grupo de Fados e Guitarradas de Coimbra “Serenata de Coimbra”"
+        }
+      ],
+      "nota": "Antes esteve alguns anos no Grupo «Porta Férrea» (sem ficha)."
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "fernando-rolim",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/05/fernando-rolim-que-vai-ser-homenageado.html",
+          "doc": "gc-iii:2466497382734319595",
+          "citacao": "Aqui apresenta-se no programa televisivo de José Mesquita, Canção de Coimbra - Anos 80, de 1989, acompanhado por Francisco Vasconcelos (g), Alcindo Costa (g), João Alpoim (v) e Álvaro Bandeira (v)."
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

@@ -6,7 +6,9 @@
   "titulo": "Balada da Nostalgia | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda"
   ],
   "obras": [
     "balada-da-nostalgia-vasco-rodrigues"
@@ -17,6 +19,30 @@
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=gBDK8imUJQg"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gBDK8imUJQg",
+      "doc": "youtube:w73a9661e818eeb96",
+      "citacao": "Balada da Nostalgia | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gBDK8imUJQg",
+      "doc": "youtube:w73a9661e818eeb96",
+      "citacao": "Letra e Música: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gBDK8imUJQg",
+      "doc": "youtube:w73a9661e818eeb96",
+      "citacao": "Voz: Pedro Sendim Miranda"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gBDK8imUJQg",
+      "doc": "youtube:w73a9661e818eeb96",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada da Nostalgia | Novos Vinte». O título não nomeia os intérpretes.",

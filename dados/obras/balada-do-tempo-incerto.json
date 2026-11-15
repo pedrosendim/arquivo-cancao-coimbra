@@ -1,0 +1,34 @@
+{
+  "id": "balada-do-tempo-incerto",
+  "titulo": "Balada do Tempo Incerto",
+  "titulos_alternativos": [],
+  "genero": "balada",
+  "musica": [],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: Diogo Mendes",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=O2BtNA1HnV4",
+          "doc": "youtube:wdd8ec1f1a81d44db",
+          "citacao": "Música: Diogo Mendes"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=O2BtNA1HnV4",
+      "doc": "youtube:wdd8ec1f1a81d44db",
+      "citacao": "Balada do Tempo Incerto - Diogo Mendes | Novos Vinte"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

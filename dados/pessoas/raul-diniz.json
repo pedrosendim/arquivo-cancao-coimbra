@@ -1,0 +1,137 @@
+{
+  "id": "raul-diniz",
+  "tipo": "pessoa",
+  "nome": "Raúl Diniz",
+  "nomes_alternativos": [
+    "Raul Diniz",
+    "Raúl Dinis",
+    "Raul Dinis"
+  ],
+  "papeis": [
+    "cantor"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/06/convvio-nas-instalaes-da-associao.html",
+      "doc": "gc-i:111832641429669690",
+      "citacao": "Convívio nas instalações da Associação Académica de Coimbra, em 1987. Raúl Diniz canta acompanhado por José Manuel Dourado, António Ralha e Jorge Gomes."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/05/antigos-orfeonistas-na-fri_111634241657075823.html",
+      "doc": "gc-i:111634241657075823",
+      "citacao": "Antigos Orfeonistas na África do Sul em 1989. Octávio Sérgio à guitarra, Mário de Castro à viola e a cantar Raúl Diniz."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "do curso de Medicina de Mário Pombo; «Raul Diniz (1936 - 2001)»",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "Do seu curso de Medicina, foram os de mais destaque, Barros Madeira (n. 1934), Jorge Tuna (n. 1937), Raul Diniz (1936 - 2001)."
+        }
+      ],
+      "conflito": false,
+      "nota": "Datas de nascimento e morte (1936 - 2001) dadas entre parênteses na biografia de Mário Pombo."
+    },
+    {
+      "campo": "nascimento",
+      "valor": "1936",
+      "data": "1936",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "Raul Diniz (1936 - 2001)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "2001",
+      "data": "2001",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/mario-pombo.html",
+          "doc": "gc-v:1975881522367109944",
+          "citacao": "Raul Diniz (1936 - 2001)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "canta acompanhado por José Manuel Dourado, António Ralha e Jorge Gomes, Associação Académica de Coimbra (1987)",
+      "data": "1987",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/06/convvio-nas-instalaes-da-associao.html",
+          "doc": "gc-i:111832641429669690",
+          "citacao": "Convívio nas instalações da Associação Académica de Coimbra, em 1987. Raúl Diniz canta acompanhado por José Manuel Dourado, António Ralha e Jorge Gomes."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "Antigos Orfeonistas na África do Sul (1989)",
+      "data": "1989",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/05/antigos-orfeonistas-na-fri_111634241657075823.html",
+          "doc": "gc-i:111634241657075823",
+          "citacao": "Antigos Orfeonistas na África do Sul em 1989. Octávio Sérgio à guitarra, Mário de Castro à viola e a cantar Raúl Diniz."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "cantor no convívio do Curso Médico 54/61, Castelo Branco, 10 de junho de 1999",
+      "data": "1999-06-10",
+      "local": "Castelo Branco",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/04/blog-post.html",
+          "doc": "gc-iii:1434921479156920076",
+          "citacao": "Convívio do Curso Médico - 54/61, em Castelo Branco, no dia 10 de Junho de 1999, com Octávio Sérgio (g), Manuel Mora (g), Manuel Dourado (v), Barros Madeira (c), Raúl Diniz (c) e Mário Pombo (c)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "grafado «Raul Dinis»: reunião do Curso de Medicina de Barros Madeira, Raul Dinis e Mário Pombo",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/01/reuniao-do-curso-de-medicina-de-barros.html",
+          "doc": "gc-v:7054424866607071916",
+          "citacao": "Reunião do Curso de Medicina de Barros Madeira, Raul Dinis e Mário Pombo."
+        }
+      ],
+      "conflito": false,
+      "nota": "As grafias «Raúl Dinis»/«Raul Dinis» aparecem noutros posts (ex.: «Ensaio em casa do Manuel Dourado para o disco do Raúl Dinis»). Juntam-se aqui porque a biografia de Mário Pombo põe Raul Diniz no mesmo curso de Medicina; o editor deve confirmar."
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

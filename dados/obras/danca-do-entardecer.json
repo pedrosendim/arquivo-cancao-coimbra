@@ -1,0 +1,36 @@
+{
+  "id": "danca-do-entardecer",
+  "titulo": "Dança do Entardecer",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "francisco-zagalo"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Composição: Francisco Zagalo",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=mzIqF_QYxbc",
+          "doc": "youtube:w2f6083284f682828",
+          "citacao": "Composição: Francisco Zagalo"
+        }
+      ],
+      "conflito": false,
+      "nota": "A descrição diz «Composição»; registou-se em «música»."
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=mzIqF_QYxbc",
+      "doc": "youtube:w2f6083284f682828",
+      "citacao": "Dança do Entardecer - Grupo de Fado MAIO | Serenata Monumental 2022"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

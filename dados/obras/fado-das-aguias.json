@@ -181,6 +181,22 @@
       ],
       "conflito": false,
       "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Na descrição do vídeo «Fado das Águias + Balada de Coimbra» (Grupo de Fado d'Anto): letra, 1.ª quadra de Camilo Castelo Branco e 2.ª de Fernando Lemos Quintela; música de A. Dias da Costa",
+      "data": "",
+      "local": "",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=70GX_WR4JqM",
+          "doc": "youtube:w8211970506906178",
+          "citacao": "Letra: A 1ª quadra é da autoria de Camilo Castelo Branco e a 2ª quadra de Fernando Lemos Quintela\nMúsica: A. Dias da Costa"
+        }
+      ],
+      "conflito": true,
+      "nota": "O vídeo junta duas peças (Fado das Águias e Balada de Coimbra) e a descrição não diz a qual se referem os créditos."
     }
   ],
   "fontes": [

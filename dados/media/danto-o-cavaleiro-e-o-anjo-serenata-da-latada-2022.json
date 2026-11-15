@@ -6,15 +6,37 @@
   "titulo": "O Cavaleiro e O Anjo | Grupo de Fado d'Anto | Serenata da Latada 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "vasco-rodrigues",
+    "pedro-sendim-miranda"
   ],
-  "obras": [],
+  "obras": [
+    "o-cavaleiro-e-o-anjo"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/0BCLAvv3PqY/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=0BCLAvv3PqY"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=0BCLAvv3PqY",
+      "doc": "youtube:wff9a0f453ded70c1",
+      "citacao": "O Cavaleiro e O Anjo | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=0BCLAvv3PqY",
+      "doc": "youtube:wff9a0f453ded70c1",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=0BCLAvv3PqY",
+      "doc": "youtube:wff9a0f453ded70c1",
+      "citacao": "Voz: Pedro Sendim"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «O Cavaleiro e O Anjo | Grupo de Fado d'Anto | Serenata da Latada 2022».",

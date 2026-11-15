@@ -1,0 +1,50 @@
+{
+  "id": "notas-poeticas",
+  "titulo": "Notas Poéticas",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "francisco-zagalo"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Composição: Francisco Zagalo",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=hDGTo-dWpWs",
+          "doc": "youtube:w041f9ce8731679a0",
+          "citacao": "Composição: Francisco Zagalo"
+        }
+      ],
+      "conflito": false,
+      "nota": "A descrição diz «Composição»; registou-se em «música»."
+    },
+    {
+      "campo": "outro",
+      "valor": "Uma das três pequenas peças compostas para celebrar «A Guitarra e a Poesia», com arranjos à viola de Simão Mota, gravadas ao vivo na Casa da Cidadania da Língua",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=hDGTo-dWpWs",
+          "doc": "youtube:w041f9ce8731679a0",
+          "citacao": "A Guitarra e a Poesia | Notas Poéticas ... Para a celebrar, compus três pequenas peças, ajudado pelos arranjos à viola de Simão Mota, que gravámos ao vivo na Casa da Cidadania da Língua"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=hDGTo-dWpWs",
+      "doc": "youtube:w041f9ce8731679a0",
+      "citacao": "A Guitarra e a Poesia | Notas Poéticas"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

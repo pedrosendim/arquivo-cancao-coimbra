@@ -1,0 +1,72 @@
+{
+  "id": "cancao-do-trovador",
+  "titulo": "Canção do Trovador",
+  "titulos_alternativos": [],
+  "genero": "cancao",
+  "musica": [
+    "antonio-portugal"
+  ],
+  "letra": [
+    "manuel-alegre-de-melo-duarte"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra: Manuel Alegre",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=lvetlcXCI5U",
+          "doc": "youtube:wc94a91abb74d1c13",
+          "citacao": "Letra: Manuel Alegre"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Música: António Portugal",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=lvetlcXCI5U",
+          "doc": "youtube:wc94a91abb74d1c13",
+          "citacao": "Música: António Portugal"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Autores: Manuel Alegre e António Portugal",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=sEqFOV1PF_g",
+          "doc": "youtube:w82bbd7d551aa89da",
+          "citacao": "Canção do Trovador ... Autores: Manuel Alegre e António Portugal"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lvetlcXCI5U",
+      "doc": "youtube:wc94a91abb74d1c13",
+      "citacao": "Canção do Trovador | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=sEqFOV1PF_g",
+      "doc": "youtube:w82bbd7d551aa89da",
+      "citacao": "Coimbra - Anos 70 ... Canção do Trovador"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

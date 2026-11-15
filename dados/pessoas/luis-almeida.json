@@ -1,0 +1,51 @@
+{
+  "id": "luis-almeida",
+  "tipo": "pessoa",
+  "nome": "Luís Almeida",
+  "nomes_alternativos": [],
+  "papeis": [
+    "guitarrista"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "guitarra no programa «Cantos e Contos de Coimbra», de Sansão Coelho (1982)",
+      "data": "1982",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/joao-farinha-canta-menina-e-moca-no.html",
+          "doc": "gc-iii:2422315835785260524",
+          "citacao": "João Farinha canta \"Menina e Moça\", no programa Cantos e Contos de Coimbra, de Sansão Coelho, do ano de 1982, acompanhado por Hermínio Menino e Luís Almeida em guitarra, Carlos Martins e Zeni Almeida em viola."
+        },
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/jose-leitao-canta-la-longe-no-programa.html",
+          "doc": "gc-iii:9211611239039810933",
+          "citacao": "José Leitão canta \"Lá Longe\", no programa televisivo de Sansão Coelho, Cantos e Contos de Coimbra, de 1982, acompanhado por Hermínio Menino e Luís Almeida em guitarra, Carlos Martins e Zeni Almeida em viola."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "acompanhou",
+      "alvo": "jose-leitao",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/jose-leitao-canta-la-longe-no-programa.html",
+          "doc": "gc-iii:9211611239039810933",
+          "citacao": "José Leitão canta \"Lá Longe\", no programa televisivo de Sansão Coelho, Cantos e Contos de Coimbra, de 1982, acompanhado por Hermínio Menino e Luís Almeida em guitarra, Carlos Martins e Zeni Almeida em viola."
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

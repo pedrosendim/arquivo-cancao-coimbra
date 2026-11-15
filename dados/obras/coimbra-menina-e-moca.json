@@ -1,0 +1,71 @@
+{
+  "id": "coimbra-menina-e-moca",
+  "titulo": "Coimbra Menina e Moça",
+  "titulos_alternativos": [
+    "Balada de Despedida do V Ano Médico de 1919/1920",
+    "Menina e Moça"
+  ],
+  "genero": "balada",
+  "musica": [],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Balada de Despedida do V Ano Médico de 1919/1920",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=KIeWKS_yJLI",
+          "doc": "youtube:w26b053334304281b",
+          "citacao": "Coimbra Menina e Moça | Estrelas ao Sábado ... Balada de Despedida do V Ano Médico de 1919/1920"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Letra: 1.ª quadra Américo Pinto; 2.ª quadra popular",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=KIeWKS_yJLI",
+          "doc": "youtube:w26b053334304281b",
+          "citacao": "Letra: 1.ª quadra Américo Pinto; 2.ª quadra popular"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Música: Fausto Frazão",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=KIeWKS_yJLI",
+          "doc": "youtube:w26b053334304281b",
+          "citacao": "Música: Fausto Frazão"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=KIeWKS_yJLI",
+      "doc": "youtube:w26b053334304281b",
+      "citacao": "Coimbra Menina e Moça | Estrelas ao Sábado"
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/07/joao-farinha-canta-menina-e-moca-no.html",
+      "doc": "gc-iii:2422315835785260524",
+      "citacao": "João Farinha canta \"Menina e Moça\", no programa Cantos e Contos de Coimbra, de Sansão Coelho, do ano de 1982, acompanhado por Hermínio Menino e Luís Almeida em guitarra, Carlos Martins e Zeni Almeida em viola."
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

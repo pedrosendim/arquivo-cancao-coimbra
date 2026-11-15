@@ -1,0 +1,516 @@
+{
+  "id": "frias-goncalves",
+  "tipo": "pessoa",
+  "nome": "Frias Gonçalves",
+  "nomes_alternativos": [
+    "Fernando Manuel Frias Gonçalves",
+    "Fernando Frias Gonçalves"
+  ],
+  "papeis": [
+    "guitarrista",
+    "violista",
+    "compositor",
+    "colecionador"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+      "doc": "gc-i:111282593343741159",
+      "citacao": "Frias Gonçalves, de nome Fernando Manuel Frias Gonçalves, é natural de Coimbra, freguesia de Sé Nova, onde nasceu a 27 de Abril de 1942."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+      "doc": "gc-i:111282593343741159",
+      "citacao": "Começou a aprender guitarra por si em 1958, mas a dedilhação foi-lhe ensinada pelo malogrado Victor do Carmo."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+      "doc": "gc-i:111282593343741159",
+      "citacao": "Em 1963 abandonou a guitarra, para cumprir o serviço militar de onde voltou em 1967, radicando-se em Lisboa como Técnico de Electrónica na TAP, recomeçando a tocar em 1974."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/07/frias-goncalves-interpreta-variacoes-em.html",
+      "doc": "gc-iii:1452164825228615499",
+      "citacao": "Frias Gonçalves interpreta \"Variações em Ré menor\" de Artur Paredes, no Castelo de S. Jorge, em 1980, acompanhado por Carlos Couceiro e Francisco Vasconcelos em guitarra, Carlos Figueiredo e Ferreira Alves em viola."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+      "doc": "gc-i:111282593343741159",
+      "citacao": "Após a sua reforma foi viver para os arredores da Figueira da Foz, onde construiu um Estúdio amador para fazer os seus trabalhos musicais."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2016/04/ja-conhece-o-sitio-guitarradas-de.html",
+      "doc": "gc-v:4766172212105888555",
+      "citacao": "Guitarradas de Coimbra por Frias Gonçalves é um repositório eletrónico criado pelo guitarrista Fernando Frias Gonçalves (n. 1942, Coimbra), há cerca de dez anos em linha, que procede à recolha, divulgação e reconstituição de repertório estudantil e popular de guitarra de Coimbra."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2016/06/aproveitamos-para-comunicar-o.html",
+      "doc": "gc-v:3033201533438227396",
+      "citacao": "Comunicamos o falecimento do guitarrista Fernando Frias Gonçalves (1942-2016) em Lisboa nesta 4.ª feira, 29 de junho de 2016."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "Fernando Manuel Frias Gonçalves",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Frias Gonçalves, de nome Fernando Manuel Frias Gonçalves"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Coimbra, freguesia de Sé Nova, 27 de abril de 1942",
+      "data": "1942-04-27",
+      "local": "Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "é natural de Coimbra, freguesia de Sé Nova, onde nasceu a 27 de Abril de 1942"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Lisboa, 29 de junho de 2016",
+      "data": "2016-06-29",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/06/aproveitamos-para-comunicar-o.html",
+          "doc": "gc-v:3033201533438227396",
+          "citacao": "Comunicamos o falecimento do guitarrista Fernando Frias Gonçalves (1942-2016) em Lisboa nesta 4.ª feira, 29 de junho de 2016."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "frequentou o Liceu D. João III; começou a aprender guitarra por si em 1958; a dedilhação foi-lhe ensinada por Victor do Carmo",
+      "data": "1958",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Frequentou o Liceu D. João III, acabando por desistir de estudar. Começou a aprender guitarra por si em 1958, mas a dedilhação foi-lhe ensinada pelo malogrado Victor do Carmo."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "primeiros ensinamentos junto da família Rodrigues da Silva",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/06/aproveitamos-para-comunicar-o.html",
+          "doc": "gc-v:3033201533438227396",
+          "citacao": "Como cultor apaixonado desde os anos em que recebeu os primeiros ensinamentos junto da família Rodrigues da Silva."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "profissao",
+      "valor": "Técnico de Electrónica na TAP, em Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "radicando-se em Lisboa como Técnico de Electrónica na TAP"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "viola de acompanhamento; executante de guitarra de Coimbra; autor de duas composições vocais inéditas; estudioso e divulgador de repertório raro",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/06/aproveitamos-para-comunicar-o.html",
+          "doc": "gc-v:3033201533438227396",
+          "citacao": "- viola de acompanhamento -executante de guitarra de Coimbra -autor de duas composições vocais inéditas -estudioso e divulgador de repertório de gC raro ou em risco de desaparecimento"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "guitarra elétrica no Conjunto Académico de Nelson Martins",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/06/aproveitamos-para-comunicar-o.html",
+          "doc": "gc-v:3033201533438227396",
+          "citacao": "-executante de guitarra elétrica no Conjunto Académico de Nelson Martins"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "guitarra no «Grupo de Fados de Coimbra TAP», Recife, Brasil (1980)",
+      "data": "1980",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/grupo-de-fados-de-coimbra-tap.html",
+          "doc": "gc-i:111404528674354432",
+          "citacao": "\"Grupo de Fados de Coimbra TAP\". Recife - Brasil, 1980. Carlos Vieira (viola) e Frias Gonçalves (guitarra)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "Castelo de S. Jorge (1980): «Variações em Ré menor» de Artur Paredes",
+      "data": "1980",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/frias-goncalves-interpreta-variacoes-em.html",
+          "doc": "gc-iii:1452164825228615499",
+          "citacao": "Frias Gonçalves interpreta \"Variações em Ré menor\" de Artur Paredes, no Castelo de S. Jorge, em 1980"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "gravou (não oficialmente) 13 obras de sua autoria, 17 guitarradas inéditas e 8 guitarradas desaparecidas dos discos de 78 rpm",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Até agora gravou (não oficialmente), 13 obras de sua autoria, 17 Guitarradas inéditas (RARIDADES) e 8 guitarradas desaparecidas dos discos de 78 Rpm (SALVANDO OS 78/Rpm)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "publicacao",
+      "valor": "sítio «Guitarradas de Coimbra por Frias Gonçalves» (recolha, divulgação e reconstituição de repertório de guitarra de Coimbra)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2016/04/ja-conhece-o-sitio-guitarradas-de.html",
+          "doc": "gc-v:4766172212105888555",
+          "citacao": "Guitarradas de Coimbra por Frias Gonçalves é um repositório eletrónico criado pelo guitarrista Fernando Frias Gonçalves (n. 1942, Coimbra)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "digressões pelo Canadá, E.U.A., Brasil, Venezuela, Açores e Madeira",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Fez digressões artísticas pelo Canadá, U.S.A., Brasil, Venezuela, Açores e Madeira."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "grande amigo de Artur Paredes",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Foi também um grande amigo do Mago da Guitarra de Coimbra, ARTUR PAREDES."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "acompanhou",
+      "alvo": "fernando-machado-soares",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/09/fernando-machado-soares-canta-se-velha.html",
+          "doc": "gc-iii:574318161160000432",
+          "citacao": "Fernando Machado Soares canta \"Sé Velha\", no Castelo de S Jorge, em 1980, acompanhado à guitarra por Frias Gonçalves"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "pedro-ramalho",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/10/pedro-ramalho-canta-rua-larga-no.html",
+          "doc": "gc-iii:74560224313460528",
+          "citacao": "Pedro Ramalho canta \"Rua Larga\", no Castelo de S. Jorge, em 1980, acompanhado por Frias Gonçalves"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "antonio-ralha",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Em Coimbra tocou com os guitarristas Victor do Carmo, Assis e Santos, Manuel Pais, António Ralha, Jorge Gomes, Octávio Sérgio, Fernando Monteiro, José Paulo e Jorge Godinho"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "jorge-gomes",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Em Coimbra tocou com os guitarristas Victor do Carmo, Assis e Santos, Manuel Pais, António Ralha, Jorge Gomes, Octávio Sérgio, Fernando Monteiro, José Paulo e Jorge Godinho"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "octavio-sergio",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Em Coimbra tocou com os guitarristas Victor do Carmo, Assis e Santos, Manuel Pais, António Ralha, Jorge Gomes, Octávio Sérgio, Fernando Monteiro, José Paulo e Jorge Godinho"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "jorge-godinho",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Em Coimbra tocou com os guitarristas Victor do Carmo, Assis e Santos, Manuel Pais, António Ralha, Jorge Gomes, Octávio Sérgio, Fernando Monteiro, José Paulo e Jorge Godinho"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "jorge-cravo",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "com os cantores Fernando Hermida, José Manuel dos Santos, Raul Dinis, Jorge Cravo e Joaquim Leitão; com os violas Rui Nazaré, Manuel Dourado, Horácio Leitão, Jorge Tito, Custódio Moreirinhas, João Reis, Rui Pato e Paulo Alão"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "manuel-dourado",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "com os cantores Fernando Hermida, José Manuel dos Santos, Raul Dinis, Jorge Cravo e Joaquim Leitão; com os violas Rui Nazaré, Manuel Dourado, Horácio Leitão, Jorge Tito, Custódio Moreirinhas, João Reis, Rui Pato e Paulo Alão"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "rui-pato",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "com os cantores Fernando Hermida, José Manuel dos Santos, Raul Dinis, Jorge Cravo e Joaquim Leitão; com os violas Rui Nazaré, Manuel Dourado, Horácio Leitão, Jorge Tito, Custódio Moreirinhas, João Reis, Rui Pato e Paulo Alão"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "carlos-couceiro",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Em Lisboa tocou com os guitarristas Carlos Couceiro, Teotónio Xavier, Francisco Vasconcelos, João Bagão, Alexandre Bateiras, José Rodrigues e Silva Ramos"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "teotonio-xavier",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Em Lisboa tocou com os guitarristas Carlos Couceiro, Teotónio Xavier, Francisco Vasconcelos, João Bagão, Alexandre Bateiras, José Rodrigues e Silva Ramos"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "francisco-de-vasconcelos",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Em Lisboa tocou com os guitarristas Carlos Couceiro, Teotónio Xavier, Francisco Vasconcelos, João Bagão, Alexandre Bateiras, José Rodrigues e Silva Ramos"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "joao-bagao",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Em Lisboa tocou com os guitarristas Carlos Couceiro, Teotónio Xavier, Francisco Vasconcelos, João Bagão, Alexandre Bateiras, José Rodrigues e Silva Ramos"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "alexandre-bateiras",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "Em Lisboa tocou com os guitarristas Carlos Couceiro, Teotónio Xavier, Francisco Vasconcelos, João Bagão, Alexandre Bateiras, José Rodrigues e Silva Ramos"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "carlos-figueiredo",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "com os violas Rodrigues Pereira, Rodrigues Rocha, José Tito, Carlos de Figueiredo, Levy Baptista, Durval Moreirinhas, Ferreira Alves e Carlos Vieira (TAP)"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "durval-moreirinhas",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "com os violas Rodrigues Pereira, Rodrigues Rocha, José Tito, Carlos de Figueiredo, Levy Baptista, Durval Moreirinhas, Ferreira Alves e Carlos Vieira (TAP)"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "tito-costa-santos",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "com os cantores Sutil Roque, Luís Goes, Augusto Camacho, Anarolino Fernandes, António Bernardino, Manuel Branquinho, Damas Mora, Carlos Carranca, José Henrique Dias (bicho cantor), António Mário (TAP), João Tomé, Tito Costa Santos, Fernando Marcelino (TAP), Arménio Santos, Machado Soares, Joaquim Matos, Victor Nunes, Pedro Ramalho, Pedro Couceiro e Alexandre Herculano"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "tocou_com",
+      "alvo": "alexandre-herculano",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/biografia-de-frias-gonalves-frias.html",
+          "doc": "gc-i:111282593343741159",
+          "citacao": "com os cantores Sutil Roque, Luís Goes, Augusto Camacho, Anarolino Fernandes, António Bernardino, Manuel Branquinho, Damas Mora, Carlos Carranca, José Henrique Dias (bicho cantor), António Mário (TAP), João Tomé, Tito Costa Santos, Fernando Marcelino (TAP), Arménio Santos, Machado Soares, Joaquim Matos, Victor Nunes, Pedro Ramalho, Pedro Couceiro e Alexandre Herculano"
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [
+    {
+      "url": "http://photos1.blogger.com/hello/258/3919/1024/Frias%20Goncalves%20no%20seu%20estudio.jpg",
+      "legenda": "Frias Gonçalves no seu estúdio, nas imediações da Figueira da Foz.",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/12/frias-gonalves-no-seu-estdio-nas.html",
+          "doc": "gc-i:113466661570347344",
+          "citacao": "Frias Gonçalves no seu Estúdio nas imediações da Figueira da Foz."
+        }
+      ]
+    }
+  ],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

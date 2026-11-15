@@ -1,0 +1,36 @@
+{
+  "id": "yt-serra-d-arga",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=j5e5DaMNzNY",
+  "titulo": "Serra D'Arga",
+  "data": "",
+  "pessoas": [
+    "fernando-machado-soares"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/j5e5DaMNzNY/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=j5e5DaMNzNY",
+      "doc": "youtube:w81333c16821121c1",
+      "citacao": "Serra D'Arga"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=j5e5DaMNzNY",
+      "doc": "youtube:w81333c16821121c1",
+      "citacao": "Composer: Fernando Machado Soares"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=j5e5DaMNzNY",
+      "doc": "youtube:w81333c16821121c1",
+      "citacao": "Lyricist: Fernando Machado Soares"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Traditional - Topic» a 2020-03-04. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

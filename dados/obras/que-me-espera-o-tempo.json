@@ -1,0 +1,66 @@
+{
+  "id": "que-me-espera-o-tempo",
+  "titulo": "Que Me Espera o Tempo",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "grupo-de-fado-danto"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: Grupo de Fado d'Anto (vídeo «Que Me Espera o Tempo | Novos Vinte»)",
+      "data": "",
+      "local": "",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=cN2o4ayYRQQ",
+          "doc": "youtube:w4efe822d84d02e48",
+          "citacao": "Música: Grupo de Fado d'Anto"
+        }
+      ],
+      "conflito": true,
+      "nota": "Os dois vídeos do canal do Grupo de Fado d'Anto dão créditos de música diferentes."
+    },
+    {
+      "campo": "outro",
+      "valor": "Música: Grupo de Fado d'Anto / José Sendim Miranda (vídeo «Que me Espera o Tempo | Grupo de Fado d'Anto | Serenata Monumental 2023»)",
+      "data": "",
+      "local": "",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=pxG78d8HUhY",
+          "doc": "youtube:wc69677ce4e6c94db",
+          "citacao": "Música: Grupo de Fado d'Anto / José Sendim Miranda"
+        }
+      ],
+      "conflito": true,
+      "nota": "Os dois vídeos do canal do Grupo de Fado d'Anto dão créditos de música diferentes."
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cN2o4ayYRQQ",
+      "doc": "youtube:w4efe822d84d02e48",
+      "citacao": "Letra: José Sendim Miranda\nMúsica: Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cN2o4ayYRQQ",
+      "doc": "youtube:w4efe822d84d02e48",
+      "citacao": "Poema: José Sendim Miranda"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pxG78d8HUhY",
+      "doc": "youtube:wc69677ce4e6c94db",
+      "citacao": "Letra: José Sendim Miranda\nMúsica: Grupo de Fado d'Anto / José Sendim Miranda"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

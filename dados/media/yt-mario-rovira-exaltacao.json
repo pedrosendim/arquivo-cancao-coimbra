@@ -1,0 +1,31 @@
+{
+  "id": "yt-mario-rovira-exaltacao",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=P9jdUhApBvw",
+  "titulo": "Mário Rovira \"Exaltação\"",
+  "data": "",
+  "pessoas": [
+    "mario-rovira",
+    "octavio-sergio"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/P9jdUhApBvw/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=P9jdUhApBvw",
+      "doc": "youtube:w4eef987d584c180e",
+      "citacao": "Mário Rovira \"Exaltação\""
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=P9jdUhApBvw",
+      "doc": "youtube:w4eef987d584c180e",
+      "citacao": "Octávio Sérgio com o Grupo de Fados Raízes de Coimbra"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Octávio Azevedo» a 2019-01-10. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

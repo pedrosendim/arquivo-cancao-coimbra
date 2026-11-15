@@ -9,12 +9,38 @@
     "antonio-brojo",
     "antonio-portugal"
   ],
-  "obras": [],
+  "obras": [
+    "aguarela-portuguesa"
+  ],
   "gravacao": "tempos-de-coimbra-emi-2603881",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=gALTBjJu0LE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gALTBjJu0LE",
+      "doc": "youtube:w11a02d35d26d167b",
+      "citacao": "Aguarela portuguesa"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gALTBjJu0LE",
+      "doc": "youtube:w11a02d35d26d167b",
+      "citacao": "António Brojo"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gALTBjJu0LE",
+      "doc": "youtube:w11a02d35d26d167b",
+      "citacao": "António Portugal"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gALTBjJu0LE",
+      "doc": "youtube:w11a02d35d26d167b",
+      "citacao": "Composer: António Portugal"
     }
   ],
   "nota": "Identificado pelo título na plataforma: vídeo «Aguarela portuguesa» («Provided to YouTube by Parlophone Portugal»), do álbum «Tempo(s) De Coimbra» (℗ 2013 Warner Music Portugal).",

@@ -1,0 +1,48 @@
+{
+  "id": "adeus-tomar",
+  "titulo": "Adeus Tomar",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: Frederico de Brito",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=N89xLwBg3EY",
+          "doc": "youtube:w806a0a2edfc0f965",
+          "citacao": "Música: Frederico de Brito\nLetra: Carlos Rocha"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Letra: Carlos Rocha",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=N89xLwBg3EY",
+          "doc": "youtube:w806a0a2edfc0f965",
+          "citacao": "Música: Frederico de Brito\nLetra: Carlos Rocha"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=N89xLwBg3EY",
+      "doc": "youtube:w806a0a2edfc0f965",
+      "citacao": "Música: Frederico de Brito\nLetra: Carlos Rocha"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

@@ -2,7 +2,8 @@
 
 Plataformas e serviço usado (todos públicos):
   youtube           oEmbed (título; 401 = incorporação desativada, 400/404 = removido ou privado)
-  blogger           página do leitor («Video is unavailable» = removido)
+  blogger           página do leitor («Video is unavailable» = removido) + a miniatura que o leitor mostra (endereço
+                    assinado do ytimg: pode caducar; volta-se a buscar sempre que se verifica)
   vimeo, spotify    oEmbed (título + miniatura)
   soundcloud        não se verifica: o robots.txt do SoundCloud veda endereços com «?», e o oEmbed é um deles
   dailymotion       API pública de vídeos (título + miniatura)
@@ -78,7 +79,9 @@ def verificar(plat, chave, url):
             return None
         # prova positiva: a página do leitor só tem o fluxo de vídeo (googlevideo/videoplayback) se o vídeo existir
         ok = cod == 200 and "Video is unavailable" not in corpo and ("videoplayback" in corpo or "googlevideo" in corpo)
-        return {"disponivel": ok, **({} if ok else {"motivo": "removido do Blogger"})}
+        img = re.search(r'url\("(https://i\d*\.ytimg\.com/vi_blogger/[^"]+)"\)', corpo) if ok else None
+        mini = img.group(1).replace("&amp;", "&") if img else ""
+        return {"disponivel": ok, **({"miniatura": mini} if mini else {}), **({} if ok else {"motivo": "removido do Blogger"})}
     if plat == "vimeo":
         return oembed("https://vimeo.com/api/oembed.json?url=" + Q(url))
     if plat == "spotify":

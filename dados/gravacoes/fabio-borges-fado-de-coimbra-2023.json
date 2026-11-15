@@ -25,13 +25,17 @@
       "n": 1,
       "titulo": "Fado das Águias",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-1-spotify"
+      ]
     },
     {
       "n": 2,
       "titulo": "Canção do Alentejo",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-2-spotify"
+      ]
     },
     {
       "n": 3,
@@ -46,19 +50,25 @@
       "n": 4,
       "titulo": "Fado Corrido de Coimbra",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-4-spotify"
+      ]
     },
     {
       "n": 5,
       "titulo": "O Meu Fado",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-5-spotify"
+      ]
     },
     {
       "n": 6,
       "titulo": "Asas Brancas",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-6-spotify"
+      ]
     },
     {
       "n": 7,
@@ -72,31 +82,41 @@
       "n": 8,
       "titulo": "Minha Mãe",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-8-spotify"
+      ]
     },
     {
       "n": 9,
       "titulo": "Ao Cair da Tarde (Balada do Florêncio)",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-9-spotify"
+      ]
     },
     {
       "n": 10,
       "titulo": "Os Teus Olhos",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-10-spotify"
+      ]
     },
     {
       "n": 11,
       "titulo": "Quando os Sinos Dobram",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-11-spotify"
+      ]
     },
     {
       "n": 12,
       "titulo": "Fado Hilário",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-12-spotify"
+      ]
     },
     {
       "n": 13,
@@ -114,7 +134,9 @@
       "n": 15,
       "titulo": "Coimbra (Abril em Portugal)",
       "obra": "",
-      "media": []
+      "media": [
+        "ouvir-fabio-borges-fado-de-coimbra-2023-15-spotify"
+      ]
     }
   ],
   "capa": {
@@ -129,7 +151,7 @@
     ]
   },
   "ligacoes": {
-    "spotify": "",
+    "spotify": "https://open.spotify.com/album/3Cle9elrgv0rKGgWXQjVY8",
     "youtube": "",
     "discogs": "https://www.discogs.com/release/28956727",
     "musicbrainz": ""

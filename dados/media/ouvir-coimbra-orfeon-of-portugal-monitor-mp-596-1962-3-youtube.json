@@ -6,7 +6,8 @@
   "titulo": "Minha Mãe — José Afonso",
   "data": "",
   "pessoas": [
-    "jose-afonso"
+    "jose-afonso",
+    "rui-pato"
   ],
   "obras": [
     "minha-mae-jose-afonso"
@@ -17,6 +18,24 @@
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=lj2dHngPJDI"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lj2dHngPJDI",
+      "doc": "youtube:w352cc40cbc4d821e",
+      "citacao": "José Afonso -- \"Minha Mãe\" do primeiro LP \"Baladas e Cancões\" com ed. (1964/67 e 1997) 7/12"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lj2dHngPJDI",
+      "doc": "youtube:w352cc40cbc4d821e",
+      "citacao": "Este é o seu primeiro LP, (ainda identificado como Dr.José Afonso).Neste disco,José Afonso apresenta doze temas da sua (já) fase de ruptura com a tradição coimbrã."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=lj2dHngPJDI",
+      "doc": "youtube:w352cc40cbc4d821e",
+      "citacao": "Sempre acompanhado á viola por Rui Pato."
     }
   ],
   "nota": "identificado pelo título na plataforma: vídeo «José Afonso -- \"Minha Mãe\" do primeiro LP \"Baladas e Cancões\" com ed. (1964/67 e 1997) 7/12» (canal DoTempoDosSonhos). Gravação diferente (LP «Baladas e Canções»), do mesmo intérprete; no álbum do Apple Music a faixa 3 tem outro título.",

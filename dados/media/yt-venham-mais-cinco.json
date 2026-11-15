@@ -1,0 +1,42 @@
+{
+  "id": "yt-venham-mais-cinco",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=JHXAPtCNH8w",
+  "titulo": "Venham Mais Cinco",
+  "data": "",
+  "pessoas": [
+    "jose-afonso"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/JHXAPtCNH8w/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=JHXAPtCNH8w",
+      "doc": "youtube:wb0bf352a213fca06",
+      "citacao": "Venham Mais Cinco"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=JHXAPtCNH8w",
+      "doc": "youtube:wb0bf352a213fca06",
+      "citacao": "José Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=JHXAPtCNH8w",
+      "doc": "youtube:wb0bf352a213fca06",
+      "citacao": "Composer: José Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=JHXAPtCNH8w",
+      "doc": "youtube:wb0bf352a213fca06",
+      "citacao": "Lyricist: José Afonso"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «José Afonso - Topic» a 2022-06-23. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

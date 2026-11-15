@@ -5,7 +5,9 @@
   "url": "https://www.youtube.com/watch?v=ApMI2RBrwCc",
   "titulo": "António Andias e Carlos Lima – Rapsódia de canções de Artur Paredes",
   "data": "",
-  "pessoas": [],
+  "pessoas": [
+    "antonio-andias"
+  ],
   "obras": [
     "rapsodia-de-cancoes-artur-paredes"
   ],
@@ -16,6 +18,18 @@
       "url": "https://guitarradecoimbra4.blogspot.com/2014/08/rapsodia-de-cancoes.html",
       "doc": "gc-v:587683519030220822",
       "citacao": "Rapsódia de canções de Artur Paredes, por António Andias e Carlos Lima."
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ApMI2RBrwCc",
+      "doc": "youtube:weae140c7c8f726d1",
+      "citacao": "fado de Coimbra -  rapsódia de canções"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ApMI2RBrwCc",
+      "doc": "youtube:weae140c7c8f726d1",
+      "citacao": "António Andias"
     }
   ],
   "estado_revisao": "rascunho"

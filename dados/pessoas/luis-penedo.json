@@ -1,0 +1,160 @@
+{
+  "id": "luis-penedo",
+  "tipo": "pessoa",
+  "nome": "Luís Penedo",
+  "nomes_alternativos": [
+    "Luís Filipe Penedo"
+  ],
+  "papeis": [
+    "guitarrista",
+    "compositor"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/04/luis-penedo.html",
+      "doc": "gc-i:111257111144049404",
+      "citacao": "Luís Filipe Penedo nasceu em 1941 em Lisboa."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/04/luis-penedo.html",
+      "doc": "gc-i:111257111144049404",
+      "citacao": "Aperfeiçoou-se na técnica da Guitarra Tradicional de Coimbra com Eduardo Craveiro, quando este se encontrava em Lisboa, a quem sucedeu como 1º guitarra do Grupo de Serenatas do Orfeão Académico de Lisboa entre 1959 e 1962."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/04/luis-penedo.html",
+      "doc": "gc-i:111257111144049404",
+      "citacao": "Compôs diversas obras para Guitarra de Lisboa e para Guitarra de Coimbra sem se afastar das características étnicas da Guitarra Portuguesa."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/11/luis-penedo-com-jose-tito-mackay-no-i.html",
+      "doc": "gc-iii:5452844412245243748",
+      "citacao": "Luís Penedo com José Tito Mackay no I Festival de Guitarra de Coimbra, em 2003."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "Luís Filipe Penedo",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/luis-penedo.html",
+          "doc": "gc-i:111257111144049404",
+          "citacao": "Luís Filipe Penedo nasceu em 1941 em Lisboa."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Lisboa, 1941",
+      "data": "1941",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/luis-penedo.html",
+          "doc": "gc-i:111257111144049404",
+          "citacao": "Luís Filipe Penedo nasceu em 1941 em Lisboa."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "licenciatura em Engenharia Electrotécnica no Instituto Superior Técnico (1968)",
+      "data": "1968",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/luis-penedo.html",
+          "doc": "gc-i:111257111144049404",
+          "citacao": "Em 1968 licenciou-se no Instituto Superior Técnico em Engenharia Electrotécnica."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "aperfeiçoou-se na técnica da Guitarra Tradicional de Coimbra com Eduardo Craveiro",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/luis-penedo.html",
+          "doc": "gc-i:111257111144049404",
+          "citacao": "Aperfeiçoou-se na técnica da Guitarra Tradicional de Coimbra com Eduardo Craveiro, quando este se encontrava em Lisboa"
+        }
+      ],
+      "conflito": false,
+      "nota": "Eduardo Craveiro não tem ficha; a relação aluno_de fica por criar."
+    },
+    {
+      "campo": "atividade",
+      "valor": "1.º guitarra do Grupo de Serenatas do Orfeão Académico de Lisboa (1959-1962)",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/luis-penedo.html",
+          "doc": "gc-i:111257111144049404",
+          "citacao": "a quem sucedeu como 1º guitarra do Grupo de Serenatas do Orfeão Académico de Lisboa entre 1959 e 1962."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "I Festival de Guitarra de Coimbra (2003), com José Tito Mackay",
+      "data": "2003",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/11/luis-penedo-com-jose-tito-mackay-no-i.html",
+          "doc": "gc-iii:5452844412245243748",
+          "citacao": "Luís Penedo com José Tito Mackay no I Festival de Guitarra de Coimbra, em 2003."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "compôs obras para Guitarra de Lisboa e para Guitarra de Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/04/luis-penedo.html",
+          "doc": "gc-i:111257111144049404",
+          "citacao": "Compôs diversas obras para Guitarra de Lisboa e para Guitarra de Coimbra"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "membro da Tertúlia Académica de Canto de Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/morreu-jos-tito-mackay.html",
+          "doc": "gc-i:115056979779420711",
+          "citacao": "a nossa Tertúlia Académica de Canto de Coimbra (Zé Silva Ramos, Luis Penedo, Nuno Estevens, Pedro Ramalho"
+        }
+      ],
+      "conflito": false,
+      "nota": "Comentário de Manuel Marques Inácio transcrito no post."
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

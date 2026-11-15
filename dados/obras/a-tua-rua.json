@@ -1,0 +1,50 @@
+{
+  "id": "a-tua-rua",
+  "titulo": "A Tua Rua",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "carlos-figueiredo"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra: José Régio",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=MKRptzN2BRw",
+          "doc": "youtube:w92add35ef593c656",
+          "citacao": "Letra: José Régio"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Música: Carlos Figueiredo",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=MKRptzN2BRw",
+          "doc": "youtube:w92add35ef593c656",
+          "citacao": "Música: Carlos Figueiredo"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=MKRptzN2BRw",
+      "doc": "youtube:w92add35ef593c656",
+      "citacao": "A Tua Rua | Serenata Monumental da Queima das Fitas 2024"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

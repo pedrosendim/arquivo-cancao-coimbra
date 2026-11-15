@@ -6,15 +6,38 @@
   "titulo": "Variações em Lá Menor - José Amaral | Grupo de Fado d'Anto | Serenata da Latada 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "variacoes-em-la-menor-jose-amaral"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/JQ2wc7Y0wRY/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=JQ2wc7Y0wRY"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=JQ2wc7Y0wRY",
+      "doc": "youtube:w771375b033754f67",
+      "citacao": "Variações em Lá Menor - José Amaral | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=JQ2wc7Y0wRY",
+      "doc": "youtube:w771375b033754f67",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=JQ2wc7Y0wRY",
+      "doc": "youtube:w771375b033754f67",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Variações em Lá Menor - José Amaral | Grupo de Fado d'Anto | Serenata da Latada 2022».",

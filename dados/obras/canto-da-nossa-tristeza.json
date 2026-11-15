@@ -1,0 +1,71 @@
+{
+  "id": "canto-da-nossa-tristeza",
+  "titulo": "Canto da Nossa Tristeza",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [],
+  "letra": [
+    "manuel-alegre-de-melo-duarte"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Poema: Manuel Alegre",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=Bbv0kVnXEr4",
+          "doc": "youtube:wfea22158146ef296",
+          "citacao": "Poema: Manuel Alegre"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Música: L. Colaço",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=Bbv0kVnXEr4",
+          "doc": "youtube:wfea22158146ef296",
+          "citacao": "Música: L. Colaço"
+        }
+      ],
+      "conflito": false,
+      "nota": "A mesma descrição diz «Vídeo de L. Colaço (2012)», e o canal chama-se «Luís Filipe Colaço». A rever pelo editor."
+    },
+    {
+      "campo": "atuacao",
+      "valor": "Cantada por António Bernardino no programa Tempo de Coimbra de 1985, acompanhado por António Brojo e António Portugal em guitarra, Aurélio Reis e Luís Filipe em viola",
+      "data": "1985",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/09/antonio-bernardino-canta-canto-da-nossa.html",
+          "doc": "gc-iii:7380389176252203789",
+          "citacao": "António Bernardino canta \"Canto da nossa tristeza\", no programa Tempo de Coimbra de 1985, acompanhado por António Brojo e António Portugal em guitarra, Aurélio Reis e Luís Filipe em viola."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Bbv0kVnXEr4",
+      "doc": "youtube:wfea22158146ef296",
+      "citacao": "Adriano Correia de Oliveira - Canto da Nossa Tristeza"
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/09/antonio-bernardino-canta-canto-da-nossa.html",
+      "doc": "gc-iii:7380389176252203789",
+      "citacao": "António Bernardino canta \"Canto da nossa tristeza\""
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

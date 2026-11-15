@@ -1,0 +1,36 @@
+{
+  "id": "yt-na-fonte-esta-lianor",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=sFXasdyUBHY",
+  "titulo": "Na fonte está lianor",
+  "data": "",
+  "pessoas": [
+    "jose-afonso"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/sFXasdyUBHY/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=sFXasdyUBHY",
+      "doc": "youtube:w6465d627fedfa71b",
+      "citacao": "Na fonte está lianor"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=sFXasdyUBHY",
+      "doc": "youtube:w6465d627fedfa71b",
+      "citacao": "José Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=sFXasdyUBHY",
+      "doc": "youtube:w6465d627fedfa71b",
+      "citacao": "Composer: José Afonso"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «José Afonso - Topic» a 2014-11-06. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "altas-torres",
+  "titulo": "Altas Torres",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "grupo-de-fado-danto"
+  ],
+  "letra": [
+    "luis-baptista",
+    "vasco-rodrigues",
+    "grupo-de-fado-danto"
+  ],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: Grupo de Fado d'Anto",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ",
+          "doc": "youtube:w1810a40b34a1d48a",
+          "citacao": "Música: Grupo de Fado d'Anto"
+        },
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=1dzq6yNEIiw",
+          "doc": "youtube:we2f92725b54a4143",
+          "citacao": "Letra e Música: Grupo de Fado d'Anto"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Letra: Luís Afonso e Vasco Rodrigues",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ",
+          "doc": "youtube:w1810a40b34a1d48a",
+          "citacao": "Letra: Luís Afonso e Vasco Rodrigues"
+        }
+      ],
+      "conflito": true,
+      "nota": "«Luís Afonso» é nome alternativo da ficha luis-baptista. A descrição do vídeo da Serenata Monumental 2024 atribui a letra ao Grupo de Fado d'Anto."
+    },
+    {
+      "campo": "outro",
+      "valor": "Letra: Grupo de Fado d'Anto",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=1dzq6yNEIiw",
+          "doc": "youtube:we2f92725b54a4143",
+          "citacao": "Letra e Música: Grupo de Fado d'Anto"
+        }
+      ],
+      "conflito": true,
+      "nota": "A descrição do vídeo «Novos Vinte» atribui a letra a Luís Afonso e Vasco Rodrigues."
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ",
+      "doc": "youtube:w1810a40b34a1d48a",
+      "citacao": "Altas Torres | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=1dzq6yNEIiw",
+      "doc": "youtube:we2f92725b54a4143",
+      "citacao": "Altas Torres | Serenata Monumental 2024"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

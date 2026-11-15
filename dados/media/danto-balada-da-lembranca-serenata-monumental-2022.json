@@ -6,15 +6,45 @@
   "titulo": "Balada da Lembrança | Grupo de Fado d'Anto | Serenata Monumental 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "balada-da-lembranca"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/xSob98wJxnE/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=xSob98wJxnE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xSob98wJxnE",
+      "doc": "youtube:w300b34d96344a6ce",
+      "citacao": "Balada da Lembrança | Grupo de Fado d'Anto | Serenata Monumental 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xSob98wJxnE",
+      "doc": "youtube:w300b34d96344a6ce",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xSob98wJxnE",
+      "doc": "youtube:w300b34d96344a6ce",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=xSob98wJxnE",
+      "doc": "youtube:w300b34d96344a6ce",
+      "citacao": "Voz: Luís Afonso"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Balada da Lembrança | Grupo de Fado d'Anto | Serenata Monumental 2022».",

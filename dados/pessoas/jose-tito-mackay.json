@@ -1,0 +1,236 @@
+{
+  "id": "jose-tito-mackay",
+  "tipo": "pessoa",
+  "nome": "José Tito Mackay",
+  "nomes_alternativos": [
+    "Tito Mackay",
+    "José Tito Mackay Ferreira dos Santos",
+    "José Tito Mackey Ferreira dos Santos"
+  ],
+  "papeis": [
+    "violista"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2006/06/morreu-jos-tito-mackay.html",
+      "doc": "gc-i:115056979779420711",
+      "citacao": "Foi uma referência significativa de violista da Canção de Coimbra. Nasceu no Calhabé, em 1936, tocava viola desde os 13 anos"
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+      "doc": "gc-i:115168297605145123",
+      "citacao": "José Tito Mackay Ferreira dos Santos acompanhou regularmente Jorge Tuna entre 1958 e os primeiros anos da década de 1960 (1961), na qualidade de executante de viola de cordas de nylon."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+      "doc": "gc-i:115168297605145123",
+      "citacao": "Tito posiciona-se definitivamente entre os pioneiros da viola nylon na Coimbra académica, com Paulo Alão (figura fundante) e Durval Moreirinhas."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+      "doc": "gc-i:115168297605145123",
+      "citacao": "Tito Mackay foi sócio da TAUC desde o ano de 1955 até 1961. Na década de 1990 integrou os Antigos Tunos da UC com quem gravou um cd."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/11/luis-penedo-com-jose-tito-mackay-no-i.html",
+      "doc": "gc-iii:5452844412245243748",
+      "citacao": "Luís Penedo com José Tito Mackay no I Festival de Guitarra de Coimbra, em 2003."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2006/06/morreu-jos-tito-mackay.html",
+      "doc": "gc-i:115056979779420711",
+      "citacao": "Morreu José Tito Mackay."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "José Tito Mackay Ferreira dos Santos",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+          "doc": "gc-i:115168297605145123",
+          "citacao": "José Tito Mackay Ferreira dos Santos"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nome_completo",
+      "valor": "José Tito Mackey Ferreira dos Santos",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/morreu-jos-tito-mackay.html",
+          "doc": "gc-i:115056979779420711",
+          "citacao": "o José Tito Mackey Ferreira dos Santos"
+        }
+      ],
+      "conflito": false,
+      "nota": "Grafia «Mackey» no comentário de Manuel Marques Inácio transcrito no post."
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Calhabé, 1936",
+      "data": "1936",
+      "local": "Calhabé (Coimbra)",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/morreu-jos-tito-mackay.html",
+          "doc": "gc-i:115056979779420711",
+          "citacao": "Nasceu no Calhabé, em 1936"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "2006",
+      "data": "2006",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+          "doc": "gc-i:115168297605145123",
+          "citacao": "José Tito Mackay (1936-2006)"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "violista da Canção de Coimbra; tocava viola desde os 13 anos; pioneiro da viola nylon na Coimbra académica",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/morreu-jos-tito-mackay.html",
+          "doc": "gc-i:115056979779420711",
+          "citacao": "Foi uma referência significativa de violista da Canção de Coimbra. Nasceu no Calhabé, em 1936, tocava viola desde os 13 anos"
+        },
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+          "doc": "gc-i:115168297605145123",
+          "citacao": "Tito posiciona-se definitivamente entre os pioneiros da viola nylon na Coimbra académica"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "sócio da TAUC (1955-1961); Antigos Tunos da UC na década de 1990",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+          "doc": "gc-i:115168297605145123",
+          "citacao": "Tito Mackay foi sócio da TAUC desde o ano de 1955 até 1961. Na década de 1990 integrou os Antigos Tunos da UC com quem gravou um cd."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "EP «Balada. Barros Madeira», Rapsódia EPF 5.092, gravado em Coimbra a 29 de março de 1960",
+      "data": "1960-03-29",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+          "doc": "gc-i:115168297605145123",
+          "citacao": "EP BALADA. BARROS MADEIRA, Porto, Rapsódia EPF 5. 092, gravado em Coimbra no dia 29 de Março de 1960."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "gravacao",
+      "valor": "EP «Sé Velha. Guitarras de Coimbra», Rapsódia EPF 5.093, gravado em Coimbra a 30 de março de 1960",
+      "data": "1960-03-30",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+          "doc": "gc-i:115168297605145123",
+          "citacao": "EP SÉ VELHA. GUITARRAS DE COIMBRA, Porto, Rapsódia EPF 5.093, gravado em Coimbra no dia 30 de Março de 1960, com a formação Jorge Tuna/Jorge Godinho (gg) e Durval Moreririnhas/José Tito Mackay (vv nylon)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "«Tito Mackay não é autor de nenhuma composição»",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+          "doc": "gc-i:115168297605145123",
+          "citacao": "Que seja do nosso conhecimento, Tito Mackay não é autor de nenhuma composição."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "I Festival de Guitarra de Coimbra (2003), com Luís Penedo",
+      "data": "2003",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/11/luis-penedo-com-jose-tito-mackay-no-i.html",
+          "doc": "gc-iii:5452844412245243748",
+          "citacao": "Luís Penedo com José Tito Mackay no I Festival de Guitarra de Coimbra, em 2003."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "acompanhou",
+      "alvo": "jorge-tuna",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+          "doc": "gc-i:115168297605145123",
+          "citacao": "José Tito Mackay Ferreira dos Santos acompanhou regularmente Jorge Tuna entre 1958 e os primeiros anos da década de 1960 (1961)"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "barros-madeira",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2006/06/relao-das-gravaes-em-que-participou.html",
+          "doc": "gc-i:115168297605145123",
+          "citacao": "São 4 faixas cantadas por João Barros Madeira, acompanhado pela tocata Jorge Tuna/Jorge Godinho (gg) e Durval Moreirinhas/José Tito Mackay (vv nylon)"
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

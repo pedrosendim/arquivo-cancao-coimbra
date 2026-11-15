@@ -6,15 +6,68 @@
   "titulo": "Trova do Vento que Passa | Serenata Monumental 2024",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "pedro-sendim-miranda",
+    "tiago-rocha",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues",
+    "diogo-pinto",
+    "eduardo-neves",
+    "joao-alves",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "trova-do-vento-que-passa"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/cCI9qwQHz54/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=cCI9qwQHz54"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cCI9qwQHz54",
+      "doc": "youtube:w2620b805c1df8d55",
+      "citacao": "Trova do Vento que Passa | Serenata Monumental 2024"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cCI9qwQHz54",
+      "doc": "youtube:w2620b805c1df8d55",
+      "citacao": "Voz: Luís Afonso, Pedro Sendim Miranda, Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cCI9qwQHz54",
+      "doc": "youtube:w2620b805c1df8d55",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas, Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cCI9qwQHz54",
+      "doc": "youtube:w2620b805c1df8d55",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cCI9qwQHz54",
+      "doc": "youtube:w2620b805c1df8d55",
+      "citacao": "Voz: Bernardo Lima, Diogo Pinto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cCI9qwQHz54",
+      "doc": "youtube:w2620b805c1df8d55",
+      "citacao": "Viola: Eduardo Neves"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cCI9qwQHz54",
+      "doc": "youtube:w2620b805c1df8d55",
+      "citacao": "Guitarra de Coimbra: André Baptista, João Alves"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Trova do Vento que Passa | Serenata Monumental 2024». O título não nomeia os intérpretes.",

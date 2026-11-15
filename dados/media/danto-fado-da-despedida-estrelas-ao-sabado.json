@@ -6,15 +6,45 @@
   "titulo": "Fado da Despedida | Estrelas ao Sábado",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "fado-da-despedida-luiz-goes"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/N4zUQiX4ZPM/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=N4zUQiX4ZPM"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=N4zUQiX4ZPM",
+      "doc": "youtube:wcd8e7799ace69c94",
+      "citacao": "Fado da Despedida | Estrelas ao Sábado"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=N4zUQiX4ZPM",
+      "doc": "youtube:wcd8e7799ace69c94",
+      "citacao": "Guitarra: João Barreirinhas, Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=N4zUQiX4ZPM",
+      "doc": "youtube:wcd8e7799ace69c94",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=N4zUQiX4ZPM",
+      "doc": "youtube:wcd8e7799ace69c94",
+      "citacao": "Voz: Luís Afonso"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Fado da Despedida | Estrelas ao Sábado». O título não nomeia os intérpretes.",

@@ -1,0 +1,43 @@
+{
+  "id": "yt-asas-brancas",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=XfNNLLl1Sp4",
+  "titulo": "Asas brancas",
+  "data": "",
+  "pessoas": [
+    "luiz-goes",
+    "afonso-de-sousa"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/XfNNLLl1Sp4/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=XfNNLLl1Sp4",
+      "doc": "youtube:w36f11e6048295f9b",
+      "citacao": "Asas brancas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=XfNNLLl1Sp4",
+      "doc": "youtube:w36f11e6048295f9b",
+      "citacao": "Luiz Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=XfNNLLl1Sp4",
+      "doc": "youtube:w36f11e6048295f9b",
+      "citacao": "Composer: Afonso de Sousa"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=XfNNLLl1Sp4",
+      "doc": "youtube:w36f11e6048295f9b",
+      "citacao": "Lyricist: Afonso de Sousa"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Luiz Goes - Topic» a 2021-07-14. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

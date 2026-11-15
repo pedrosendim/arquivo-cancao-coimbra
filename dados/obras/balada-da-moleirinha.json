@@ -1,0 +1,50 @@
+{
+  "id": "balada-da-moleirinha",
+  "titulo": "Balada da Moleirinha",
+  "titulos_alternativos": [],
+  "genero": "balada",
+  "musica": [
+    "eduardo-de-melo"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra: popular",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=v1odwCw2C9M",
+          "doc": "youtube:w7a832b64f701f991",
+          "citacao": "Letra: popular"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Música: popular/Eduardo Melo",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=v1odwCw2C9M",
+          "doc": "youtube:w7a832b64f701f991",
+          "citacao": "Música: popular/Eduardo Melo"
+        }
+      ],
+      "conflito": false,
+      "nota": "A descrição escreve «popular/Eduardo Melo». «Eduardo Melo» é nome alternativo da ficha eduardo-de-melo."
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=v1odwCw2C9M",
+      "doc": "youtube:w7a832b64f701f991",
+      "citacao": "Balada da Moleirinha | Grupo de Fado d'Anto | Serenata Monumental 2022"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

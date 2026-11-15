@@ -6,7 +6,10 @@
   "titulo": "Minha Mãe | José Afonso",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "vasco-rodrigues",
+    "mario-domingos",
+    "luis-baptista"
   ],
   "obras": [
     "minha-mae-jose-afonso"
@@ -17,6 +20,30 @@
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=gg5s-O4GWP0"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gg5s-O4GWP0",
+      "doc": "youtube:w4716b8051c323963",
+      "citacao": "Minha Mãe | José Afonso"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gg5s-O4GWP0",
+      "doc": "youtube:w4716b8051c323963",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gg5s-O4GWP0",
+      "doc": "youtube:w4716b8051c323963",
+      "citacao": "Guitarra: Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gg5s-O4GWP0",
+      "doc": "youtube:w4716b8051c323963",
+      "citacao": "Voz: Luís Afonso"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Minha Mãe | José Afonso». O título não nomeia os intérpretes.",

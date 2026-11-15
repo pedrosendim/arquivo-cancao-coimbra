@@ -1,0 +1,50 @@
+{
+  "id": "fado-da-despedida-luiz-goes",
+  "titulo": "Fado da Despedida",
+  "titulos_alternativos": [],
+  "genero": "fado",
+  "musica": [
+    "luiz-goes"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Letra: João Heliodoro Veiga",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=N4zUQiX4ZPM",
+          "doc": "youtube:wcd8e7799ace69c94",
+          "citacao": "Letra: João Heliodoro Veiga"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Música: Luiz Goes",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=N4zUQiX4ZPM",
+          "doc": "youtube:wcd8e7799ace69c94",
+          "citacao": "Música: Luiz Goes"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=N4zUQiX4ZPM",
+      "doc": "youtube:wcd8e7799ace69c94",
+      "citacao": "Fado da Despedida | Estrelas ao Sábado"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

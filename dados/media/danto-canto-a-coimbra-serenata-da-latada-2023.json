@@ -6,15 +6,44 @@
   "titulo": "Canto a Coimbra | Grupo de Fado d'Anto | Serenata da Latada 2023",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "canto-a-coimbra-victor-almeida-e-silva"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/YA9YiKXNsVw/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=YA9YiKXNsVw"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=YA9YiKXNsVw",
+      "doc": "youtube:w761f54ea6a69ee32",
+      "citacao": "Canto a Coimbra | Grupo de Fado d'Anto | Serenata da Latada 2023"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=YA9YiKXNsVw",
+      "doc": "youtube:w761f54ea6a69ee32",
+      "citacao": "Voz: Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=YA9YiKXNsVw",
+      "doc": "youtube:w761f54ea6a69ee32",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=YA9YiKXNsVw",
+      "doc": "youtube:w761f54ea6a69ee32",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Canto a Coimbra | Grupo de Fado d'Anto | Serenata da Latada 2023».",

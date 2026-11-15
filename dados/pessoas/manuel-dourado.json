@@ -1,0 +1,142 @@
+{
+  "id": "manuel-dourado",
+  "tipo": "pessoa",
+  "nome": "Manuel Dourado",
+  "nomes_alternativos": [
+    "José Manuel Dourado"
+  ],
+  "papeis": [
+    "violista"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/07/jose-manuel-santos-canta-adeus-minho.html",
+      "doc": "gc-iii:3041324747726873257",
+      "citacao": "José Manuel Santos canta \"Adeus Minho Encantador\", no programa televisivo de Sansão Coelho, Cantos e Contos de Coimbra, de 1982, acompanhado por António Ralha e Jorge Gomes em guitarra, Manuel Dourado em viola."
+    },
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/06/convvio-na-associao-acadmica-no-ano-de.html",
+      "doc": "gc-i:111834039148605967",
+      "citacao": "Convívio na Associação Académica no ano de 1987. João Farinha canta acompanhado por José Manuel Dourado, António Ralha e Jorge Gomes."
+    },
+    {
+      "fonte": "gc-iv",
+      "url": "https://guitarrasdecoimbra2.blogspot.com/2011/09/jose-manuel-dourado.html",
+      "doc": "gc-iv:3780051151452891036",
+      "citacao": "Faleceu ontem à noite Manuel Dourado."
+    },
+    {
+      "fonte": "gc-iv",
+      "url": "https://guitarrasdecoimbra2.blogspot.com/2011/09/jose-manuel-dourado.html",
+      "doc": "gc-iv:3780051151452891036",
+      "citacao": "Morreu um grande Amigo e um grande Artista! A canção de Coimbra vai sentir a sua falta."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "morte",
+      "valor": "«Faleceu ontem à noite» (post publicado a 24 de setembro de 2011)",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2011/09/jose-manuel-dourado.html",
+          "doc": "gc-iv:3780051151452891036",
+          "citacao": "Faleceu ontem à noite Manuel Dourado."
+        }
+      ],
+      "conflito": false,
+      "nota": "O post não indica a data; é a data de publicação do post que se regista no valor."
+    },
+    {
+      "campo": "atuacao",
+      "valor": "viola no programa «Cantos e Contos de Coimbra», de Sansão Coelho (1982)",
+      "data": "1982",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/jose-manuel-santos-canta-adeus-minho.html",
+          "doc": "gc-iii:3041324747726873257",
+          "citacao": "acompanhado por António Ralha e Jorge Gomes em guitarra, Manuel Dourado em viola."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "viola no convívio do Curso Médico 54/61, Castelo Branco, 10 de junho de 1999",
+      "data": "1999-06-10",
+      "local": "Castelo Branco",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/04/blog-post.html",
+          "doc": "gc-iii:1434921479156920076",
+          "citacao": "Convívio do Curso Médico - 54/61, em Castelo Branco, no dia 10 de Junho de 1999, com Octávio Sérgio (g), Manuel Mora (g), Manuel Dourado (v), Barros Madeira (c), Raúl Diniz (c) e Mário Pombo (c)."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "biografia no livro de José Niza «Guitarra de Coimbra II» (Ediclube, 1999)",
+      "fontes": [
+        {
+          "fonte": "gc-iv",
+          "url": "https://guitarrasdecoimbra2.blogspot.com/2011/09/jose-manuel-dourado.html",
+          "doc": "gc-iv:3780051151452891036",
+          "citacao": "Em cima, uma pequeníssima biografia extraída do livro de José Niza, \"Guitarra de Coimbra II\" da coletânea Um Século de Fado, da Ediclube, de 1999."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [
+    {
+      "tipo": "acompanhou",
+      "alvo": "raul-diniz",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/06/convvio-nas-instalaes-da-associao.html",
+          "doc": "gc-i:111832641429669690",
+          "citacao": "Raúl Diniz canta acompanhado por José Manuel Dourado, António Ralha e Jorge Gomes."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "jorge-cravo",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/jorge-cravo-canta-fado-da-ansiedade-no.html",
+          "doc": "gc-iii:7591169633948766759",
+          "citacao": "acompanhado por António Ralha e Jorge Gomes em guitarra, Manuel Dourado em viola."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "acompanhou",
+      "alvo": "alfredo-correia",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/01/sonho.html",
+          "doc": "gc-iii:5208937346424027512",
+          "citacao": "Primeiramente foi acompanhado por Jorge Gomes/António Brojo (gg) e Manuel Dourado (v)"
+        }
+      ],
+      "nota": ""
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

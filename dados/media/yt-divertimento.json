@@ -1,0 +1,30 @@
+{
+  "id": "yt-divertimento",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=5Ndndi8Ywhc",
+  "titulo": "Divertimento",
+  "data": "",
+  "pessoas": [
+    "carlos-paredes"
+  ],
+  "obras": [],
+  "gravacao": "",
+  "miniatura": "https://i.ytimg.com/vi/5Ndndi8Ywhc/hqdefault.jpg",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=5Ndndi8Ywhc",
+      "doc": "youtube:w867fdfe4779acd00",
+      "citacao": "Divertimento"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=5Ndndi8Ywhc",
+      "doc": "youtube:w867fdfe4779acd00",
+      "citacao": "Carlos Paredes"
+    }
+  ],
+  "nota": "Publicado no YouTube pelo canal «Carlos Paredes - Topic» a 2016-10-05. As pessoas e as obras ligam-se pelo que a descrição do vídeo nomeia (decisão do fundador, 13-11-2026).",
+  "estado_revisao": "rascunho"
+}

@@ -8,13 +8,21 @@
   "pessoas": [
     "grupo-de-fado-danto"
   ],
-  "obras": [],
+  "obras": [
+    "fado-hilario-moderno"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/26r-3Gz_WXE/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=26r-3Gz_WXE"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=26r-3Gz_WXE",
+      "doc": "youtube:w8204729dca54d856",
+      "citacao": "Fado Hilario | Estrelas ao Sábado | Grande Final"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Fado Hilario | Estrelas ao Sábado | Grande Final». O título não nomeia os intérpretes.",

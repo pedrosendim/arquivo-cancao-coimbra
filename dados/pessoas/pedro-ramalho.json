@@ -1,0 +1,189 @@
+{
+  "id": "pedro-ramalho",
+  "tipo": "pessoa",
+  "nome": "Pedro Ramalho",
+  "nomes_alternativos": [
+    "Pedro Magalhães Ramalho",
+    "Pedro Oliveira Marques de Magalhães Ramalho"
+  ],
+  "papeis": [
+    "cantor"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+      "doc": "gc-v:8716401646808683842",
+      "citacao": "Faz hoje, dia 25 de Março de 2013, 72 anos que PEDRO OLIVEIRA MARQUES DE MAGALHÃES RAMALHO nasceu, em Lisboa, no ano de 1939."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+      "doc": "gc-v:8716401646808683842",
+      "citacao": "Pertenceu ao Orfeão Académico de Lisboa, que tinha um Grupo de Fados e Serenatas de Coimbra, onde o Pedro veio a ser um dos cantores."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+      "doc": "gc-v:8716401646808683842",
+      "citacao": "Por volta de 1961, Carlos Paredes achou que o Pedro Ramalho, devia cantar canções populares das Beiras."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+      "doc": "gc-v:8716401646808683842",
+      "citacao": "Por volta dos finais dos anos 70, do século passado, e por influência do Carlos Couceiro (1933 – 2010), colega amigo, recomeça a cantar."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/10/pedro-ramalho-canta-rua-larga-no.html",
+      "doc": "gc-iii:74560224313460528",
+      "citacao": "Pedro Ramalho canta \"Rua Larga\", no Castelo de S. Jorge, em 1980, acompanhado por Frias Gonçalves, Francisco Vasconcelos e Carlos Couceiro em guitarra, Carlos Figueiredo e Ferreira Alves em viola."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2014/03/manuel-branquinho-e-pedro-ramalho.html",
+      "doc": "gc-v:2191302853770751435",
+      "citacao": "Foi um cantor de Fados de Coimbra que não escondia a sua preferência pelos fados que Paradela de Oliveira criou e cantou."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nome_completo",
+      "valor": "Pedro Oliveira Marques de Magalhães Ramalho",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+          "doc": "gc-v:8716401646808683842",
+          "citacao": "PEDRO OLIVEIRA MARQUES DE MAGALHÃES RAMALHO"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Lisboa, 1939",
+      "data": "1939",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+          "doc": "gc-v:8716401646808683842",
+          "citacao": "nasceu, em Lisboa, no ano de 1939."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Lisboa, 20 de janeiro de 2011",
+      "data": "2011-01-20",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+          "doc": "gc-v:8716401646808683842",
+          "citacao": "Faleceu na mesma cidade, a 20 de Janeiro de 2011."
+        }
+      ],
+      "conflito": true,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Lisboa, 20 de janeiro de 2010",
+      "data": "2010-01-20",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/03/manuel-branquinho-e-pedro-ramalho.html",
+          "doc": "gc-v:2191302853770751435",
+          "citacao": "Faleceu na mesma cidade, a 20 de Janeiro de 2010."
+        }
+      ],
+      "conflito": true,
+      "nota": "O mesmo post de 2014 dá também «PEDRO RAMALHO (1939 – 2010)» e, umas linhas abaixo, «ali faleceu a 20 de Janeiro de 2011»."
+    },
+    {
+      "campo": "formacao",
+      "valor": "licenciatura em engenharia mecânica no Instituto Superior Técnico (1957-1964)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+          "doc": "gc-v:8716401646808683842",
+          "citacao": "passa no exame de admissão ao curso de engenharia mecânica, está no primeiro ano em 1957, e conclui a licenciatura em 1964."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "cantor do Grupo de Fados e Serenatas de Coimbra do Orfeão Académico de Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+          "doc": "gc-v:8716401646808683842",
+          "citacao": "Pertenceu ao Orfeão Académico de Lisboa, que tinha um Grupo de Fados e Serenatas de Coimbra, onde o Pedro veio a ser um dos cantores."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atuacao",
+      "valor": "levado à televisão por Carlos Paredes, com Paredes e Fernando Alvim a acompanhar (c. 1961)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/03/pedro-ramalho.html",
+          "doc": "gc-v:8716401646808683842",
+          "citacao": "Por fim, lá convence o Pedro a ir, e com Paredes e Fernando Alvim a acompanhar, faz um sucesso."
+        }
+      ],
+      "conflito": false,
+      "nota": "O post situa o episódio «por volta de 1961»."
+    },
+    {
+      "campo": "atuacao",
+      "valor": "«Rua Larga» no Castelo de S. Jorge (1980)",
+      "data": "1980",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/10/pedro-ramalho-canta-rua-larga-no.html",
+          "doc": "gc-iii:74560224313460528",
+          "citacao": "Pedro Ramalho canta \"Rua Larga\", no Castelo de S. Jorge, em 1980"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "devia ao Dr. Carlos Figueiredo «toda a dimensão qualitativa» que atingiu no Fado de Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/03/manuel-branquinho-e-pedro-ramalho.html",
+          "doc": "gc-v:2191302853770751435",
+          "citacao": "Pedro Ramalho dizia sempre como uma informação necessária e justa, que devia ao Dr. Carlos Figueiredo (1923 – 1999) toda a dimensão qualitativa que tinha atingido no Fado de Coimbra."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

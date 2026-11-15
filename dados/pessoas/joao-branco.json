@@ -1,0 +1,50 @@
+{
+  "id": "joao-branco",
+  "tipo": "pessoa",
+  "nome": "João Branco",
+  "nomes_alternativos": [],
+  "papeis": [
+    "compositor"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "autor da música de «Exaltação» (letra de Miguel Torga), no CD «280 anos depois» do grupo Raízes de Coimbra",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2009/11/lancamento-do-cd-280-anos-depois.html",
+          "doc": "gc-iii:7884147210498019151",
+          "citacao": "vê-se na assistência João Branco, virado para trás. É autor da música de uma das peças interpretadas pelo grupo Raízes de Coimbra. É a nº 7, Exaltação, com letra de Miguel Torga."
+        },
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=P9jdUhApBvw",
+          "doc": "youtube:w4eef987d584c180e",
+          "citacao": "Fado com letra de Miguel Torga e música de João Branco."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "«Exaltação» de Miguel Torga e João Branco",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/11/mario-rovira-canta-exaltacao-de-miguel.html",
+          "doc": "gc-iii:4468290907797427266",
+          "citacao": "Mário Rovira canta \"Exaltação\" de Miguel Torga e João Branco."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

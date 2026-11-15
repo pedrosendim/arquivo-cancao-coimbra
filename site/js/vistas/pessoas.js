@@ -38,7 +38,7 @@ import { filtroMultiplo, definirEscolhidos } from '../filtros.js';
 export function listaPessoas(el, params) {
   const todas = E.base.pessoas.filter((p) => p.tipo !== 'grupo');
   if (!todas.length) {
-    el.innerHTML = html`<div class="conteudo"><header class="cabecalho"><p class="sobretitulo">Estudar</p><h1>Pessoas</h1></header>${vazioCurado('pessoas')}</div>`.s;
+    el.innerHTML = html`<div class="conteudo"><header class="cabecalho cabecalho-lista"><h1>Pessoas</h1></header>${vazioCurado('pessoas')}</div>`.s;
     return;
   }
   // familiares sem papel musical (mães, cônjuges, filhos…) ficam num filtro próprio, para não encherem a lista
@@ -52,7 +52,7 @@ export function listaPessoas(el, params) {
     ...(nFamiliares ? [{ valor: 'familiares', nome: 'Familiares', n: nFamiliares }] : [])];
 
   el.innerHTML = html`<div class="conteudo">
-    <header class="cabecalho"><p class="sobretitulo">Estudar</p><h1>Pessoas</h1>
+    <header class="cabecalho cabecalho-lista"><h1>Pessoas</h1>
       <p class="lead">Guitarras, violas, cantores, compositores, poetas e luthiers — cada ficha reúne os excertos e factos
         retirados das fontes aprovadas.</p>
       ${editando() ? html`<p class="acoes-lista">${botaoNova('pessoas')} ${botaoNova('pessoas', true)}</p>` : ''}</header>

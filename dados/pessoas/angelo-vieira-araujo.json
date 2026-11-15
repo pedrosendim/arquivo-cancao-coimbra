@@ -1,0 +1,288 @@
+{
+  "id": "angelo-vieira-araujo",
+  "tipo": "pessoa",
+  "nome": "Ângelo Vieira Araújo",
+  "nomes_alternativos": [
+    "Ângelo Araújo",
+    "Ângelo de Araújo"
+  ],
+  "papeis": [
+    "compositor",
+    "letrista",
+    "guitarrista",
+    "violista"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+      "doc": "gc-v:5662397883943181472",
+      "citacao": "ÂNGELO Vieira ARAÚJO nasceu em S. João da Madeira a 19 de Fevereiro de 1919, tendo sido registado pelos pais a 20 de Janeiro de 1920, que se transformo na data oficial do seu nascimento."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+      "doc": "gc-v:5662397883943181472",
+      "citacao": "Foi talvez a maior figura no canto e na música de Coimbra que nos anos 40 do século passado que passou por Coimbra. Compositor e instrumentista de eleição, deixou composições que jamais poderão ser esquecidas."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+      "doc": "gc-v:4723822880153695074",
+      "citacao": "foi ensaiado pelo estudante da Faculdade de Medicina da Universidade de Coimbra Ângelo Vieira Araújo para vocalizar a Balada da Despedida do 5.º Ano Médico de 1944-1945"
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+      "doc": "gc-v:5662397883943181472",
+      "citacao": "Foi um médico dedicado e notável, que viveu sempre em Lisboa acompanhado por gentes da música e do canto de Coimbra."
+    },
+    {
+      "fonte": "gc-iii",
+      "url": "https://guitarracoimbra.blogspot.com/2010/07/angelo-vieira-araujo.html",
+      "doc": "gc-iii:2365558290151033552",
+      "citacao": "faleceu o Dr. Ângelo Araújo, aos 90 anos, autor da Letra e música de muitos Fados de Coimbra conhecidos, Contos Velhinhos, Feiticeira, Santa Clara, etc. e Médico."
+    }
+  ],
+  "factos": [
+    {
+      "campo": "nascimento",
+      "valor": "S. João da Madeira, 19 de fevereiro de 1919",
+      "data": "1919-02-19",
+      "local": "S. João da Madeira",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+          "doc": "gc-v:5662397883943181472",
+          "citacao": "nasceu em S. João da Madeira a 19 de Fevereiro de 1919"
+        }
+      ],
+      "conflito": true,
+      "nota": ""
+    },
+    {
+      "campo": "nascimento",
+      "valor": "Carquejido, S. João da Madeira; 18 de fevereiro (1919)",
+      "data": "1919",
+      "local": "Carquejido, S. João da Madeira",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/angelo-araujo.html",
+          "doc": "gc-v:702579344120242215",
+          "citacao": "Faz hoje, dia 18 de Fevereiro de 2013, 94 anos, que o Dr. ÂNGELO VIEIRA ARAÚJO, nasceu em Carquejido, S.João da Madeira."
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/angelo-araujo.html",
+          "doc": "gc-v:702579344120242215",
+          "citacao": "Ângelo Vieira Araújo (1919 – 2010)"
+        }
+      ],
+      "conflito": true,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "data de registo (oficial): 20 de janeiro de 1920",
+      "data": "1920-01-20",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+          "doc": "gc-v:5662397883943181472",
+          "citacao": "tendo sido registado pelos pais a 20 de Janeiro de 1920, que se transformo na data oficial do seu nascimento."
+        }
+      ],
+      "conflito": true,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "data do bilhete de identidade: 1 de janeiro de 1920",
+      "data": "1920-01-01",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/angelo-araujo.html",
+          "doc": "gc-v:702579344120242215",
+          "citacao": "No seu bilhete de identidade figurava a data de 1 de Janeiro de 1920, pois foi a data em que foi registado."
+        }
+      ],
+      "conflito": true,
+      "nota": ""
+    },
+    {
+      "campo": "morte",
+      "valor": "Lisboa, 30 de julho de 2010; sepultado em S. João da Madeira",
+      "data": "2010-07-30",
+      "local": "Lisboa",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/02/angelo-araujo.html",
+          "doc": "gc-v:702579344120242215",
+          "citacao": "Faleceu em Lisboa, a 30 de Julho de 2010. Está sepultado na sua terra natal."
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+          "doc": "gc-v:5662397883943181472",
+          "citacao": "Faleceu no Hospital Militar em Lisboa. A 30 de Julho de 2010."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "formacao",
+      "valor": "estudante da Faculdade de Medicina da UC; formou-se em finais de 1947",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+          "doc": "gc-v:4723822880153695074",
+          "citacao": "estudante da Faculdade de Medicina da Universidade de Coimbra Ângelo Vieira Araújo"
+        },
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+          "doc": "gc-v:5662397883943181472",
+          "citacao": "Formaram-se no mesmo dia, em finais de 1947."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "profissao",
+      "valor": "médico; consultas de Fisiatria no Hospital Militar Central",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+          "doc": "gc-v:5662397883943181472",
+          "citacao": "Aos 86 anos, o Dr. Ângelo Araújo ainda dava consultas de Fisiatria no Hospital Militar Central"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "atividade",
+      "valor": "compositor, guitarrista, violista",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+          "doc": "gc-v:5662397883943181472",
+          "citacao": "ÂNGELO ARAÚJO (1919 – 2010). Compositor. Guitarrista. Violista"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "autor da letra e música de «Contos Velhinhos», «Feiticeira», «Santa Clara»",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/angelo-vieira-araujo.html",
+          "doc": "gc-iii:2365558290151033552",
+          "citacao": "autor da Letra e música de muitos Fados de Coimbra conhecidos, Contos Velhinhos, Feiticeira, Santa Clara, etc."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "«Feiticeira», o primeiro fado composto por ele",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/07/alberto-ribeiro-canta-feiticeira-de.html",
+          "doc": "gc-iii:880590275306632205",
+          "citacao": "Alberto Ribeiro canta \"Feiticeira\", de Ângelo Araújo, no filme Capas Negras. Foi o primeiro fado composto por este autor agora desaparecido."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "texto e música da «Balada da Despedida do 5.º Ano Médico de 1944-1945 / Coimbra no Adeus»",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2013/10/domingos-marques-canta-adeus-coimbra.html",
+          "doc": "gc-v:4723822880153695074",
+          "citacao": "Balada da Despedida do 5.º Ano Médico de 1944-1945 [título]/Coimbra no Adeus [subtítulo] (Vou partir, vamos partir), texto e música do referido estudante."
+        }
+      ],
+      "conflito": false,
+      "nota": "«o referido estudante» é Ângelo Vieira Araújo, nomeado na frase anterior do mesmo post."
+    },
+    {
+      "campo": "outro",
+      "valor": "composições: «Carta», «Feiticeira», «Contos Velhinhos», «Maria se fores ao baile» (em parte), «Santa Clara», «Balada ao Crepúsculo»",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+          "doc": "gc-v:5662397883943181472",
+          "citacao": "mas quem não conhece a sua “FEITICEIRA (Ó meu amor)”, os “CONTOS VELHINHOS (Contos velhinhos de amor)”, a “MARIA SE FORES AO BAILE” que é parte sua, a célebre “SANTA CLARA (Santa Clara, Santa Clara)”, a “BALADA AO CREPÚSCULO (As ondas, beijando a areia)”"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "grande amigo de Artur Paredes, que só a ele entregava os cuidados médicos das mãos",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+          "doc": "gc-v:5662397883943181472",
+          "citacao": "foi grande amigo de mestre Artur Paredes (1899 – 1980), que só a ele entregava os cuidados médicos das suas mãos"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "polémica com o realizador Armando de Miranda a propósito do filme «Capas Negras» (1947)",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2014/02/antonio-aleixo-e-angelo-araujo.html",
+          "doc": "gc-v:5662397883943181472",
+          "citacao": "em que este não cumpriu com o que combinou com Ângelo Araújo em relação à intervenção estudantil e académica de Coimbra e que provocou tanta polémica e revolta na Academia"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "relacoes": [],
+  "imagens": [
+    {
+      "url": "http://photos1.blogger.com/img/258/3919/1024/Grupo%20de%20Santarm%20Dr.Angelo%20Arajo%20Foto%20com%20fitas.jpg",
+      "legenda": "Ângelo de Araújo, ainda estudante, com as Fitas de Medicina.",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2005/06/foto-de-ngelo-de-arajo-ainda-estudante.html",
+          "doc": "gc-i:111979723621722921",
+          "citacao": "Foto de Ângelo de Araújo, ainda estudante, com as Fitas de Medicina."
+        }
+      ]
+    }
+  ],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

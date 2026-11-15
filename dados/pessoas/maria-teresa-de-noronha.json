@@ -1,0 +1,60 @@
+{
+  "id": "maria-teresa-de-noronha",
+  "tipo": "pessoa",
+  "nome": "Maria Teresa de Noronha",
+  "nomes_alternativos": [
+    "Teresa de Noronha"
+  ],
+  "papeis": [
+    "cantor"
+  ],
+  "biografia": [],
+  "factos": [
+    {
+      "campo": "atuacao",
+      "valor": "canta «Canção duma Tricana» (vídeo publicado no blogue Guitarra de Coimbra III)",
+      "fontes": [
+        {
+          "fonte": "gc-iii",
+          "url": "https://guitarracoimbra.blogspot.com/2010/08/maria-teresa-de-noronha-canta-cancao.html",
+          "doc": "gc-iii:3431138574836779087",
+          "citacao": "Maria Teresa de Noronha canta \"Canção duma Tricana\""
+        }
+      ],
+      "conflito": false,
+      "nota": "O post diz que os acompanhantes eram «lisboetas»; não se criaram fichas para eles (decisão do fundador)."
+    },
+    {
+      "campo": "outro",
+      "valor": "dada como exemplo de mulher que canta o Fado e a Canção de Coimbra «com bastante mestria»",
+      "fontes": [
+        {
+          "fonte": "gc-i",
+          "url": "https://guitarradecoimbra.blogspot.com/2007/01/cd-cristina-cruz-coimbra-menina-do-meu.html",
+          "doc": "gc-i:6065630149895398648",
+          "citacao": "Raramente têm aparecido mulheres a cantar o Fado e a Canção de Coimbra mas, quando aparecem, fazem-no com bastante mestria. Temos o exemplo de Maria Teresa de Noronha, para não ir mais longe."
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "conhecido convívio com o cantor de Coimbra José Paradela de Oliveira",
+      "fontes": [
+        {
+          "fonte": "gc-v",
+          "url": "https://guitarradecoimbra4.blogspot.com/2017/01/paradela-de-oliveira-no-coliseu-dos.html",
+          "doc": "gc-v:7509129377408672594",
+          "citacao": "sendo conhecido algum convívio que manteve com Maria Teresa de Noronha, Pedro Magalhães Ramalho, Plínio Sérgio e outros."
+        }
+      ],
+      "conflito": false,
+      "nota": "Frase sobre José Paradela de Oliveira."
+    }
+  ],
+  "relacoes": [],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

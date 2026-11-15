@@ -1,0 +1,50 @@
+{
+  "id": "canto-a-coimbra-victor-almeida-e-silva",
+  "titulo": "Canto a Coimbra",
+  "titulos_alternativos": [],
+  "genero": "outro",
+  "musica": [
+    "victor-almeida-e-silva"
+  ],
+  "letra": ["aurelino-costa"],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: Vítor Almeida e Silva",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=YA9YiKXNsVw",
+          "doc": "youtube:w761f54ea6a69ee32",
+          "citacao": "Música: Vítor Almeida e Silva"
+        }
+      ],
+      "conflito": false,
+      "nota": "«Vítor Almeida e Silva» é nome alternativo da ficha victor-almeida-e-silva."
+    },
+    {
+      "campo": "outro",
+      "valor": "Letra: Aurelino Costa",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=YA9YiKXNsVw",
+          "doc": "youtube:w761f54ea6a69ee32",
+          "citacao": "Letra: Aurelino Costa"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=YA9YiKXNsVw",
+      "doc": "youtube:w761f54ea6a69ee32",
+      "citacao": "Canto a Coimbra | Grupo de Fado d'Anto | Serenata da Latada 2023"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}

@@ -6,15 +6,45 @@
   "titulo": "Cantiga de Amores - Paulo Saraiva | Novos Vinte",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "pedro-sendim-miranda",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "cantiga-de-amores-paulo-saraiva"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/vTKkNWvG-e8/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=vTKkNWvG-e8"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=vTKkNWvG-e8",
+      "doc": "youtube:w5a7a9a8c737f5386",
+      "citacao": "Cantiga de Amores - Paulo Saraiva | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=vTKkNWvG-e8",
+      "doc": "youtube:w5a7a9a8c737f5386",
+      "citacao": "Voz: Pedro Sendim Miranda e João Mendes da Silva"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=vTKkNWvG-e8",
+      "doc": "youtube:w5a7a9a8c737f5386",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=vTKkNWvG-e8",
+      "doc": "youtube:w5a7a9a8c737f5386",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Cantiga de Amores - Paulo Saraiva | Novos Vinte». O título não nomeia os intérpretes.",

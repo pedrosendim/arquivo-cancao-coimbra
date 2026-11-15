@@ -6,15 +6,30 @@
   "titulo": "Canção do Trovador | Grupo de Fado d'Anto",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "antonio-portugal"
   ],
-  "obras": [],
+  "obras": [
+    "cancao-do-trovador"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/iUL6CK5V8Pc/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=iUL6CK5V8Pc"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=iUL6CK5V8Pc",
+      "doc": "youtube:wa5305eb47e89270a",
+      "citacao": "Canção do Trovador | Grupo de Fado d'Anto"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=iUL6CK5V8Pc",
+      "doc": "youtube:wa5305eb47e89270a",
+      "citacao": "A todos aqueles que cantaram e lutaram pela Democracia em Portugal deixamos a nossa singela homenagem, com um tema musicado por António Portugal e letra de Manuel Alegre, \"Canção do Trovador\"."
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Canção do Trovador | Grupo de Fado d'Anto».",

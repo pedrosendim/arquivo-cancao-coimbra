@@ -6,15 +6,45 @@
   "titulo": "Altas Torres | Serenata Monumental 2024",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues",
+    "luis-baptista"
   ],
-  "obras": [],
+  "obras": [
+    "altas-torres"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/1dzq6yNEIiw/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=1dzq6yNEIiw"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=1dzq6yNEIiw",
+      "doc": "youtube:we2f92725b54a4143",
+      "citacao": "Altas Torres | Serenata Monumental 2024"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=1dzq6yNEIiw",
+      "doc": "youtube:we2f92725b54a4143",
+      "citacao": "Guitarra de Coimbra: João Barreirinhas, Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=1dzq6yNEIiw",
+      "doc": "youtube:we2f92725b54a4143",
+      "citacao": "Viola: Vasco Rodrigues"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=1dzq6yNEIiw",
+      "doc": "youtube:we2f92725b54a4143",
+      "citacao": "Voz: Luís Afonso"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Altas Torres | Serenata Monumental 2024». O título não nomeia os intérpretes.",

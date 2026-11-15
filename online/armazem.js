@@ -11,6 +11,8 @@
 //   - Mensagens da página Contacto: só os administradores as leem. Até 5 por hora de cada endereço IP e 500 guardadas.
 //   - Alterações recentes: as fichas que acabaram de ser publicadas, enquanto a Cloudflare constrói o site. O site de
 //     cada visitante junta-as por cima do base.json (site/js/estado.js), e assim uma alteração vê-se logo.
+//   - Acordes dos vídeos: a primeira análise automática de quem visita fica para todos («por rever») até um editor a
+//     corrigir ou marcar como revista. Só nomes de acordes e tempos, nunca o áudio.
 
 const MINUTO = 60_000, HORA = 60 * MINUTO;
 const VALIDADE_LINK = 7 * 24 * HORA;
@@ -18,6 +20,7 @@ const VALIDADE_RECENTES = 20 * MINUTO; // a mesma de site/js/estado.js
 const ESPERA = 15 * MINUTO, TENTATIVAS_CONTA = 5, TENTATIVAS_IP = 20;
 const LINK_INVALIDO = 'link-invalido';
 const MENSAGENS_POR_HORA = 5, MENSAGENS_GUARDADAS = 500;
+const ACORDES_POR_HORA = 30;
 
 const hex = (bytes) => [...new Uint8Array(bytes)].map((x) => x.toString(16).padStart(2, '0')).join('');
 const resumo = async (texto) => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(texto)));
@@ -195,6 +198,47 @@ export class Armazem {
     return { ok: true };
   }
 
+  // ---- acordes dos vídeos (online/api/acordes.js; as mesmas regras de scripts/servidor.py, guardar_acordes)
+  async acordesLer({ chave }) {
+    const r = await this.g.get(`acordes:${chave}`);
+    if (!r) return {};
+    const { historico, ...resto } = r;
+    return resto;
+  }
+
+  async acordesChaves() {
+    return { chaves: [...(await this.g.list({ prefix: 'acordes:' })).keys()].map((k) => k.slice('acordes:'.length)) };
+  }
+
+  /** Uma análise automática fica se ainda não houver acordes do vídeo, ou se só houver outra automática que cobre menos;
+   *  uma correção (por = quem) fica sempre, e a versão anterior vai para o histórico (as 10 últimas). Até 30 análises
+   *  automáticas por hora de cada endereço IP. */
+  async acordesGuardar({ chave, linha, cobertura, batida = null, onda = null, ondaPs = 4, motor = null, por = null, revisto = false, nota = '', ip }) {
+    const agora = Date.now();
+    if (!por) {
+      const k = `acordes-ip:${await resumo(ip || '?')}`, c = await this.g.get(k);
+      const n = c && agora - c.desde < HORA ? c.n + 1 : 1;
+      if (n > ACORDES_POR_HORA) return { erro: 'muitas' };
+      await this.g.put(k, { n, desde: n === 1 ? agora : c.desde });
+    }
+    const chaveG = `acordes:${chave}`, atual = await this.g.get(chaveG);
+    // uma análise automática do motor novo (btc) substitui uma automática do antigo, mesmo que cubra o mesmo
+    const melhorMotor = motor === 'btc' && atual?.motor !== 'btc';
+    if (!por && atual && (atual.origem !== 'automatica' || ((atual.cobertura || 0) >= cobertura && !melhorMotor))) {
+      const { historico, ...resto } = atual;
+      return { ok: true, guardado: false, ...resto };
+    }
+    const anterior = atual ? (({ historico, ...r }) => r)(atual) : null;
+    const ritmo = batida || atual?.batida; // uma correção sem andamento guarda o que já havia
+    const contorno = onda || (por ? atual?.onda : null), qualMotor = motor || (por ? atual?.motor : null); // a correção mantém-nos
+    const porSegundo = onda ? ondaPs : (atual?.ondaPs || 4);
+    const novo = { chave, linha, cobertura, ...(ritmo ? { batida: ritmo } : {}), ...(contorno ? { onda: contorno, ondaPs: porSegundo } : {}), ...(qualMotor ? { motor: qualMotor } : {}), em: new Date(agora).toISOString(), origem: por ? 'humana' : 'automatica',
+      estado: revisto ? 'revisto' : 'por-rever', ...(por ? { por } : {}), ...(por && nota ? { nota: String(nota).slice(0, 300) } : {}), historico: anterior ? [anterior, ...(atual.historico || [])].slice(0, 10) : [] };
+    await this.g.put(chaveG, novo);
+    const { historico, ...resto } = novo;
+    return { ok: true, guardado: true, ...resto };
+  }
+
   async guardarRecentes({ itens, em }) {
     await this.g.put(Object.fromEntries(itens.map(({ caminho, conteudo }) => [`recente:${caminho}`, { caminho, conteudo, em }])));
     return { ok: true };
@@ -211,7 +255,7 @@ export class Armazem {
 }
 
 const OPERACOES = ['criarLink', 'verLink', 'definir', 'entrar', 'versao', 'mudar', 'estado', 'guardarRecentes', 'recentes',
-  'guardarMensagem', 'mensagens', 'marcarMensagem', 'apagarMensagem',
+  'guardarMensagem', 'mensagens', 'marcarMensagem', 'apagarMensagem', 'acordesLer', 'acordesGuardar', 'acordesChaves',
   'idDe', 'nomeDe', 'mudarUtilizador', 'criarConta', 'ligarGithub', 'desligarGithub', 'contaDoGithub'];
 
 /** Pede uma operação ao armazém (ao Durable Object, a partir do Worker). */

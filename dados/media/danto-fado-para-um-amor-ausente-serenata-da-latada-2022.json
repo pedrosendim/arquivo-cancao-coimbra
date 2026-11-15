@@ -6,15 +6,45 @@
   "titulo": "Fado para um Amor Ausente | Grupo de Fado d'Anto | Serenata da Latada 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "tiago-rocha",
+    "mario-domingos",
+    "joao-barreirinhas",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "fado-para-um-amor-ausente"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/pl5C-V8xseI/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=pl5C-V8xseI"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pl5C-V8xseI",
+      "doc": "youtube:w44950ba5a637284a",
+      "citacao": "Fado para um Amor Ausente | Grupo de Fado d'Anto | Serenata da Latada 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pl5C-V8xseI",
+      "doc": "youtube:w44950ba5a637284a",
+      "citacao": "Voz: Tiago Rocha"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pl5C-V8xseI",
+      "doc": "youtube:w44950ba5a637284a",
+      "citacao": "Guitarra: Mário Domingos e João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=pl5C-V8xseI",
+      "doc": "youtube:w44950ba5a637284a",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Fado para um Amor Ausente | Grupo de Fado d'Anto | Serenata da Latada 2022».",

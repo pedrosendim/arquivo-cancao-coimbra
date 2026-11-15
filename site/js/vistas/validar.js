@@ -3,7 +3,8 @@
 // fontes por comentar, fontes propostas, fichas e testemunhos de contribuidores à espera de revisão, citações por
 // confirmar, faixas que podem ser de uma obra; no separador «Rever as fichas», a fila das fichas por rever
 // (revisao.js). Nada aqui muda os dados sozinho: cada caso abre a ficha ou tem os botões para quem decide.
-import { E, PAPEIS, CAMPOS, REL, vida, nomeDe, nomeContribuidor } from '../estado.js';
+import { E, PAPEIS, CAMPOS, REL, vida, nomeDe, nomeContribuidor, anoGravacao, fonteNome } from '../estado.js';
+import { retrato } from '../componentes.js';
 import { html, raw, norm, plural, fmtData, definirParams, compararPt, enderecoSeguro } from '../util.js';
 import { editando, podeAprovar, sessao } from '../edicao.js';
 import { ESPECIES } from '../fichas.js';
@@ -161,7 +162,75 @@ const cartaoFicha = (tipo, x) => {
 /** Um par de fichas, com os botões «São a mesma: juntar» e «São diferentes» (este pergunta, sem obrigar, como se
  *  distinguem). Os pares que as fichas já distinguem não têm o «juntar». Antes de juntar, a janela «Vai ficar assim»
  *  (edicao.js) mostra o que passa da segunda ficha para a primeira. */
+// ---- pessoas lado a lado: tudo o que ajuda a decidir se são a mesma, sem abrir as fichas (pedido do fundador, 14-11-2026).
+// Só junta o que as fichas já dizem; o que as duas têm em comum fica realçado, e as épocas comparam-se pelas datas dos factos
+// e dos discos (as datas dos vídeos são de publicação, não contam).
+const anoDe = (s) => { const m = String(s || '').match(/\b(1[89]\d\d|20\d\d)\b/); return m ? +m[1] : null; };
+function perfil(x) {
+  const rel = E.relacoesDe[x.id] || [], rotulo = (r) => (r.sentido === 'dir' ? REL[r.tipo]?.dir : REL[r.tipo]?.inv) || r.tipo;
+  const grupoRel = (g) => rel.filter((r) => REL[r.tipo]?.grupo === g && r.tipo !== 'membro_de');
+  const grupos = rel.filter((r) => r.tipo === 'membro_de' && r.sentido === 'dir').map((r) => r.outro);
+  const discos = (E.gravacoesDe[x.id] || []).map(({ gravacao: g }) => g);
+  const anos = [...(x.factos || []).map((f) => anoDe(f.data)), ...discos.map((g) => anoDe(anoGravacao(g)?.texto || g.ano))].filter(Boolean);
+  const pessoasLigadas = new Set([...rel.map((r) => r.outro), ...discos.flatMap((g) => (g.interpretes || []).map((i) => i.pessoa))]);
+  pessoasLigadas.delete(x.id);
+  return { x, rel, rotulo, grupoRel, grupos, discos, anos, pessoasLigadas, media: E.mediaDe[x.id] || [], obras: E.obrasDe[x.id] || [],
+    fontes: [...new Set((x.factos || []).flatMap((f) => (f.fontes || []).map((c) => c.fonte)).filter(Boolean))] };
+}
+const epoca = (anos) => (anos.length ? (Math.min(...anos) === Math.max(...anos) ? `${anos[0]}` : `${Math.min(...anos)}–${Math.max(...anos)}`) : '');
+function fichaLadoALado(P, Q) {
+  const x = P.x, comum = (id) => Q.pessoasLigadas.has(id) || Q.grupos.includes(id) || id === Q.x.id;
+  const pessoa = (id, antes = '') => html`<span class="${comum(id) ? 'comum' : ''}">${antes}<a href="#/pessoa/${id}">${nomeDe(id)}</a></span>`;
+  const linha = (rotulo, itens, { vazio = '', sep = ' · ' } = {}) => (!itens.length && !vazio ? '' : html`<dt>${rotulo}</dt><dd>${itens.length ? itens.map((v, i) => html`${i ? sep : ''}${v}`) : html`<span class="mudo">${vazio}</span>`}</dd>`);
+  const factos = (x.factos || []).filter((f) => !['nome_completo'].includes(f.campo)).slice().sort((f, g) => (anoDe(f.data) || 9999) - (anoDe(g.data) || 9999));
+  return html`<div class="par-ficha par-ficha-rica">
+    <div class="par-cabeca">${retrato(x, 'retrato par-retrato')}<div><a href="#/pessoa/${x.id}"><b>${x.nome}</b></a>
+      <small>${[vida(x), (x.papeis || []).filter((k) => k !== 'outro').map((k) => PAPEIS[k] || k).join(', ')].filter(Boolean).join(' · ') || 'sem datas nem papéis'}</small></div></div>
+    <dl class="par-dados">
+      ${x.nomes_alternativos?.length ? linha('Outros nomes', x.nomes_alternativos) : ''}
+      ${linha('Época', P.anos.length ? [`${epoca(P.anos)} (${plural(P.anos.length, 'data', 'datas')})`] : [], { vazio: 'sem datas' })}
+      ${linha('Grupos', P.grupos.map((id) => pessoa(id)))}
+      ${linha('Família', P.grupoRel('familia').slice(0, 4).map((r) => pessoa(r.outro, `${P.rotulo(r)} `)))}
+      ${linha('Ensino e parcerias', [...P.grupoRel('ensino'), ...P.grupoRel('musica')].slice(0, 5).map((r) => pessoa(r.outro, `${P.rotulo(r)} `)))}
+      ${linha('Factos', factos.slice(0, 4).map((f) => html`<span class="par-facto">${anoDe(f.data) ? `${anoDe(f.data)} · ` : ''}${CAMPOS[f.campo] || f.campo}: ${String(f.valor || '').slice(0, 90)}${String(f.valor || '').length > 90 ? '…' : ''}</span>`), { sep: '' })}
+      ${factos.length > 4 ? html`<dt></dt><dd class="mudo">e mais ${factos.length - 4}</dd>` : ''}
+      ${linha('Discos', P.discos.slice(0, 3).map((g) => `${g.titulo || g.id}${anoDe(anoGravacao(g)?.texto || g.ano) ? ` (${anoDe(anoGravacao(g)?.texto || g.ano)})` : ''}`).concat(P.discos.length > 3 ? [`+${P.discos.length - 3}`] : []))}
+      ${linha('Vídeos e áudios', P.media.slice(0, 3).map((m) => (m.titulo || '').slice(0, 60)).concat(P.media.length > 3 ? [`+${P.media.length - 3}`] : []))}
+      ${linha('Obras', P.obras.slice(0, 3).map(({ obra, papel }) => `${obra.titulo} (${papel})`))}
+      ${linha('Fontes', P.fontes.map(fonteNome))}
+    </dl>${!x.factos?.length && !P.rel.length && !P.discos.length && !P.media.length && !P.obras.length ? html`<p class="mudo par-vazia">Ficha quase vazia: só o nome.</p>` : ''}</div>`;
+}
+/** O que as duas fichas têm em comum e onde se afastam: ajuda, não decide. */
+function comparacao(P, Q) {
+  const em = [];
+  const gruposComuns = P.grupos.filter((g) => Q.grupos.includes(g)), pessoasComuns = [...P.pessoasLigadas].filter((id) => Q.pessoasLigadas.has(id) && !gruposComuns.includes(id));
+  if (gruposComuns.length) em.push(`mesmo grupo: ${gruposComuns.map(nomeDe).join(', ')}`);
+  if (pessoasComuns.length) em.push(`ligadas às mesmas pessoas: ${pessoasComuns.slice(0, 4).map(nomeDe).join(', ')}${pessoasComuns.length > 4 ? '…' : ''}`);
+  const papeis = (P.x.papeis || []).filter((k) => k !== 'outro' && (Q.x.papeis || []).includes(k));
+  if (papeis.length) em.push(`o mesmo papel: ${papeis.map((k) => PAPEIS[k] || k).join(', ')}`);
+  const longe = [];
+  if (P.anos.length && Q.anos.length) {
+    const [a0, a1, b0, b1] = [Math.min(...P.anos), Math.max(...P.anos), Math.min(...Q.anos), Math.max(...Q.anos)];
+    const dist = Math.max(b0 - a1, a0 - b1);
+    if (dist > 0) longe.push(`Épocas sem nada em comum: ${epoca(P.anos)} e ${epoca(Q.anos)} (${dist} anos de distância)`);
+    else em.push(`épocas que se cruzam: ${epoca(P.anos)} e ${epoca(Q.anos)}`);
+  }
+  return html`${em.length ? html`<p class="par-motivo par-comum">Em comum: ${em.join(' · ')}.</p>` : html`<p class="par-motivo">Nada em comum nas duas fichas (grupos, pessoas, papéis, épocas).</p>`}
+    ${longe.length ? html`<p class="par-motivo par-longe">${longe.join(' · ')}.</p>` : ''}`;
+}
+
 function par(tipo, { a, b, parecido, motivo }, ed) {
+  if (tipo === 'pessoas') {
+    const P = perfil(a), Q = perfil(b);
+    return html`<div class="par par-rico">${fichaLadoALado(P, Q)}<span class="par-e">e</span>${fichaLadoALado(Q, P)}
+      ${parecido ? html`<p class="par-motivo">Porquê aqui: ${parecido}.</p>` : ''}
+      ${motivo ? html`<p class="par-motivo">As fichas já as distinguem: ${motivo}.</p>` : ''}
+      ${comparacao(P, Q)}
+      ${ed ? html`<div class="acoes">
+        ${motivo ? '' : html`<button class="botao peq" data-acao="juntar" data-tipo="${tipo}" data-manter="${a.id}" data-outra="${b.id}">São a mesma: juntar</button>`}
+        <button class="botao peq" data-acao="distintas" data-tipo="${tipo}" data-a="${a.id}" data-b="${b.id}"
+          data-pedir="Como se distinguem? (opcional: fica registado nas duas fichas, assinado por si)">São diferentes</button></div>` : ''}</div>`;
+  }
   return html`<div class="par">${cartaoFicha(tipo, a)}<span class="par-e">e</span>${cartaoFicha(tipo, b)}
     ${parecido ? html`<p class="par-motivo">Porquê aqui: ${parecido}.</p>` : ''}
     ${motivo ? html`<p class="par-motivo">As fichas já as distinguem: ${motivo}.</p>` : ''}

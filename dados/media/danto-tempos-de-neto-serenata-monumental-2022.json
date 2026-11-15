@@ -6,15 +6,44 @@
   "titulo": "Tempos de Neto | Grupo de Fado d'Anto | Serenata Monumental 2022",
   "data": "",
   "pessoas": [
-    "grupo-de-fado-danto"
+    "grupo-de-fado-danto",
+    "joao-barreirinhas",
+    "mario-domingos",
+    "vasco-rodrigues"
   ],
-  "obras": [],
+  "obras": [
+    "tempos-de-neto"
+  ],
   "gravacao": "",
   "miniatura": "https://i.ytimg.com/vi/0hQyG1jKRQU/hqdefault.jpg",
   "fontes": [
     {
       "fonte": "youtube",
       "url": "https://www.youtube.com/watch?v=0hQyG1jKRQU"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=0hQyG1jKRQU",
+      "doc": "youtube:w1bf1a3d8339b01e2",
+      "citacao": "Tempos de Neto | Grupo de Fado d'Anto | Serenata Monumental 2022"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=0hQyG1jKRQU",
+      "doc": "youtube:w1bf1a3d8339b01e2",
+      "citacao": "Música: João Barreirinhas"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=0hQyG1jKRQU",
+      "doc": "youtube:w1bf1a3d8339b01e2",
+      "citacao": "Guitarra: João Barreirinhas e Mário Domingos"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=0hQyG1jKRQU",
+      "doc": "youtube:w1bf1a3d8339b01e2",
+      "citacao": "Viola: Vasco Rodrigues"
     }
   ],
   "nota": "Publicado no canal do próprio grupo («d'Anto - Grupo de Fado de Coimbra»), com o título «Tempos de Neto | Grupo de Fado d'Anto | Serenata Monumental 2022».",

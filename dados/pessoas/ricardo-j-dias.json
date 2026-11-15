@@ -1,0 +1,60 @@
+{
+  "id": "ricardo-j-dias",
+  "tipo": "pessoa",
+  "nome": "Ricardo J. Dias",
+  "nomes_alternativos": [],
+  "papeis": [
+    "outro"
+  ],
+  "biografia": [
+    {
+      "fonte": "gc-i",
+      "url": "https://guitarradecoimbra.blogspot.com/2005/04/capa-do-cd-romance-cano-e-guitarra-de_20.html",
+      "doc": "gc-i:111395244363620224",
+      "citacao": "Ainda colaboram neste disco Miguel Drago à guitarra, José Carlos das Neves à viola, Pável Tchangli em violoncelo e Ricardo J. Dias no acordeão."
+    },
+    {
+      "fonte": "gc-ii",
+      "url": "https://guitarrasdecoimbra.blogspot.com/2009/02/blog-post_6223.html?showComment=1234061340000#c5579930757833354643",
+      "doc": "gc-ii:c5579930757833354643",
+      "citacao": "Creio que o executante de acordeão chama-se Ricardo J. Dias."
+    },
+    {
+      "fonte": "discogs",
+      "url": "https://www.discogs.com/artist/4033661",
+      "doc": "discogs:wfb5a079a47a5af98",
+      "citacao": "Ricardo Dias Ensemble is Portuguese fado group formed in 2013, lead by Ricardo J. Dias, where he plays accordion and keys, accompanied by José Vilhena on vocals, Ricardo Dias on acoustic guitar, Ni Ferreirinha on viola (a type of portuguese guitar) and Bernardo Moreira on double bass."
+    },
+    {
+      "fonte": "gc-v",
+      "url": "https://guitarradecoimbra4.blogspot.com/2015/01/ricardo-dias-ensemble_17.html",
+      "doc": "gc-v:6415702352396943019",
+      "citacao": "Ricardo J. Dias – (acordeão e piano"
+    },
+    {
+      "fonte": "cm-coimbra",
+      "url": "https://www.coimbra.pt/wp-content/uploads/2022/09/Programacao.pdf",
+      "doc": "cm-coimbra:w49adfd40b3069844",
+      "citacao": "Com Luís Barroso (guitarra portuguesa), Luís Carlos Santos (guitarra clássica) e Ni Ferreirinha (baixo e direção artística), este espetáculo conta também em palco com Ricardo J. Dias (piano)"
+    }
+  ],
+  "factos": [],
+  "relacoes": [
+    {
+      "tipo": "membro_de",
+      "alvo": "ricardo-dias-ensemble",
+      "fontes": [
+        {
+          "fonte": "discogs",
+          "url": "https://www.discogs.com/artist/4033661",
+          "doc": "discogs:wfb5a079a47a5af98",
+          "citacao": "Ricardo Dias Ensemble is Portuguese fado group formed in 2013, lead by Ricardo J. Dias"
+        }
+      ],
+      "nota": "Dirige o grupo (acordeão e teclas)."
+    }
+  ],
+  "imagens": [],
+  "ligacoes": [],
+  "estado_revisao": "rascunho"
+}

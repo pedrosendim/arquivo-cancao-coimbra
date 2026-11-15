@@ -1,0 +1,50 @@
+{
+  "id": "balada-do-rei-vadio",
+  "titulo": "Balada do Rei Vadio",
+  "titulos_alternativos": [],
+  "genero": "balada",
+  "musica": [
+    "luiz-goes"
+  ],
+  "letra": [],
+  "ano": "",
+  "factos": [
+    {
+      "campo": "outro",
+      "valor": "Música: Luiz Goes",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=q6TbHfFhJaA",
+          "doc": "youtube:wf2d427bb38b69be7",
+          "citacao": "Música: Luiz Goes"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    },
+    {
+      "campo": "outro",
+      "valor": "Letra: Leonel Neves",
+      "fontes": [
+        {
+          "fonte": "youtube",
+          "url": "https://www.youtube.com/watch?v=q6TbHfFhJaA",
+          "doc": "youtube:wf2d427bb38b69be7",
+          "citacao": "Letra: Leonel Neves"
+        }
+      ],
+      "conflito": false,
+      "nota": ""
+    }
+  ],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=q6TbHfFhJaA",
+      "doc": "youtube:wf2d427bb38b69be7",
+      "citacao": "Balada do Rei Vadio - Grupo de Fado MAIO | Serenata Monumental 2022"
+    }
+  ],
+  "estado_revisao": "rascunho"
+}
