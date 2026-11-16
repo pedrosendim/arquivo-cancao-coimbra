@@ -92,8 +92,20 @@ const ligacaoFora = (url, plataforma) => {
 };
 
 /** Botão ▶ de um item (ou, se não toca aqui, ligação ao site original): faixas, discos, cartões com várias plataformas. */
+/** Ícones das plataformas mais comuns, nos botões de ouvir (o nome vai na dica e no rótulo para leitores de ecrã). */
+const ICONE_PLATAFORMA = {
+  youtube: '<rect x="1.5" y="5" width="21" height="14" rx="4" fill="#ff0000"/><path d="M10 9v6l5.2-3z" fill="#fff"/>',
+  spotify: '<circle cx="12" cy="12" r="10.5" fill="#1db954"/><path d="M6.4 9.2c3.8-1.1 8-.8 11.3 1.1M7.1 12.4c3.1-.8 6.4-.5 9.1 1M7.8 15.4c2.5-.6 5-.4 7.1.7" stroke="#000" stroke-width="1.7" fill="none" stroke-linecap="round"/>',
+  'apple-music': '<rect x="1.5" y="1.5" width="21" height="21" rx="5.5" fill="#fa2d48"/><path d="M9.4 16V7.7l6.6-1.4v8.3" stroke="#fff" stroke-width="1.6" fill="none" stroke-linejoin="round"/><circle cx="7.7" cy="16.2" r="2" fill="#fff"/><circle cx="14.3" cy="14.8" r="2" fill="#fff"/>',
+  soundcloud: '<path d="M9.5 17.5h9a3.6 3.6 0 0 0 .2-7.2 5 5 0 0 0-9.2-2z" fill="#ff5500"/><path d="M2.8 14v3M5 11.8v5.7M7.3 10v7.5" stroke="#ff5500" stroke-width="1.5" stroke-linecap="round"/>',
+  vimeo: '<rect x="1.5" y="1.5" width="21" height="21" rx="5" fill="#1ab7ea"/><path d="M6 9.4 7.2 8.6c.9 3.4 1.8 7.8 2.8 7.8 1.4 0 4.6-5.4 4.7-7 .1-1.2-1.4-1.3-2.4-.6.9-2.6 5.4-3.1 4.9.3-.4 2.7-4.4 8.7-6.8 8.7-2 0-2.8-6.3-3.6-7.6z" fill="#fff"/>',
+};
+const iconePlataforma = (p) => (ICONE_PLATAFORMA[p] ? raw(`<svg class="icone-plataforma" viewBox="0 0 24 24" aria-hidden="true">${ICONE_PLATAFORMA[p]}</svg>`) : '');
+
 export function botaoOuvir(it) {
   const nome = NOME_PLATAFORMA[it.plataforma] || '';
+  const icone = iconePlataforma(it.plataforma);
+  if (tocaAqui(it) && icone) return html`<button class="botao peq botao-plataforma" data-tocar="${raw(dadosItem(it))}" title="Ouvir: ${nome}" aria-label="Tocar: ${it.titulo || ''} (${nome})">${icone}</button>`;
   if (tocaAqui(it)) return html`<button class="botao peq" data-tocar="${raw(dadosItem(it))}" aria-label="Tocar: ${it.titulo || ''} (${nome})">▶ ${nome || 'Ouvir'}</button>`;
   const u = enderecoSeguro(it.url);
   return u ? html`<a class="botao peq" href="${u}" target="_blank" rel="noopener" title="Abre ${ondeVer(it)}">${nome || 'Ver'} ↗</a>` : '';
@@ -264,12 +276,12 @@ export function figuraImagem(url, legenda, ligacao) {
 
 /** Imagem de um cartão (retrato, capa, avatar): só se descarrega perto do ecrã; se falhar, sai e fica o fundo. */
 export const imagemCartao = (url, { preguicosa = true, im = null } = {}) =>
-  html`<img class="img-cartao" src="${url}" alt="" ${im?.recorte ? raw(`style="${estiloRecorte(im)}"`) : ''} ${preguicosa ? raw('loading="lazy"') : ''} decoding="async" onerror="this.remove()">`;
+  html`<img class="img-cartao" src="${url}" alt="" ${im?.recorte ? raw(`style="${estiloRecorte(im)}"`) : ''} ${preguicosa ? raw('loading="lazy"') : ''} decoding="async" onerror="const c = this.parentElement; if (c?.dataset.iniciais) { c.classList.add('sem-foto'); c.textContent = c.dataset.iniciais; } else this.remove()">`;
 
 export function retrato(p, classe = 'retrato', opcoes = {}) {
   const im = p.imagens?.[0], img = im?.url;
   return img
-    ? html`<div class="${classe}" role="img" aria-label="${p.nome}">${imagemCartao(miniatura(img, 600), { ...opcoes, im })}</div>`
+    ? html`<div class="${classe}" role="img" aria-label="${p.nome}" data-iniciais="${iniciais(p.nome)}">${imagemCartao(miniatura(img, 600), { ...opcoes, im })}</div>`
     : html`<div class="${classe} sem-foto" aria-hidden="true">${iniciais(p.nome)}</div>`;
 }
 
@@ -332,3 +344,8 @@ export function semServidor() {
   return html`<div class="vazio"><h3>Servidor local desligado</h3>
     <p>O arquivo pesquisável precisa do servidor local. Na pasta do projeto, corra <code>python scripts/servidor.py --abrir</code>.</p></div>`;
 }
+
+/** Capa pequena de um disco, para as listas da ficha: a imagem da ficha do disco ou, sem ela, o formato («EP», «LP»…). */
+export const capaPequena = (g, tamanho = 160) => (g?.capa?.url
+  ? html`<span class="capa-pequena">${imagemCartao(miniatura(g.capa.url, tamanho))}</span>`
+  : html`<span class="capa-pequena sem-capa" aria-hidden="true">${FORMATOS[g?.formato] || '♪'}</span>`);

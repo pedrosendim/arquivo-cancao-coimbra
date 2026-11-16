@@ -15,6 +15,7 @@
   --fundo: #161614; --fundo-2: #1c1c19; --superficie: #20201d; --superficie-2: #262622; --linha: #3a3933; --linha-forte: #ecebe6;
   --texto: #ecebe6; --texto-2: #b6b3a9; --texto-3: #8e8c84; --ouro: #e3825b; --ouro-forte: #f2a07f; --ouro-suave: rgba(227, 130, 91, .12); color-scheme: dark;
   --verde: #8fb98a; --verde-suave: rgba(143, 185, 138, .12); /* --texto-3 era #85827a */
+  --vinho: #e8836f; --vinho-suave: rgba(232, 131, 111, .14); /* o vermelho das divergências, legível no fundo escuro */
 }
 [data-estilo="museu"] h1 { font-weight: 400; letter-spacing: -.015em; }
 [data-estilo="museu"] h2, [data-estilo="museu"] h3 { font-weight: 500; }
@@ -37,6 +38,11 @@
 [data-estilo="museu"] .botao, [data-estilo="museu"] .ficha, [data-estilo="museu"] .campo, [data-estilo="museu"] .selo { border-radius: 0; text-transform: uppercase; font-size: 11px; letter-spacing: .05em; }
 [data-estilo="museu"] .botao { border-color: var(--texto); }
 [data-estilo="museu"] .botao.primario { background: var(--texto); border-color: var(--texto); color: var(--fundo); }
+/* cantos retos também na ficha de pessoa (separadores, excerto, «Em resumo») e no botão duplo da mediateca */
+[data-estilo="museu"] .separadores-ficha, [data-estilo="museu"] .separadores-ficha [role="tab"], [data-estilo="museu"] .cartao-excerto,
+[data-estilo="museu"] .cartao-resumo, [data-estilo="museu"] .alternar-estado .botao { border-radius: 0; }
+[data-estilo="museu"] .botao.botao-plataforma { border-color: transparent; } /* só o ícone da plataforma; a moldura aparece ao passar */
+[data-estilo="museu"] .botao.botao-plataforma:hover, [data-estilo="museu"] .botao.botao-plataforma:focus-visible { border-color: var(--texto); }
 [data-estilo="museu"] .numeros { border: 0; border-top: 1px solid var(--linha-forte); border-bottom: 1px solid var(--linha-forte); border-radius: 0; background: none; }
 [data-estilo="museu"] .numeros a { border-right-color: var(--linha); border-bottom: 0; }
 [data-estilo="museu"] .numeros b { font: 500 30px var(--f-mono); color: var(--texto); }

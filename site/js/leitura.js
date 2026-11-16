@@ -54,8 +54,9 @@ export function seloRevisao(f) {
 
 /** A barra única da ficha, presa ao topo: à esquerda ouvir, ao meio os saltos para as secções desta ficha e as páginas
  *  ligadas (cronologia, mestres e alunos), à direita partilhar, citar e o histórico. desenharIndice() enche os saltos. */
-export const lugarIndice = ({ inicio = '', paginas = '', fim = '' } = {}) => html`<nav class="indice-ficha barra-ficha" data-indice-ficha aria-label="Nesta ficha">
-  ${inicio ? html`${inicio}<span class="sep" aria-hidden="true"></span>` : ''}<div class="indice-saltos" data-saltos></div>${paginas}
+export const lugarIndice = ({ inicio = '', paginas = '', fim = '', saltos = true } = {}) => html`<nav class="indice-ficha barra-ficha ${saltos ? '' : 'sem-saltos'}"
+  ${saltos ? raw('data-indice-ficha') : ''} aria-label="${saltos ? 'Nesta ficha' : 'Ações da ficha'}">
+  ${inicio ? html`${inicio}${saltos || paginas ? html`<span class="sep" aria-hidden="true"></span>` : ''}` : ''}${saltos ? html`<div class="indice-saltos" data-saltos></div>` : ''}${paginas}
   ${fim ? html`<div class="barra-fim">${fim}</div>` : ''}</nav>`;
 
 // títulos longos das secções, em versão curta para a linha de saltos
@@ -88,10 +89,106 @@ export function desenharIndice(vista = document) {
   if (!nav.dataset.medida && 'ResizeObserver' in window) { nav.dataset.medida = '1'; new ResizeObserver(medir).observe(nav); }
 }
 
-/** Leva à secção (ou à linha da tabela de factos) com esse id, abrindo o que a esconda, e põe-lhe o foco. */
+// ------------------------------------------------------------------ separadores da ficha de pessoa e de grupo
+
+/** Os separadores, por esta ordem. Cada secção diz em qual fica (data-separador; sem ele, «Factos e fontes») e quanto
+ *  conta para o número do separador (data-conta). Só aparecem os separadores com alguma secção à vista. */
+const SEPARADORES = [['resumo', 'Resumo'], ['ouvir', 'Ouvir e ver'], ['membros', 'Membros'], ['discos', 'Discos e obras'],
+  ['pessoas', 'Pessoas'], ['factos', 'Factos e fontes'], ['blogues', 'Nos blogues']];
+const separadorDe = (s) => s.dataset.separador || 'factos';
+
+/** O lugar dos separadores, logo depois da barra da ficha. desenharSeparadores() enche-o. */
+export const lugarSeparadores = (ativo = '') => html`<div class="separadores-ficha" role="tablist" aria-label="Secções da ficha" data-separadores data-ativo="${ativo}" hidden></div>`;
+
+/** Enche os separadores a partir das secções já desenhadas e mostra só as do separador ativo. Volta a correr quando
+ *  chegam secções desenhadas depois (a árvore da família, as pesquisas no arquivo). `rotulos`: nomes próprios desta
+ *  ficha (ex.: «Discos» quando não há obras). Com um só separador além do Resumo, a ficha fica toda à vista, sem eles. */
+export function desenharSeparadores(vista = document, { rotulos = {} } = {}) {
+  const nav = $('[data-separadores]', vista);
+  if (!nav) return;
+  if (Object.keys(rotulos).length) nav.dataset.rotulos = JSON.stringify(rotulos);
+  const nomes = { ...Object.fromEntries(SEPARADORES), ...JSON.parse(nav.dataset.rotulos || '{}') };
+  const seccoes = $$(':scope > section', nav.parentElement);
+  const vistas = seccoes.filter((s) => !s.hidden);
+  const lista = SEPARADORES.map(([k]) => k).filter((k) => vistas.some((s) => separadorDe(s) === k));
+  const semSeparadores = lista.filter((k) => k !== 'resumo').length < 2;
+  nav.hidden = semSeparadores;
+  nav.parentElement.classList.toggle('com-separadores', !semSeparadores);
+  if (semSeparadores) {
+    seccoes.forEach((s) => { s.classList.toggle('fora-do-separador', separadorDe(s) === 'resumo'); s.removeAttribute('role'); });
+    return;
+  }
+  const conta = (k) => vistas.filter((s) => separadorDe(s) === k).reduce((n, s) => n + (Number(s.dataset.conta) || 0), 0);
+  // sem escolha no endereço: o Resumo ou, sem ele, o primeiro separador com algo catalogado (não só pesquisas automáticas)
+  let ativo = nav.dataset.ativo;
+  if (!lista.includes(ativo)) ativo = lista.includes('resumo') ? 'resumo' : lista.find((k) => conta(k)) || lista[0];
+  nav.dataset.ativo = ativo;
+  nav.innerHTML = html`${lista.map((k) => html`<button type="button" role="tab" id="separador-${k}" data-ir-separador="${k}"
+    aria-selected="${String(k === ativo)}" tabindex="${k === ativo ? '0' : '-1'}">${nomes[k]}${conta(k) ? html`<span class="n">${conta(k).toLocaleString('pt-PT')}</span>` : ''}</button>`)}`.s;
+  for (const s of seccoes) {
+    const k = separadorDe(s);
+    s.classList.toggle('fora-do-separador', k !== ativo);
+    s.setAttribute('role', 'tabpanel');
+    s.setAttribute('aria-labelledby', `separador-${k}`);
+  }
+  // os saltos dentro da página param por baixo dos separadores, que ficam presos ao topo
+  // quando não cabem todos, a borda direita esbate-se até se chegar ao fim (estilo.css: .transborda, .no-fim)
+  const medir = () => {
+    nav.parentElement?.style.setProperty('--separadores-h', `${Math.ceil(nav.getBoundingClientRect().height)}px`);
+    nav.classList.toggle('transborda', nav.scrollWidth > nav.clientWidth + 1);
+    nav.classList.toggle('no-fim', nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 2);
+  };
+  medir();
+  if (!nav.dataset.medida) {
+    nav.dataset.medida = '1';
+    if ('ResizeObserver' in window) new ResizeObserver(medir).observe(nav);
+    nav.addEventListener('scroll', medir, { passive: true });
+  }
+}
+
+/** Muda de separador: guarda-o no endereço (?ver=…, sem tocar nos outros parâmetros) e, se a página já tinha passado
+ *  dos separadores, volta ao começo do conteúdo. */
+export function ativarSeparador(k, { rolar = true, foco = false } = {}) {
+  const nav = $('[data-separadores]');
+  if (!nav || nav.hidden) return;
+  nav.dataset.ativo = k;
+  desenharSeparadores(nav.parentElement);
+  const [caminho, qs = ''] = location.hash.replace(/^#\/?/, '').split('?');
+  const params = new URLSearchParams(qs);
+  if (k === 'resumo') params.delete('ver'); else params.set('ver', k);
+  const resto = params.toString();
+  history.replaceState(history.state, '', `#/${caminho}${resto ? '?' + resto : ''}`);
+  if (foco) $(`[data-ir-separador="${k}"]`, nav)?.focus();
+  if (rolar) {
+    // presos ao topo, os separadores não dizem onde começam: mede-se o fim do que vem antes deles
+    const antes = nav.previousElementSibling;
+    const topo = (antes ? antes.getBoundingClientRect().bottom : nav.getBoundingClientRect().top) + scrollY
+      - (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--cabecalho-h')) || 0);
+    if (scrollY > topo) scrollTo({ top: topo, behavior: 'auto' });
+  }
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-ir-separador]');
+  if (b && !b.hasAttribute('data-saltar')) ativarSeparador(b.dataset.irSeparador);
+});
+// setas, Home e End entre os separadores (como num controlo segmentado)
+document.addEventListener('keydown', (e) => {
+  const b = e.target.closest?.('[data-separadores] [role="tab"]');
+  if (!b || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
+  const todos = $$('[role="tab"]', b.parentElement), i = todos.indexOf(b);
+  const j = e.key === 'Home' ? 0 : e.key === 'End' ? todos.length - 1 : (i + (e.key === 'ArrowRight' ? 1 : -1) + todos.length) % todos.length;
+  e.preventDefault();
+  ativarSeparador(todos[j].dataset.irSeparador, { foco: true });
+});
+
+/** Leva à secção (ou à linha da tabela de factos) com esse id, abrindo o que a esconda, e põe-lhe o foco. Se estiver
+ *  noutro separador da ficha, muda primeiro para ele. */
 export function saltar(id) {
   const alvo = document.getElementById(id);
   if (!alvo) return;
+  const painel = alvo.closest('.fora-do-separador[role="tabpanel"]');
+  if (painel) ativarSeparador(separadorDe(painel), { rolar: false });
   for (let d = alvo.closest('details:not([open])'); d; d = d.parentElement?.closest('details:not([open])')) d.open = true;
   alvo.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   if (!alvo.hasAttribute('tabindex')) alvo.setAttribute('tabindex', '-1');

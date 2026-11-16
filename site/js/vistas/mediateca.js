@@ -170,7 +170,7 @@ export function mediateca(el, params) {
       <div class="filtros-extra" id="filtros-extra">
         <div class="alternar-estado" id="estado" role="group" aria-label="Que media mostrar">
           <button type="button" class="botao" data-estado="" title="Tudo o que está no arquivo (ainda por triar)">Todos <span class="n" id="n-todos"></span></button>
-          <button type="button" class="botao" data-estado="catalogados" title="Catalogado = identificado nas fichas, com fonte">✓ Só catalogados <span class="n" id="n-cat"></span></button></div>
+          <button type="button" class="botao" data-estado="catalogados" title="Catalogado = identificado nas fichas, com fonte">Só catalogados <span class="n" id="n-cat"></span></button></div>
         <div id="origens"></div>
         <select class="campo" id="ordem" aria-label="Ordenar"><option value="">Mais recentes</option><option value="antigos">Mais antigos</option><option value="aleatorio">Ao acaso</option></select>
         <button class="botao" id="tudo-fila">+ Fila</button>

@@ -1,0 +1,29 @@
+{
+  "id": "ouvir-coimbra-quintet-philips-430703-pe-1-youtube",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=g4FNmrJwWU0",
+  "titulo": "Fado do Estudante — Luiz Goes",
+  "data": "",
+  "pessoas": [
+    "luiz-goes"
+  ],
+  "obras": [],
+  "gravacao": "coimbra-quintet-philips-430703-pe",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g4FNmrJwWU0",
+      "doc": "youtube:w7b642e26341d7d20",
+      "citacao": "Fado Do Estudante · Luís Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=g4FNmrJwWU0",
+      "doc": "youtube:w7b642e26341d7d20",
+      "citacao": "Fados De Coimbra"
+    }
+  ],
+  "nota": "Vídeo automático do YouTube (Luís Goes - Topic), do álbum «Fados De Coimbra».",
+  "estado_revisao": "rascunho"
+}

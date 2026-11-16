@@ -1,0 +1,31 @@
+{
+  "id": "ouvir-coimbra-quintet-philips-430702-pe-1-youtube",
+  "tipo": "video",
+  "plataforma": "youtube",
+  "url": "https://www.youtube.com/watch?v=Ky0dLyyeCmg",
+  "titulo": "Canção Açoreana — Luiz Goes",
+  "data": "",
+  "pessoas": [
+    "luiz-goes"
+  ],
+  "obras": [
+    "meu-bem"
+  ],
+  "gravacao": "coimbra-quintet-philips-430702-pe",
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ky0dLyyeCmg",
+      "doc": "youtube:wa83da0a57a939368",
+      "citacao": "Canção Açoreana · Luís Goes"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ky0dLyyeCmg",
+      "doc": "youtube:wa83da0a57a939368",
+      "citacao": "Fados De Coimbra"
+    }
+  ],
+  "nota": "Vídeo automático do YouTube (Luís Goes - Topic), do álbum «Fados De Coimbra».",
+  "estado_revisao": "rascunho"
+}

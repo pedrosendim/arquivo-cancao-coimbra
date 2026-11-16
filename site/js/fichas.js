@@ -931,7 +931,7 @@ export function iniciarFichas() {
 export function linhaVida(p) {
   const deCampo = (campo) => (p.factos || []).filter((f) => f.campo === campo);
   const porData = (lista) => [...lista].sort((a, b) => !a.data - !b.data || (a.data || '').localeCompare(b.data || ''));
-  const verFactos = (campo) => html` — as fontes divergem (<button type="button" class="ligacao-texto" data-saltar="facto-${campo}">ver Factos</button>)`;
+  const verFactos = (campo) => html` — as fontes divergem <span class="sem-quebra">(<button type="button" class="ligacao-texto" data-saltar="facto-${campo}">ver Factos</button>)</span>`;
   if (p.tipo === 'grupo') {
     const formacao = porData(deCampo('formacao'));
     return formacao.length ? html`<p class="alt vida-linha">Formação: ${formacao.map((f, i) => html`${i ? ' · ' : ''}${f.valor}${marcas(f.fontes)}`)}${

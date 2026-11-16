@@ -1222,8 +1222,8 @@ button.ligacao:hover { text-decoration: underline; }
   .filtros-mediateca.abertos .filtros-extra { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
 }
 @media (max-width: 600px) {
-  .faixas-ouvir li { grid-template-columns: 1.6em minmax(0, 1fr); }
-  .faixas-ouvir .b { grid-column: 2; justify-content: flex-start; }
+  .faixas-ouvir li { grid-template-columns: 1.6em minmax(0, 1fr) auto; } /* os botões são ícones: cabem na mesma linha */
+  .faixas-ouvir .b { gap: 4px; }
 }
 
 /* ===== P4: leitor ===== */
@@ -2004,3 +2004,145 @@ form.preenchido { outline: 2px solid var(--ouro); outline-offset: 3px; }
 .lote-registo li.falha { color: var(--texto-3); }
 .lote-registo small { color: var(--texto-3); margin-left: 6px; }
 #ac-braco { cursor: pointer; }
+
+/* ============================================================ ficha de pessoa e de grupo: separadores e Resumo */
+/* a barra das ações já não leva os saltos nem fica presa: quem fica preso ao topo são os separadores */
+.indice-ficha.sem-saltos { position: static; border-bottom: 0; padding-bottom: 0; }
+.separadores-ficha { display: flex; gap: 2px; width: max-content; max-width: 100%; margin: 14px 0 0; padding: 3px; border-radius: 12px;
+  background: var(--fundo-2); border: 1px solid var(--linha); overflow-x: auto; scrollbar-width: none; position: sticky; top: var(--cabecalho-h); z-index: 6; }
+.separadores-ficha::-webkit-scrollbar { display: none; }
+.separadores-ficha [role="tab"] { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 14px; border: 0; border-radius: 9px;
+  background: transparent; color: var(--texto-2); font: 500 14px var(--f-ui); white-space: nowrap; cursor: pointer; }
+.separadores-ficha [role="tab"]:hover { color: var(--texto); }
+.separadores-ficha [role="tab"][aria-selected="true"] { background: var(--superficie); color: var(--texto); box-shadow: 0 1px 3px rgba(40, 28, 10, .16); }
+.separadores-ficha [role="tab"]:focus-visible { outline: 2px solid var(--ouro); outline-offset: -2px; }
+.separadores-ficha .n { color: var(--texto-3); font-weight: 400; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+@media (pointer: coarse) { .separadores-ficha [role="tab"] { min-height: 44px; } }
+.com-separadores > section.fora-do-separador, section.resumo-ficha.fora-do-separador { display: none; }
+.com-separadores > section { scroll-margin-top: calc(var(--cabecalho-h) + var(--separadores-h, 48px) + 12px); }
+.com-separadores > section tr { scroll-margin-top: calc(var(--cabecalho-h) + var(--separadores-h, 48px) + 12px); }
+.com-separadores > .separadores-ficha + section { margin-top: 26px; }
+/* no ecrã estreito os separadores ocupam a largura toda e deslizam de lado */
+@media (max-width: 900px) {
+  .separadores-ficha { width: auto; margin-left: -4px; margin-right: -4px; }
+}
+
+/* Resumo: à esquerda o excerto e as prateleiras, à direita os factos principais */
+.resumo-grelha { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: start; }
+.resumo-principal { display: flex; flex-direction: column; gap: 30px; min-width: 0; }
+.resumo-cabeca { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.resumo-cabeca h3 { margin: 0; font-size: 24px; }
+.resumo-cabeca .ligacao-texto, .cartao-excerto > .ligacao-texto, .cartao-resumo > .ligacao-texto { text-decoration: none; font: 500 14px var(--f-ui); }
+.cartao-excerto, .cartao-resumo { background: var(--superficie); border: 1px solid var(--linha); border-radius: 14px; padding: 18px 22px; }
+.cartao-excerto .sobretitulo, .cartao-resumo .sobretitulo { margin: 0 0 8px; }
+.cartao-excerto blockquote { margin: 0 0 10px; }
+/* a coluna dos nomes é estreita e os mais longos («Acompanhado/a por») partem em duas linhas: a informação fica logo ao lado */
+.resumo-factos { display: grid; grid-template-columns: 6.6em minmax(0, 1fr); gap: 9px 10px; margin: 0 0 12px; font-size: 14px; line-height: 1.45; }
+.resumo-factos dt { color: var(--texto-3); font-size: 13px; line-height: 1.3; padding-top: 1px; overflow-wrap: break-word; }
+.resumo-factos dd { margin: 0; overflow-wrap: anywhere; }
+.resumo-factos .diverge { padding: 0 5px; border: 0; border-radius: 4px; background: var(--vinho-suave); color: var(--vinho); cursor: pointer; font: inherit; }
+.prateleira { display: grid; gap: 16px; }
+.prateleira-media { grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); }
+.prateleira-discos { grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); }
+.disco-resumo { display: flex; flex-direction: column; gap: 3px; color: inherit; text-decoration: none; font-size: 13px; line-height: 1.3; }
+.disco-resumo:hover { text-decoration: none; }
+.disco-resumo:hover .t { color: var(--ouro); }
+.disco-resumo .capa { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 1; margin-bottom: 4px; overflow: hidden;
+  border-radius: 8px; border: 1px solid var(--linha); background: var(--fundo-2); color: var(--texto-3); font: 500 15px var(--f-ui); }
+.disco-resumo .capa img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.disco-resumo .t { font-weight: 500; }
+.disco-resumo .mudo { font-size: 12px; }
+.resumo-bloco > .relacoes { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+/* ecrã largo: «Em resumo» ao lado da ficha inteira, do topo para baixo, preso ao rolar; no estreito vai para o fim do Resumo */
+.ficha-pessoa.com-lado { display: grid; grid-template-columns: minmax(0, 1fr) 300px; column-gap: 32px; align-items: start; }
+.ficha-pessoa.com-lado > :not(.ficha-corpo, .ficha-lado) { grid-column: 1 / -1; }
+.ficha-corpo { min-width: 0; }
+.ficha-lado { position: sticky; top: calc(var(--cabecalho-h) + 16px); margin-top: 6px; max-height: calc(100vh - 32px); overflow-y: auto; }
+.cartao-resumo.so-estreito { display: none; }
+@media (max-width: 1100px) {
+  .ficha-pessoa.com-lado { display: block; }
+  .ficha-lado { display: none; }
+  .cartao-resumo.so-estreito { display: block; position: static; }
+}
+/* os ícones dos papéis na linha dos anos, antes deles */
+.ficha-topo .anos .icones-papel.na-ficha { display: inline-flex; vertical-align: middle; margin: 0 10px 0 0; font-style: normal; }
+/* no telemóvel, as prateleiras deslizam de lado em vez de empilharem */
+@media (max-width: 700px) {
+  .prateleira { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 0 16px 4px; gap: 12px; }
+  .prateleira::-webkit-scrollbar { display: none; }
+  .prateleira > * { scroll-snap-align: start; flex: none; }
+  .prateleira-media > * { width: 78%; max-width: 300px; }
+  .prateleira-discos > * { width: 120px; }
+  .cartao-excerto, .cartao-resumo { padding: 16px; }
+}
+
+/* «Ouvir e ver»: os filtros e o grupo dos blogues (pesquisa automática), tracejado e à parte */
+.filtros-ouvir { margin: 4px 0 6px; }
+.ficha.por-confirmar:not([aria-pressed="true"]) { border-style: dashed; background: transparent; }
+.grupo-ouvir.filtrado { display: none; }
+.grupo-ouvir.por-confirmar { margin-top: 26px; padding: 4px 18px 18px; border: 1px dashed var(--linha-forte); border-radius: 14px; }
+.grupo-ouvir.por-confirmar .sub-ouvir { margin-top: 16px; }
+@media (max-width: 700px) { .grupo-ouvir.por-confirmar { padding: 2px 12px 12px; } }
+
+@media print {
+  .separadores-ficha, .resumo-ficha { display: none !important; }
+  .com-separadores > section.fora-do-separador:not(.resumo-ficha) { display: block !important; }
+  .grupo-ouvir.filtrado { display: block !important; }
+}
+.ficha-topo .anos > span { white-space: nowrap; } /* no telemóvel os anos não se partem: passam inteiros para a linha de baixo dos ícones */
+/* várias fontes num só botão «N fontes», também no computador (no toque já era assim) */
+.marcas.varias .marcas-numeros { display: none; }
+.marcas.varias .marca-grupo { display: inline; white-space: nowrap; }
+@media print { .marcas.varias .marcas-numeros { display: inline !important; } }
+/* ficha de pessoa: a fotografia alinha pelo topo do nome */
+.ficha-pessoa .ficha-topo { align-items: start; }
+.ficha-pessoa .ficha-topo > :first-child { margin-top: .55em; }
+/* ecrã largo com o «Em resumo» ao lado: o nascimento e a morte (nos grupos, a formação) ficam só lá, não na linha do topo */
+@media (min-width: 1101px) { .ficha-pessoa.com-lado .ficha-topo .vida-linha { display: none; } }
+/* capas pequenas dos discos: na lista de gravações e nos discos do «Ouvir e ver» */
+.capa-pequena { position: relative; display: inline-flex; align-items: center; justify-content: center; flex: none; width: 48px; height: 48px;
+  overflow: hidden; border-radius: 6px; border: 1px solid var(--linha); background: var(--fundo-2); color: var(--texto-3); font: 500 11px var(--f-ui); vertical-align: middle; }
+.capa-pequena img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.lista-discos li { align-items: center; }
+.disco-ouvir > header { align-items: center; justify-content: flex-start; }
+.disco-ouvir > header .info-disco { flex: 1; min-width: 180px; }
+.disco-ouvir .capa-disco .capa-pequena { width: 64px; height: 64px; }
+.disco-ouvir.sem-som { padding-block: 10px; background: transparent; }
+.disco-ouvir.sem-som > header { margin-bottom: 0; }
+.sem-som-rotulo { font: italic 12.5px var(--f-ui); color: var(--texto-3); }
+/* disco com som: capa grande numa coluna à esquerda; título, faixas e notas à direita */
+.disco-ouvir.com-capa { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 0 18px; align-items: start; }
+.disco-ouvir.com-capa > .capa-disco .capa-pequena { width: 128px; height: 128px; border-radius: 8px; font-size: 15px; }
+.disco-ouvir.com-capa > .capa-disco { position: sticky; top: calc(var(--separadores-h, 0px) + 12px); margin-top: 4px; }
+@media (max-width: 600px) {
+  .disco-ouvir.com-capa { grid-template-columns: 76px minmax(0, 1fr); gap: 0 12px; }
+  .disco-ouvir.com-capa > .capa-disco .capa-pequena { width: 76px; height: 76px; }
+  .disco-ouvir.com-capa > .capa-disco { position: static; }
+}
+/* botões de ouvir só com o ícone da plataforma */
+.botao.botao-plataforma { width: 34px; padding: 0; justify-content: center; border-color: transparent; background: transparent; }
+.botao.botao-plataforma:hover, .botao.botao-plataforma:focus-visible { border-color: var(--linha-forte); background: var(--superficie); }
+.botao .icone-plataforma { width: 24px; height: 24px; display: block; flex: none; stroke: none; } /* as cores são as da plataforma */
+@media (max-width: 600px) { .disco-ouvir .rotulo-extra { display: none; } }
+
+/* ===== revisão de design (16-11-2026) ===== */
+/* Contacto: cada campo por baixo do seu rótulo, à largura toda */
+.form-contacto .campo { display: block; width: 100%; margin-top: 6px; font-weight: 400; }
+.form-contacto textarea.campo { min-height: 9em; height: auto; padding: 10px 12px; resize: vertical; }
+/* prateleiras do Resumo no telemóvel: o primeiro cartão encaixa com a margem, não encostado ao ecrã */
+@media (max-width: 700px) { .prateleira { scroll-padding-inline: 16px; } }
+/* separadores: quando não cabem, a borda direita esbate-se (sinal de que há mais); presos ao topo, com fundo por cima */
+.separadores-ficha.transborda { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); }
+.separadores-ficha.transborda.no-fim { -webkit-mask-image: none; mask-image: none; }
+.separadores-ficha { box-shadow: 0 -12px 0 var(--fundo); }
+@media (max-width: 1400px) { .separadores-ficha [role="tab"] { padding: 0 11px; } }
+/* faixas do disco com ícones: alinhados ao centro do título */
+.lista-simples li:has(.ouvir-faixa) { align-items: center; }
+/* títulos muito longos (alguns instrumentos): letra mais pequena */
+h1.titulo-longo { font-size: clamp(26px, 3.2vw, 38px); line-height: 1.15; }
+.sem-quebra { white-space: nowrap; }
+/* início em ecrã largo: o texto pode ficar por cima da cabeça da guitarra; um fundo da cor da página, quase invisível
+   fora dela, mantém-no legível (como já acontece no telemóvel) */
+@media (min-width: 901px) {
+  .g-texto { background: color-mix(in srgb, var(--fundo) 86%, transparent); padding: 16px 18px 18px; margin-left: -18px; }
+}

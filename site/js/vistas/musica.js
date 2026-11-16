@@ -96,7 +96,7 @@ export function discografia(el, params) {
       <div class="cartao-corpo"><p class="meta">${[anoDeDisco(g)?.texto, FORMATOS[g.formato], g.editora].filter(Boolean).join(' · ')}</p>
       <h3>${g.titulo}</h3><p class="resumo">${(g.interpretes || []).map((i) => nomeDe(i.pessoa)).join(', ')}</p>
       ${faixaDe.has(g.id) ? html`<p class="meta faixa-achada">faixa: ${faixaDe.get(g.id)}</p>` : ''}
-      ${g.faixas?.length ? html`<p class="meta" style="margin-top:auto">${audiveis(g) ? html`<span class="selo ouro">▶ ${audiveis(g)}/${g.faixas.length} faixas</span>` : html`${g.faixas.length} faixas`}</p>` : ''}</div></a>`)}`.s
+      ${g.faixas?.length ? html`<p class="meta" style="margin-top:auto">${audiveis(g) ? html`<span class="selo ouro">▶ ${audiveis(g)}/${g.faixas.length} faixas</span>` : plural(g.faixas.length, 'faixa', 'faixas')}</p>` : ''}</div></a>`)}`.s
       || semResultados(q, 'Nenhuma gravação').s;
     $('#total').textContent = textoTotal(lista.length, ['gravação', 'gravações'], q);
     definirParams({ q, formato: formatos.join(',') });
@@ -118,7 +118,7 @@ export function gravacao(el, id) {
   el.innerHTML = html`<div class="conteudo">${barraRevisao('gravacoes', g)}
     <header class="ficha-topo">${capaGravacao(g, false)}<div>
       <p class="sobretitulo">${[FORMATOS[g.formato], g.editora, g.referencia].filter(Boolean).join(' · ')}</p>
-      <h1>${g.titulo}</h1>${ano || g.local ? html`<p class="anos">${ano}${ano && g.local ? ', ' : ''}${g.local || ''}</p>` : ''}
+      <h1 class="${String(g.titulo || '').length > 70 ? 'titulo-longo' : ''}">${g.titulo}</h1>${ano || g.local ? html`<p class="anos">${ano}${ano && g.local ? ', ' : ''}${g.local || ''}</p>` : ''}
       <p>${(g.interpretes || []).map((i, k) => html`${k ? ' · ' : ''}<a href="#/pessoa/${i.pessoa}">${nomeDe(i.pessoa)}</a>${i.funcao ? html` <span class="mudo">(${i.funcao})</span>` : ''}`)}</p>
       ${naoConfundir('gravacoes', g)}
       ${g.editorial ? html`<p class="alt">✎ Ficha criada por ${nomeContribuidor(g.editorial.por)} em ${fmtData(g.editorial.data)}.</p>` : ''}
@@ -285,7 +285,7 @@ export function instrumento(el, id) {
   if (!i && E.juntadas.instrumentos?.[id]) { location.replace(`#/instrumento/${E.juntadas.instrumentos[id]}`); return; }
   if (!i) { naoEncontrada(el, 'instrumentos', id); return; }
   el.innerHTML = html`<div class="conteudo">${barraRevisao('instrumentos', i)}
-    <header class="cabecalho"><p class="sobretitulo">${[i.tipo, i.ano].filter(Boolean).join(' · ')}</p><h1>${i.designacao}</h1>
+    <header class="cabecalho"><p class="sobretitulo">${[i.tipo, i.ano].filter(Boolean).join(' · ')}</p><h1 class="${String(i.designacao || '').length > 70 ? 'titulo-longo' : ''}">${i.designacao}</h1>
       ${i.construtor ? html`<p class="lead">Construtor: <a href="#/pessoa/${i.construtor}">${nomeDe(i.construtor)}</a></p>` : ''}
       ${i.editorial ? html`<p class="alt">✎ Ficha criada por ${nomeContribuidor(i.editorial.por)} em ${fmtData(i.editorial.data)}.</p>` : ''}
       ${seloRevisao(i)}

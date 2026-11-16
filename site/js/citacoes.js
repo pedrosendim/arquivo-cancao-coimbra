@@ -23,14 +23,15 @@ export function dataDocumento(c) {
 
 const nomeMarca = (f) => `${fonteNome(f.fonte)}${deComentario(f) ? ' (comentário de leitor)' : ''}`;
 
-/** Marcas de citação. No computador, um número por fonte [1][2]; nos ecrãs de toque, uma só etiqueta («3 fontes»),
- *  com área para o dedo, que abre as citações todas no painel (o CSS mostra uma ou outra forma). */
+/** Marcas de citação. Com uma fonte, o número [1]; com várias, uma só etiqueta («3 fontes») que abre as citações todas
+ *  no painel (uma fila de números [1][2][3][4] baralhava a leitura). Nos ecrãs de toque, sempre a etiqueta, com área
+ *  para o dedo. Ao imprimir, os números. O CSS mostra uma ou outra forma. */
 export function marcas(fontes = []) {
   if (!fontes.length) return '';
   const ks = fontes.map((f) => registo.push(f) - 1);
   const nomes = fontes.map(nomeMarca);
   const resumo = fontes.length === 1 ? `Fonte: ${nomes[0]}` : `${fontes.length} fontes: ${nomes.join('; ')}`;
-  return html`<span class="marcas"><span class="marcas-numeros">${fontes.map((f, i) => html`<button class="marca${deComentario(f) ? ' de-comentario' : ''}"
+  return html`<span class="marcas${fontes.length > 1 ? ' varias' : ''}"><span class="marcas-numeros">${fontes.map((f, i) => html`<button class="marca${deComentario(f) ? ' de-comentario' : ''}"
     data-cit="${ks[i]}" title="${nomes[i]}" aria-label="Fonte ${i + 1}: ${nomes[i]} — ver a citação">${i + 1}</button>`)}</span><button
     class="marca marca-grupo" data-cits="${ks.join(',')}" aria-label="${resumo} — ver ${fontes.length === 1 ? 'a citação' : 'as citações'}">${fontes.length === 1 ? '1 fonte' : `${fontes.length} fontes`}</button>${fontes.every(deComentario) ? html`<span class="so-comentario">comentário de leitor</span>` : ''}</span>`;
 }

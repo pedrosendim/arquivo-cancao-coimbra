@@ -28,7 +28,7 @@ function formacaoCurta(g) {
 function avatar(p) {
   const im = p.imagens?.[0], img = im?.url;
   return img
-    ? html`<span class="avatar" title="${p.nome}">${imagemCartao(miniatura(img, 120), { im })}</span>`
+    ? html`<span class="avatar" title="${p.nome}" data-iniciais="${iniciais(p.nome)}">${imagemCartao(miniatura(img, 120), { im })}</span>`
     : html`<span class="avatar" title="${p.nome}">${iniciais(p.nome)}</span>`;
 }
 
@@ -67,18 +67,28 @@ export function grupos(el, params) {
   desenhar();
 }
 
-/** Secção «Membros» para a ficha de um grupo. */
-export function seccaoMembros(g, marcas) {
-  // por ordem alfabética; em destaque o que a relação diz (instrumento e época), e os papéis gerais só quando não diz nada
-  const membros = membrosDe(g.id).filter((r) => E.por.pessoas[r.outro])
-    .sort((a, b) => ordemNomes(E.por.pessoas[a.outro].nome, E.por.pessoas[b.outro].nome));
+// por ordem alfabética
+const membrosOrdenados = (g) => membrosDe(g.id).filter((r) => E.por.pessoas[r.outro])
+  .sort((a, b) => ordemNomes(E.por.pessoas[a.outro].nome, E.por.pessoas[b.outro].nome));
+
+/** Os membros em cartões: em destaque o que a relação diz (instrumento e época), e os papéis gerais só quando não diz
+ *  nada. `limite`: só os primeiros (no Resumo da ficha). */
+export function listaMembros(g, marcas, limite = 0) {
+  const membros = membrosOrdenados(g);
   if (!membros.length) return '';
-  return html`<section class="seccao" id="sec-membros" data-n="${membros.length}"><h2>Membros <small>${membros.length}</small></h2>
-    <div class="relacoes">${membros.map((r) => {
-      const p = E.por.pessoas[r.outro];
-      return html`<div class="relacao">${avatar(p)}<div>
-        <a href="#/pessoa/${p.id}">${p.nome}</a>
-        ${r.nota ? html`<span class="nota-membro">${r.nota}${marcas(r.fontes)}</span>`
-          : html`<span class="tipo">${(p.papeis || []).map((x) => PAPEIS[x] || x).join(' · ')}${marcas(r.fontes)}</span>`}</div></div>`;
-    })}</div></section>`;
+  return html`<div class="relacoes">${(limite ? membros.slice(0, limite) : membros).map((r) => {
+    const p = E.por.pessoas[r.outro];
+    return html`<div class="relacao">${avatar(p)}<div>
+      <a href="#/pessoa/${p.id}">${p.nome}</a>
+      ${r.nota ? html`<span class="nota-membro">${r.nota}${marcas(r.fontes)}</span>`
+        : html`<span class="tipo">${(p.papeis || []).map((x) => PAPEIS[x] || x).join(' · ')}${marcas(r.fontes)}</span>`}</div></div>`;
+  })}</div>`;
+}
+
+/** Secção «Membros» para a ficha de um grupo (separador próprio). */
+export function seccaoMembros(g, marcas) {
+  const n = membrosOrdenados(g).length;
+  if (!n) return '';
+  return html`<section class="seccao" id="sec-membros" data-separador="membros" data-conta="${n}"><h2>Membros <small>${n}</small></h2>
+    ${listaMembros(g, marcas)}</section>`;
 }
