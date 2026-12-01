@@ -1,0 +1,235 @@
+{
+  "id": "danto-novos-vinte",
+  "titulo": "Novos Vinte",
+  "formato": "",
+  "editora": "",
+  "referencia": "",
+  "ano": "",
+  "local": "",
+  "interpretes": [
+    {
+      "pessoa": "grupo-de-fado-danto",
+      "funcao": "agrupamento"
+    }
+  ],
+  "faixas": [
+    {
+      "titulo": "Indicativo - d'Anto",
+      "obra": "indicativo-grupo-de-fado-danto",
+      "media": [
+        "danto-indicativo-d-anto-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Balada da Despedida 2023/2024",
+      "obra": "balada-da-despedida-2023-2024-danto",
+      "media": [
+        "danto-balada-da-despedida-2023-2024-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Balada da Lembrança",
+      "obra": "balada-da-lembranca",
+      "media": [
+        "danto-balada-da-lembranca-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Que Me Espera o Tempo",
+      "obra": "que-me-espera-o-tempo",
+      "media": [
+        "danto-que-me-espera-o-tempo-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Balada do Tempo Incerto - Diogo Mendes",
+      "obra": "balada-do-tempo-incerto",
+      "media": [
+        "danto-balada-do-tempo-incerto-diogo-mendes-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Cantiga de Amores - Paulo Saraiva",
+      "obra": "cantiga-de-amores-paulo-saraiva",
+      "media": [
+        "danto-cantiga-de-amores-paulo-saraiva-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Balada da Nostalgia",
+      "obra": "balada-da-nostalgia-vasco-rodrigues",
+      "media": [
+        "danto-balada-da-nostalgia-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Beijo Sagrado",
+      "obra": "beijo-sagrado",
+      "media": [
+        "danto-beijo-sagrado-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Tempos de Neto",
+      "obra": "tempos-de-neto",
+      "media": [
+        "danto-tempos-de-neto-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Altas Torres",
+      "obra": "altas-torres",
+      "media": [
+        "danto-altas-torres-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Recomeço - José Rabaça",
+      "obra": "recomeco-jose-rabaca",
+      "media": [
+        "danto-recomeco-jose-rabaca-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Balada da Despedida de 2012",
+      "obra": "balada-da-despedida-de-2012-joao-mendes-da-silva",
+      "media": [
+        "danto-balada-da-despedida-de-2012-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Sol em Antanhol",
+      "obra": "sol-em-antanhol",
+      "media": [
+        "danto-sol-em-antanhol-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Fado Para Um Eterno Amor",
+      "obra": "fado-para-um-eterno-amor",
+      "media": [
+        "danto-fado-para-um-eterno-amor-novos-vinte"
+      ]
+    },
+    {
+      "titulo": "Balada da Despedida 2022/2023",
+      "obra": "balada-da-despedida-2022-2023-danto",
+      "media": [
+        "danto-balada-da-despedida-2022-2023-novos-vinte",
+        "danto-balada-da-despedida-2022-2023-apple-music"
+      ]
+    }
+  ],
+  "capa": {
+    "url": "",
+    "fontes": []
+  },
+  "ligacoes": {
+    "spotify": "",
+    "apple-music": "https://music.apple.com/pt/album/novos-vinte/1779547488",
+    "youtube": "",
+    "discogs": "",
+    "musicbrainz": ""
+  },
+  "factos": [],
+  "fontes": [
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=s9HA8hzUGOM",
+      "doc": "youtube:w10b707018431ed7f",
+      "citacao": "Apresentamo-vos um dos temas incluído no nosso novo álbum “Novos Vinte”"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cinfQ8VH6UQ",
+      "doc": "youtube:wa9918fd731f76b14",
+      "citacao": "Indicativo - d'Anto | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=-TKeskbXh2c",
+      "doc": "youtube:wac72e5a6b67e7546",
+      "citacao": "Balada da Despedida 2023/2024 | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Dt-1rboy9gk",
+      "doc": "youtube:waffdb7d64d1950ed",
+      "citacao": "Balada da Lembrança | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=cN2o4ayYRQQ",
+      "doc": "youtube:w4efe822d84d02e48",
+      "citacao": "Que Me Espera o Tempo | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=O2BtNA1HnV4",
+      "doc": "youtube:wdd8ec1f1a81d44db",
+      "citacao": "Balada do Tempo Incerto - Diogo Mendes | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=vTKkNWvG-e8",
+      "doc": "youtube:w5a7a9a8c737f5386",
+      "citacao": "Cantiga de Amores - Paulo Saraiva | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=gBDK8imUJQg",
+      "doc": "youtube:w73a9661e818eeb96",
+      "citacao": "Balada da Nostalgia | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=BwqPLlrLtc0",
+      "doc": "youtube:w4c3d9fbcb5bdb433",
+      "citacao": "Beijo Sagrado | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=ofYkQ6XtZhE",
+      "doc": "youtube:we9042fdcb715a1eb",
+      "citacao": "Tempos de Neto | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=C_ULu1N2YyQ",
+      "doc": "youtube:w1810a40b34a1d48a",
+      "citacao": "Altas Torres | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=RuQkDQw9uMg",
+      "doc": "youtube:w938d420e049b9efc",
+      "citacao": "Recomeço - José Rabaça | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=IP1vMyK2DnA",
+      "doc": "youtube:wa27307ace0931f68",
+      "citacao": "Balada da Despedida de 2012 | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=kGGPl4j7emw",
+      "doc": "youtube:w0dc5b710775c655c",
+      "citacao": "Sol em Antanhol | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=PebJm_8_6fo",
+      "doc": "youtube:w23a66ebddf486234",
+      "citacao": "Fado Para Um Eterno Amor | Novos Vinte"
+    },
+    {
+      "fonte": "youtube",
+      "url": "https://www.youtube.com/watch?v=Hx9Zh2KIFvM",
+      "doc": "youtube:waf77a7bac19eb4e5",
+      "citacao": "Balada da Despedida 2022/2023 | Novos Vinte"
+    }
+  ],
+  "nota": "Álbum do Grupo de Fado d'Anto, incluído a pedido do fundador do arquivo (16-11-2026). O Discogs e os blogues não o registam: as faixas são os vídeos que o grupo publicou no seu canal com o título «… | Novos Vinte». A numeração segue a data de publicação desses vídeos (4-1-2025 a 23-2-2025); o arquivo não tem o alinhamento do disco.",
+  "estado_revisao": "rascunho"
+}

@@ -25,7 +25,7 @@ export function contacto(el) {
       <div class="acoes"><button class="botao primario">Enviar mensagem</button></div>
       <p class="resposta-contacto" role="status"></p>
     </form>
-    <p class="credito">Developed by Pedro Sendim Miranda with Opus 5.5</p>
+    <p class="credito">Desenvolvido por Pedro Sendim Miranda com o Opus 5.5</p>
   </div>`.s;
 
   const f = $('#form-contacto', el), estado = $('.resposta-contacto', el);

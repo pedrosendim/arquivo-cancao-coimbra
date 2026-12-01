@@ -300,13 +300,22 @@ function acoesVersao(o, v) {
 
 const botaoVersao = (v, atual, atributo) => html`<button type="button" class="ficha" ${raw(atributo)}="${v.id}" aria-pressed="${String(v.id === atual)}">${v.rotulo}</button>`;
 
+/** Uma versão escrita com um verso por linha (algumas, copiadas de posts, vêm num só bloco). */
+const temVersos = (v) => /\n/.test(String(v?.citacao || '').trim());
+/** A versão que se mostra primeiro: a pedida; senão, a primeira com um verso por linha (lê-se melhor); senão, a primeira. */
+export const versaoInicial = (vs, pedida = '') => (vs.find((v) => v.id === pedida) || vs.find(temVersos) || vs[0])?.id;
+/** Até 4 versões, um botão para cada; com mais, uma lista de escolha (os botões enchiam o ecrã). */
+const MAX_BOTOES_VERSAO = 4;
+
 /** A secção «Letra» da obra: uma escolha simples da versão, a letra com a fonte ou o ✎, onde se canta, e comparar versões. */
 export function seccaoLetra(o, pedida = '') {
   const vs = versoesDe(o);
   if (!vs.length && !editando()) return '';
-  const atual = vs.find((v) => v.id === pedida)?.id || vs[0]?.id;
+  const atual = versaoInicial(vs, pedida);
   return html`<section class="seccao seccao-letra" id="letra" data-obra="${o.id}"><h2>Letra ${vs.length > 1 ? html`<small>${vs.length} versões</small>` : ''}</h2>
-    ${vs.length > 1 ? html`<div class="fichas letra-versoes" role="group" aria-label="Versões da letra">${vs.map((v) => botaoVersao(v, atual, 'data-letra-versao'))}</div>` : ''}
+    ${vs.length > MAX_BOTOES_VERSAO ? html`<label class="letra-versoes letra-versoes-lista">Versão <select class="campo" data-letra-versao-lista>
+        ${vs.map((v) => html`<option value="${v.id}" ${v.id === atual ? 'selected' : ''}>${v.rotulo}</option>`)}</select></label>`
+    : vs.length > 1 ? html`<div class="fichas letra-versoes" role="group" aria-label="Versões da letra">${vs.map((v) => botaoVersao(v, atual, 'data-letra-versao'))}</div>` : ''}
     ${vs.map((v) => html`<div class="letra-painel" data-versao="${v.id}" ${v.id === atual ? '' : raw('hidden')}>
       ${vs.length === 1 && v.id !== ID_ANTIGA ? html`<p class="letra-rotulo">${v.rotulo}</p>` : ''}
       <div class="letra">${v.citacao}</div>${origemVersao(v)}${cantadaEm(o, v)}${acoesVersao(o, v)}</div>`)}
@@ -458,12 +467,14 @@ function desenharFolha() {
   const opcoes = letrasDoItem(noLeitor), el = folha();
   if (!opcoes.length) { fecharFolha(); return; }
   const x = opcoes.find((o) => o.obra.id === escolha.obra) || opcoes[0];
-  const v = x.versoes.find((w) => w.id === escolha.versao) || x.versoes.find((w) => w.id === x.ligada) || x.versoes[0];
+  const v = x.versoes.find((w) => w.id === (escolha.versao || x.ligada)) || x.versoes.find((w) => w.id === versaoInicial(x.versoes));
   el.innerHTML = html`<button type="button" class="fechar" data-fechar-letra aria-label="Fechar a letra">×</button>
     <p class="sobretitulo">Letra</p><h2 id="folha-letra-titulo">${x.obra.titulo}</h2>
     ${opcoes.length > 1 ? html`<div class="fichas letra-versoes" role="group" aria-label="Obras neste vídeo ou áudio">${opcoes.map((o) => html`<button type="button" class="ficha"
       data-folha-obra="${o.obra.id}" aria-pressed="${String(o === x)}">${o.obra.titulo}</button>`)}</div>` : ''}
-    ${x.versoes.length > 1 ? html`<div class="fichas letra-versoes" role="group" aria-label="Versões da letra">${x.versoes.map((w) => botaoVersao(w, v.id, 'data-folha-versao'))}</div>`
+    ${x.versoes.length > MAX_BOTOES_VERSAO ? html`<label class="letra-versoes letra-versoes-lista">Versão <select class="campo" data-folha-versao-lista>
+        ${x.versoes.map((w) => html`<option value="${w.id}" ${w.id === v.id ? 'selected' : ''}>${w.rotulo}</option>`)}</select></label>`
+    : x.versoes.length > 1 ? html`<div class="fichas letra-versoes" role="group" aria-label="Versões da letra">${x.versoes.map((w) => botaoVersao(w, v.id, 'data-folha-versao'))}</div>`
       : v.id !== ID_ANTIGA ? html`<p class="letra-rotulo">${v.rotulo}</p>` : ''}
     ${x.ligada && x.ligada === v.id ? html`<p class="letra-aqui">É a versão que se canta aqui.</p>` : ''}
     <div class="letra">${v.citacao}</div>${origemVersao(v)}
@@ -531,6 +542,13 @@ if (typeof document !== 'undefined') {
     }
   });
   document.addEventListener('change', (e) => {
+    const naFolha = e.target.closest?.('[data-folha-versao-lista]');
+    if (naFolha) { escolha = { ...escolha, versao: naFolha.value }; desenharFolha(); return; }
+    const lista = e.target.closest?.('[data-letra-versao-lista]');
+    if (lista) {
+      $$('.letra-painel', lista.closest('.seccao-letra')).forEach((p) => { p.hidden = p.dataset.versao !== lista.value; });
+      return;
+    }
     const lado = e.target.closest?.('[data-comparar]');
     if (!lado) return;
     const s = lado.closest('.seccao-letra'), vs = versoesDe(E.por.obras[s.dataset.obra]);

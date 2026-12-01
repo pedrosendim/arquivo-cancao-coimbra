@@ -123,14 +123,13 @@ export function gravacao(el, id) {
       ${naoConfundir('gravacoes', g)}
       ${g.editorial ? html`<p class="alt">✎ Ficha criada por ${nomeContribuidor(g.editorial.por)} em ${fmtData(g.editorial.data)}.</p>` : ''}
       ${seloRevisao(g)}
-      <div class="acoes-topo">${botoesPartilha(g.titulo, g.estado_revisao)}
-        ${botaoCorrigir('gravacoes', g.id)}${botaoHistorico('gravacoes', g.id)}${botaoRevisao('gravacoes', g)}${botaoNovoMedia({ gravacao: g.id })}
+      <div class="acoes-topo">${botaoCorrigir('gravacoes', g.id)}${botaoRevisao('gravacoes', g)}${botaoNovoMedia({ gravacao: g.id })}
         ${todosMedia.length && itensDoDisco(g).length ? html`<button class="botao primario" data-fila="${raw(dadosItem(itensDoDisco(g)))}"
           title="As faixas pela ordem do disco; numa faixa com vários vídeos ou áudios, entram todos (o que avança sozinho primeiro)">Ouvir o disco</button>` : ''}
         ${Object.entries(g.ligacoes || {}).filter(([, u]) => u).map(([k, u]) => html`<a class="botao" href="${u}" target="_blank" rel="noopener">${NOME_LIGACAO[k] || k} ↗</a>`)}
-      </div></div></header>
+      <span class="barra-fim">${botoesPartilha(g.titulo, g.estado_revisao)}${botaoHistorico('gravacoes', g.id)}</span></div></div></header>
     ${spotify ? html`<section class="seccao"><iframe style="width:100%;height:352px;border:0;border-radius:12px" src="https://open.spotify.com/embed/${spotify.chave}" title="Spotify: ${g.titulo}" loading="lazy" allow="encrypted-media"></iframe></section>` : ''}
-    ${g.faixas?.length ? html`<section class="seccao"><h2>Faixas</h2><ul class="lista-simples">${g.faixas.map((f) => html`<li>
+    ${g.faixas?.length ? html`<section class="seccao"><h2>Faixas</h2>${g.nota ? html`<p class="nota-agente" title="Nota do agente, não é facto">nota: ${g.nota}</p>` : ''}<ul class="lista-simples">${g.faixas.map((f) => html`<li>
       <span class="mono mudo">${f.n || ''}</span>${f.obra ? html`<a href="#/obra/${f.obra}">${f.titulo || E.por.obras[f.obra]?.titulo}</a>` : f.titulo}
       <span class="ouvir-faixa">${botoesMedia(f.media)}${procurarFaixa(f, g)}</span></li>`)}</ul></section>` : ''}
     ${doDisco.length ? html`<section class="seccao"><h2>Vídeos e áudios deste disco <small>ligados ao disco, sem a faixa indicada</small></h2>${cartoesMedia(doDisco)}</section>` : ''}
@@ -167,7 +166,7 @@ export function listaObras(el, params) {
     $('#lista').innerHTML = html`${lista.map((o) => {
       const n = (E.faixasDeObra[o.id] || []).length + (E.mediaDeObra[o.id] || []).length, versoes = versoesDe(o).length;
       return html`<li><a href="#/obra/${o.id}" style="font:600 20px var(--f-titulo)">${o.titulo}</a>
-        <span class="mudo">${[rotuloDe(GENEROS, o.genero), (o.musica || []).map(nomeDe).join(', '), o.ano].filter(Boolean).join(' · ')}</span>
+        <span class="mudo">${[o.genero === 'outro' ? '' : rotuloDe(GENEROS, o.genero), (o.musica || []).map(nomeDe).join(', '), o.ano].filter(Boolean).join(' · ')}</span>
         ${versoes ? html`<span class="selo">${versoes > 1 ? `letra: ${versoes} versões` : 'letra'}</span>` : ''}${n ? html`<span class="selo ouro">${plural(n, 'interpretação', 'interpretações')}</span>` : ''}</li>`;
     })}`.s || html`<li>${semResultados(q, 'Nenhuma obra')}</li>`.s;
     $('#total').textContent = textoTotal(lista.length, ['obra', 'obras'], q);
@@ -185,15 +184,16 @@ export function obra(el, id, params = {}) {
   if (!o) { naoEncontrada(el, 'obras', id); return; }
   const itens = itensDaObra(id); // P4: uma por endereço (o mesmo vídeo noutro disco não se repete), só o que toca aqui
   el.innerHTML = html`<div class="conteudo estreito">${barraRevisao('obras', o)}
-    <header class="cabecalho"><p class="sobretitulo">${GENEROS[o.genero] || 'Obra'}${o.ano ? ' · ' + o.ano : ''}</p><h1>${o.titulo}</h1>
+    <header class="cabecalho"><p class="sobretitulo">${(o.genero !== 'outro' && GENEROS[o.genero]) || 'Obra'}${o.ano ? ' · ' + o.ano : ''}</p><h1>${o.titulo}</h1>
       ${o.titulos_alternativos?.length ? html`<p class="mudo">Também: ${o.titulos_alternativos.join('; ')}</p>` : ''}
       <p class="lead">${o.musica?.length ? html`Música: ${o.musica.map((p, k) => html`${k ? ', ' : ''}<a href="#/pessoa/${p}">${nomeDe(p)}</a>`)}` : ''}
         ${o.letra?.length ? html`<br>Letra: ${o.letra.map((p, k) => html`${k ? ', ' : ''}<a href="#/pessoa/${p}">${nomeDe(p)}</a>`)}` : ''}</p>
       ${naoConfundir('obras', o)}
       ${o.editorial ? html`<p class="alt">✎ Ficha criada por ${nomeContribuidor(o.editorial.por)} em ${fmtData(o.editorial.data)}.</p>` : ''}
       ${seloRevisao(o)}
-      <div class="acoes-topo">${botoesPartilha(o.titulo, o.estado_revisao)}${botaoCorrigir('obras', o.id)}${botaoHistorico('obras', o.id)}${botaoRevisao('obras', o)}${botaoNovoMedia({ obras: [o.id] })}
-        ${itens.length > 1 ? html`<button class="botao primario" data-fila="${raw(dadosItem(itens))}">Comparar as ${itens.length} interpretações em sequência</button>` : ''}</div>
+      <div class="acoes-topo">${itens.length > 1 ? html`<button class="botao primario" data-fila="${raw(dadosItem(itens))}">Comparar as ${itens.length} interpretações em sequência</button>` : ''}
+        ${botaoCorrigir('obras', o.id)}${botaoRevisao('obras', o)}${botaoNovoMedia({ obras: [o.id] })}
+        <span class="barra-fim">${botoesPartilha(o.titulo, o.estado_revisao)}${botaoHistorico('obras', o.id)}</span></div>
     </header>
     ${seccaoLetra(o, params.versao)}
     ${o.factos?.length || editando() ? html`<section class="seccao"><h2>Factos</h2>${factosSimples(o.factos, { editar: editando() && `obras/${o.id}` })}
@@ -289,7 +289,8 @@ export function instrumento(el, id) {
       ${i.construtor ? html`<p class="lead">Construtor: <a href="#/pessoa/${i.construtor}">${nomeDe(i.construtor)}</a></p>` : ''}
       ${i.editorial ? html`<p class="alt">✎ Ficha criada por ${nomeContribuidor(i.editorial.por)} em ${fmtData(i.editorial.data)}.</p>` : ''}
       ${seloRevisao(i)}
-      <div class="acoes-topo">${botoesPartilha(i.designacao, i.estado_revisao)}${botaoCorrigir('instrumentos', i.id)}${botaoHistorico('instrumentos', i.id)}${botaoRevisao('instrumentos', i)}</div></header>
+      <div class="acoes-topo">${botaoCorrigir('instrumentos', i.id)}${botaoRevisao('instrumentos', i)}
+        <span class="barra-fim">${botoesPartilha(i.designacao, i.estado_revisao)}${botaoHistorico('instrumentos', i.id)}</span></div></header>
     ${i.imagens?.length ? html`<div class="galeria">${i.imagens.map((im) => figuraImagem(im.url, im.legenda, ligacaoFonte(im.fontes?.[0])))}</div>` : ''}
     ${i.proprietarios?.length ? html`<section class="seccao"><h2>Quem a tocou ou possuiu</h2><ul class="lista-simples">
       ${i.proprietarios.map((p) => html`<li><a href="#/pessoa/${p.pessoa}">${nomeDe(p.pessoa)}</a><span class="mudo">${p.periodo || ''}</span>${marcas(p.fontes)}</li>`)}</ul></section>` : ''}

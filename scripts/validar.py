@@ -334,6 +334,10 @@ class Validador:
                 self.erros.append(f"{o}: sem url")
             else:
                 self.endereco(f"{o}.url", im["url"])
+                # os endereços das imagens do Facebook e do Instagram têm prazo (oe=…): ao fim de umas semanas deixam de abrir
+                if re.search(r"(fbcdn\.net|cdninstagram\.com)/", str(im["url"])):
+                    self.avisos.append(f"{o}.url: endereço do Facebook/Instagram, que expira ao fim de umas semanas; "
+                                       "carregue-a no site online, no modo de edição («Carregar do computador»), para ficar no arquivo")
             # uma fotografia acrescentada por um contribuidor não tem fonte aprovada: fica assinada, com a origem
             if im.get("editorial"):
                 self.assinatura(f"{o}.editorial", im["editorial"])

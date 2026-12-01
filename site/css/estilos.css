@@ -41,6 +41,10 @@
 /* cantos retos também na ficha de pessoa (separadores, excerto, «Em resumo») e no botão duplo da mediateca */
 [data-estilo="museu"] .separadores-ficha, [data-estilo="museu"] .separadores-ficha [role="tab"], [data-estilo="museu"] .cartao-excerto,
 [data-estilo="museu"] .cartao-resumo, [data-estilo="museu"] .alternar-estado .botao { border-radius: 0; }
+/* os saltos para outras páginas («Mestres e alunos →») também com cantos retos */
+[data-estilo="museu"] .indice-salto { border-radius: 0; }
+/* as listas de escolha compridas (versões da letra) leem-se melhor sem maiúsculas */
+[data-estilo="museu"] .letra-versoes-lista select { text-transform: none; letter-spacing: 0; font: 13.5px var(--f-ui); }
 [data-estilo="museu"] .botao.botao-plataforma { border-color: transparent; } /* só o ícone da plataforma; a moldura aparece ao passar */
 [data-estilo="museu"] .botao.botao-plataforma:hover, [data-estilo="museu"] .botao.botao-plataforma:focus-visible { border-color: var(--texto); }
 [data-estilo="museu"] .numeros { border: 0; border-top: 1px solid var(--linha-forte); border-bottom: 1px solid var(--linha-forte); border-radius: 0; background: none; }
